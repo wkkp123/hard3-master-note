@@ -57,17 +57,37 @@
   function loadState() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return { checks: {}, memos: {}, highlights: {}, quizResults: {}, labels: Object.assign({}, DEFAULT_LABELS) };
+      if (!raw) {
+        return {
+          checks: {},
+          memos: {},
+          highlights: {},
+          quizResults: {},
+          questionChecks: {},
+          questionMemos: {},
+          labels: Object.assign({}, DEFAULT_LABELS)
+        };
+      }
       const parsed = JSON.parse(raw);
       return {
         checks: parsed.checks || {},
         memos: parsed.memos || {},
         highlights: parsed.highlights || {},
         quizResults: parsed.quizResults || {},
+        questionChecks: parsed.questionChecks || {},
+        questionMemos: parsed.questionMemos || {},
         labels: Object.assign({}, DEFAULT_LABELS, parsed.labels || {})
       };
     } catch (e) {
-      return { checks: {}, memos: {}, highlights: {}, quizResults: {}, labels: Object.assign({}, DEFAULT_LABELS) };
+      return {
+        checks: {},
+        memos: {},
+        highlights: {},
+        quizResults: {},
+        questionChecks: {},
+        questionMemos: {},
+        labels: Object.assign({}, DEFAULT_LABELS)
+      };
     }
   }
 
@@ -281,13 +301,15 @@
 
   function getCardQuizStats(item) {
     const qs = item.questions || [];
-    let ok = 0, wrong = 0;
+    let ok = 0, wrong = 0, qChecked = 0, qMemo = 0;
     qs.forEach((q) => {
       const r = userState.quizResults[q.id];
       if (r === "correct") ok++;
       else if (r === "wrong") wrong++;
+      if (userState.questionChecks[q.id]) qChecked++;
+      if ((userState.questionMemos[q.id] || "").trim().length > 0) qMemo++;
     });
-    return { total: qs.length, ok, wrong, rem: qs.length - ok - wrong };
+    return { total: qs.length, ok, wrong, rem: qs.length - ok - wrong, qChecked, qMemo };
   }
 
   function updateCountsAndLabels() {
@@ -558,6 +580,8 @@
             <span class="q-count-pill">${qStats.total}문제</span>
           </button>
           <div class="quiz-progress-mini">
+            ${item._section === "pharm_analysis" && qStats.qChecked > 0 ? `<span class="qpm-chip qpm-chk">🔖 체크 ${qStats.qChecked}</span>` : ""}
+            ${item._section === "pharm_analysis" && qStats.qMemo > 0 ? `<span class="qpm-chip qpm-memo">📝 메모 ${qStats.qMemo}</span>` : ""}
             ${qStats.ok > 0 ? `<span class="qpm-chip qpm-ok">정답 ${qStats.ok}</span>` : ""}
             ${qStats.wrong > 0 ? `<span class="qpm-chip qpm-wrong">오답 ${qStats.wrong}</span>` : ""}
             <span class="qpm-chip qpm-rem">미풀이 ${qStats.rem}</span>
@@ -730,6 +754,10 @@
     ui.quizRevealAll = false;
     dom.quizSearchInput.value = "";
     dom.quizRevealAllBtn.textContent = "👁️ 정답 전체 보기";
+    const isPA = item._section === "pharm_analysis";
+    dom.quizFilterPills.querySelectorAll(".qf-pa-only").forEach((b) => {
+      b.hidden = !isPA;
+    });
     dom.quizFilterPills.querySelectorAll(".qf-btn").forEach((b) => {
       b.classList.toggle("active", b.dataset.qf === "all");
     });
@@ -747,32 +775,44 @@
     renderCards(); // refresh mini progress badges
   }
 
-  function renderQuizModalBody() {
-    const item = ITEM_BY_ID.get(ui.activeQuizCardId);
+  function updateQuizModalHeaderStats(item) {
     if (!item) return;
-
-    const allQs = item.questions || [];
     const stats = getCardQuizStats(item);
+    const isPA = item._section === "pharm_analysis";
     dom.quizModalStats.innerHTML = `
       <span>총 <strong>${stats.total}</strong>문제</span>
       <span>·</span>
       <span style="color:#4ade80;">정답 <strong>${stats.ok}</strong></span>
       <span style="color:#f87171;">오답 <strong>${stats.wrong}</strong></span>
       <span style="color:#cbd5e1;">미풀이 <strong>${stats.rem}</strong></span>
+      ${isPA ? `<span>·</span><span style="color:#fbbf24;">🔖 체크 <strong>${stats.qChecked}</strong></span><span style="color:#93c5fd;">📝 메모 <strong>${stats.qMemo}</strong></span>` : ""}
     `;
+  }
+
+  function renderQuizModalBody() {
+    const item = ITEM_BY_ID.get(ui.activeQuizCardId);
+    if (!item) return;
+
+    const isPA = item._section === "pharm_analysis";
+    const allQs = item.questions || [];
+    updateQuizModalHeaderStats(item);
 
     let list = allQs.slice();
     if (ui.quizFilter === "unsolved") {
       list = list.filter((q) => !userState.quizResults[q.id]);
     } else if (ui.quizFilter === "wrong") {
       list = list.filter((q) => userState.quizResults[q.id] === "wrong");
+    } else if (ui.quizFilter === "qchecked" && isPA) {
+      list = list.filter((q) => !!userState.questionChecks[q.id]);
+    } else if (ui.quizFilter === "qmemo" && isPA) {
+      list = list.filter((q) => (userState.questionMemos[q.id] || "").trim().length > 0);
     } else if (ui.quizFilter === "explained") {
       list = list.filter((q) => (q.a || "").trim().length > 4);
     }
 
     const qStr = ui.quizSearch.trim().toLowerCase();
     if (qStr) {
-      list = list.filter((q) => `${q.q} ${q.a}`.toLowerCase().includes(qStr));
+      list = list.filter((q) => `${q.q} ${q.a} ${userState.questionMemos[q.id] || ""}`.toLowerCase().includes(qStr));
     }
 
     if (list.length === 0) {
@@ -790,7 +830,12 @@
       const parsed = parseQuestionOptions(q.q);
       const correctNum = extractCorrectNum(q.a);
       const res = userState.quizResults[q.id]; // "correct" | "wrong" | undefined
-      const stateCls = res === "correct" ? "state-correct" : res === "wrong" ? "state-wrong" : "";
+      const isChecked = isPA && !!userState.questionChecks[q.id];
+      const qMemoText = isPA ? (userState.questionMemos[q.id] || "") : "";
+      const stateCls = [
+        res === "correct" ? "state-correct" : res === "wrong" ? "state-wrong" : "",
+        isChecked ? "is-q-checked" : ""
+      ].filter(Boolean).join(" ");
       const showAns = ui.quizRevealAll || !!res;
 
       const imgsHtml = (q.imgs && q.imgs.length > 0)
@@ -812,12 +857,29 @@
           </div>`
         : "";
 
+      const paCheckBtnHtml = isPA
+        ? `<button class="q-check-btn ${isChecked ? "active" : ""}" data-qcheck="${escapeHtml(q.id)}" title="나중에 다시 볼 문제로 체크">${isChecked ? "🔖 체크됨 (다시보기)" : "🔖 다시보기 체크"}</button>`
+        : "";
+
+      const paMemoHtml = isPA
+        ? `<div class="q-memo-wrap">
+            <div class="q-memo-label">
+              <span>📝 이 문제 나만의 풀이·메모 (약품분석학 전용)</span>
+              <span class="q-memo-saved-hint">입력 시 자동 저장 · 아래 모서리로 크기 조절 가능</span>
+            </div>
+            <textarea class="q-memo-textarea" rows="5" data-qmemo="${escapeHtml(q.id)}" placeholder="여기에 계산 과정, 헷갈린 공식, 다시 볼 포인트를 넉넉하게 적어두세요...">${escapeHtml(qMemoText)}</textarea>
+          </div>`
+        : "";
+
       return `
         <div class="q-item-card ${stateCls}" data-qcard="${escapeHtml(q.id)}">
           <div class="q-item-head">
-            <span class="q-num-badge">Q${idx + 1}</span>
-            ${res === "correct" ? `<span class="q-status-tag ok">✓ 정답</span>` : ""}
-            ${res === "wrong" ? `<span class="q-status-tag no">✕ 오답</span>` : ""}
+            <div class="q-item-head-left">
+              <span class="q-num-badge">Q${idx + 1}</span>
+              ${res === "correct" ? `<span class="q-status-tag ok">✓ 정답</span>` : ""}
+              ${res === "wrong" ? `<span class="q-status-tag no">✕ 오답</span>` : ""}
+            </div>
+            ${paCheckBtnHtml}
           </div>
           <div class="q-stem">${escapeHtml(parsed.stem)}</div>
           ${imgsHtml}
@@ -831,6 +893,7 @@
             <div class="q-ans-head">정답 및 해설 / 암기법</div>
             <div>${escapeHtml(q.a || "정답 정보 없음")}</div>
           </div>
+          ${paMemoHtml}
         </div>
       `;
     }).join("");
@@ -1154,6 +1217,26 @@
   });
 
   dom.quizModalBody.addEventListener("click", (e) => {
+    // Per-question check toggle (약품분석학 전용)
+    const qCheckBtn = e.target.closest("[data-qcheck]");
+    if (qCheckBtn) {
+      const qid = qCheckBtn.dataset.qcheck;
+      const nowChecked = !userState.questionChecks[qid];
+      if (nowChecked) userState.questionChecks[qid] = true;
+      else delete userState.questionChecks[qid];
+      saveState();
+
+      qCheckBtn.classList.toggle("active", nowChecked);
+      qCheckBtn.textContent = nowChecked ? "🔖 체크됨 (다시보기)" : "🔖 다시보기 체크";
+      const card = qCheckBtn.closest(".q-item-card");
+      if (card) card.classList.toggle("is-q-checked", nowChecked);
+
+      const item = ITEM_BY_ID.get(ui.activeQuizCardId);
+      updateQuizModalHeaderStats(item);
+      showToast(nowChecked ? "다시 볼 문제로 체크했습니다." : "문제 체크를 해제했습니다.");
+      return;
+    }
+
     const choiceBtn = e.target.closest(".q-choice-btn");
     if (choiceBtn) {
       const qid = choiceBtn.dataset.qid;
@@ -1189,16 +1272,7 @@
 
       // Update header stats
       const item = ITEM_BY_ID.get(ui.activeQuizCardId);
-      if (item) {
-        const stats = getCardQuizStats(item);
-        dom.quizModalStats.innerHTML = `
-          <span>총 <strong>${stats.total}</strong>문제</span>
-          <span>·</span>
-          <span style="color:#4ade80;">정답 <strong>${stats.ok}</strong></span>
-          <span style="color:#f87171;">오답 <strong>${stats.wrong}</strong></span>
-          <span style="color:#cbd5e1;">미풀이 <strong>${stats.rem}</strong></span>
-        `;
-      }
+      updateQuizModalHeaderStats(item);
       return;
     }
 
@@ -1211,6 +1285,19 @@
         toggleAnsBtn.textContent = panel.hidden ? "정답·해설 보기" : "정답·해설 숨기기";
       }
     }
+  });
+
+  // Per-question memo auto-save (약품분석학 전용)
+  dom.quizModalBody.addEventListener("input", (e) => {
+    const ta = e.target.closest("[data-qmemo]");
+    if (!ta) return;
+    const qid = ta.dataset.qmemo;
+    const val = ta.value;
+    if (val.trim().length > 0) userState.questionMemos[qid] = val;
+    else delete userState.questionMemos[qid];
+    saveState();
+    const item = ITEM_BY_ID.get(ui.activeQuizCardId);
+    updateQuizModalHeaderStats(item);
   });
 
   // Label Custom Modal
@@ -1262,6 +1349,8 @@
           memos: parsed.memos || {},
           highlights: parsed.highlights || {},
           quizResults: parsed.quizResults || {},
+          questionChecks: parsed.questionChecks || {},
+          questionMemos: parsed.questionMemos || {},
           labels: Object.assign({}, DEFAULT_LABELS, parsed.labels || {})
         };
         saveState();

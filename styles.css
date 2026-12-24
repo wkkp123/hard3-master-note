@@ -1934,3 +1934,85 @@ mark.search-hit::before {
   display: block;
   margin: 0 auto;
 }
+
+
+/* ===== 약품분석학 전용: 문제별 체크 & 큰 메모칸 ===== */
+.q-item-head-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.q-check-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.q-check-btn:hover {
+  border-color: #f59e0b;
+  background: #fffbeb;
+  color: #b45309;
+}
+.q-check-btn.active {
+  border-color: #d97706;
+  background: #fef3c7;
+  color: #92400e;
+  box-shadow: 0 1px 4px rgba(217, 119, 6, 0.2);
+}
+.q-item-card.is-q-checked {
+  border: 1.5px solid #f59e0b;
+  background: #fffdf7;
+}
+.q-memo-wrap {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed #cbd5e1;
+}
+.q-memo-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 800;
+  color: #1e40af;
+  margin-bottom: 6px;
+}
+.q-memo-saved-hint {
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+}
+.q-memo-textarea {
+  width: 100%;
+  min-height: 125px;
+  padding: 11px 13px;
+  border-radius: 9px;
+  border: 1.5px solid #bfdbfe;
+  background: #f8fbff;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 13.5px;
+  line-height: 1.6;
+  resize: vertical;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.q-memo-textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+.q-memo-textarea::placeholder {
+  color: #94a3b8;
+}
+.qpm-chk { background: #fef3c7; color: #92400e; }
+.qpm-memo { background: #dbeafe; color: #1e40af; }
