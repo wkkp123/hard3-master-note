@@ -189,28 +189,81 @@
     return item._searchText;
   }
 
-  function applySavedHighlightsToHtml(itemId, html) {
+  function applySavedHighlightsToCard(cardBody, itemId) {
     const list = userState.highlights[itemId];
-    if (!Array.isArray(list) || list.length === 0) return html;
-    let out = html;
+    if (!cardBody || !Array.isArray(list) || list.length === 0) return;
+    const fullText = cardBody.textContent || "";
+
+    // Resolve each highlight to exact [start, end] offsets
+    const resolved = [];
     list.forEach((hl) => {
-      if (!hl || !hl.text || hl.text.length < 2) return;
-      const escaped = hl.text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      const chunks = out.split(/(<[^>]+>)/g);
-      let replaced = false;
-      for (let i = 0; i < chunks.length; i++) {
-        if (chunks[i].startsWith("<")) continue;
-        if (!replaced && new RegExp(escaped).test(chunks[i])) {
-          chunks[i] = chunks[i].replace(
-            new RegExp(escaped),
-            `<mark class="user-hl hl-${hl.color}" data-hl-text="${escapeHtml(hl.text)}" title="클릭하면 형광펜 삭제">$&</mark>`
-          );
-          replaced = true;
+      if (!hl || !hl.text || hl.text.length < 1) return;
+      let start = typeof hl.start === "number" ? hl.start : -1;
+      let end = typeof hl.end === "number" ? hl.end : -1;
+      if (start < 0 || end <= start || fullText.slice(start, end) !== hl.text) {
+        const idx = fullText.indexOf(hl.text);
+        if (idx === -1) return;
+        start = idx;
+        end = idx + hl.text.length;
+      }
+      resolved.push({ start, end, color: hl.color || "yellow", text: hl.text });
+    });
+
+    if (resolved.length === 0) return;
+
+    // Sort descending by start so wrapping from end to start never invalidates earlier offsets
+    resolved.sort((a, b) => b.start - a.start);
+
+    resolved.forEach((hl) => {
+      const walker = document.createTreeWalker(cardBody, NodeFilter.SHOW_TEXT, null);
+      const segments = [];
+      let pos = 0;
+      let node;
+      while ((node = walker.nextNode())) {
+        const len = node.nodeValue.length;
+        const nodeStart = pos;
+        const nodeEnd = pos + len;
+        pos = nodeEnd;
+        if (nodeEnd <= hl.start) continue;
+        if (nodeStart >= hl.end) break;
+        const sliceStart = Math.max(0, hl.start - nodeStart);
+        const sliceEnd = Math.min(len, hl.end - nodeStart);
+        if (sliceEnd > sliceStart) {
+          segments.push({ node, sliceStart, sliceEnd });
         }
       }
-      out = chunks.join("");
+
+      // Wrap segments in reverse order
+      for (let i = segments.length - 1; i >= 0; i--) {
+        const { node: textNode, sliceStart, sliceEnd } = segments[i];
+        const parent = textNode.parentNode;
+        if (!parent) continue;
+        const val = textNode.nodeValue;
+        const before = val.slice(0, sliceStart);
+        const mid = val.slice(sliceStart, sliceEnd);
+        const after = val.slice(sliceEnd);
+        const frag = document.createDocumentFragment();
+        if (before) frag.appendChild(document.createTextNode(before));
+        const mark = document.createElement("mark");
+        mark.className = `user-hl hl-${hl.color}`;
+        mark.dataset.hlStart = String(hl.start);
+        mark.dataset.hlEnd = String(hl.end);
+        mark.dataset.hlText = hl.text;
+        mark.title = "클릭하면 형광펜 삭제";
+        mark.textContent = mid;
+        frag.appendChild(mark);
+        if (after) frag.appendChild(document.createTextNode(after));
+        parent.replaceChild(frag, textNode);
+      }
     });
-    return out;
+  }
+
+  function applySavedHighlightsToAllCards(rootEl) {
+    if (!rootEl) return;
+    rootEl.querySelectorAll("[data-hl-card]").forEach((cardBody) => {
+      const itemId = cardBody.dataset.hlCard;
+      if (itemId) applySavedHighlightsToCard(cardBody, itemId);
+    });
   }
 
   function getCardQuizStats(item) {
@@ -431,17 +484,14 @@
       `;
     }
 
-    const bodyContent = applySavedHighlightsToHtml(
-      item.id,
-      `
-        <div class="card-summary">${item.summary || ""}</div>
-        ${kpHtml}
-        ${formulasHtml}
-        ${tablesHtml}
-        ${mnemonicsHtml}
-        ${trapsHtml}
-      `
-    );
+    const bodyContent = `
+      <div class="card-summary">${item.summary || ""}</div>
+      ${kpHtml}
+      ${formulasHtml}
+      ${tablesHtml}
+      ${mnemonicsHtml}
+      ${trapsHtml}
+    `;
 
     const hlCount = (userState.highlights[item.id] || []).length;
 
@@ -578,6 +628,7 @@
     }
 
     dom.cardsContainer.innerHTML = items.map(renderCardHtml).join("");
+    applySavedHighlightsToAllCards(dom.cardsContainer);
     applySearchHighlights(dom.cardsContainer, ui.search);
   }
 
@@ -753,73 +804,124 @@
     }).join("");
   }
 
-  // ===== Text Highlighter =====
-  let pendingHighlightRange = null;
-  let pendingHighlightCardId = null;
+  // ===== Text Highlighter (Exact DOM Character Offsets + 1/2/3 Shortcuts) =====
+  let pendingHighlight = null; // { cardId, start, end, text }
 
   function hideHlToolbar() {
     dom.hlToolbar.hidden = true;
-    pendingHighlightRange = null;
-    pendingHighlightCardId = null;
+    pendingHighlight = null;
   }
 
-  document.addEventListener("mouseup", () => {
+  function getSelectionOffsetsInCard(cardBody, range) {
+    const preStart = document.createRange();
+    preStart.selectNodeContents(cardBody);
+    preStart.setEnd(range.startContainer, range.startOffset);
+    const rawStart = preStart.toString().length;
+
+    const preEnd = document.createRange();
+    preEnd.selectNodeContents(cardBody);
+    preEnd.setEnd(range.endContainer, range.endOffset);
+    const rawEnd = preEnd.toString().length;
+
+    const rawText = range.toString();
+    const leadTrim = rawText.length - rawText.trimStart().length;
+    const trailTrim = rawText.length - rawText.trimEnd().length;
+    const start = rawStart + leadTrim;
+    const end = rawEnd - trailTrim;
+    const text = rawText.trim();
+    return { start, end, text };
+  }
+
+  function rerenderPreservingScroll() {
+    const contentEl = document.getElementById("contentArea");
+    const savedTop = contentEl ? contentEl.scrollTop : 0;
+    const savedWinY = window.scrollY || 0;
+    updateCountsAndLabels();
+    renderCards();
+    if (contentEl) contentEl.scrollTop = savedTop;
+    if (savedWinY > 0) window.scrollTo(0, savedWinY);
+  }
+
+  function applyPendingHighlight(color) {
+    if (!pendingHighlight) return;
+    const { cardId, start, end, text } = pendingHighlight;
+    if (!userState.highlights[cardId]) userState.highlights[cardId] = [];
+    // Remove any existing highlights overlapping [start, end]
+    userState.highlights[cardId] = userState.highlights[cardId].filter((h) => {
+      if (typeof h.start === "number" && typeof h.end === "number") {
+        return h.end <= start || h.start >= end;
+      }
+      return h.text !== text;
+    });
+    userState.highlights[cardId].push({ start, end, text, color });
+    saveState();
+    rerenderPreservingScroll();
+    window.getSelection()?.removeAllRanges();
+    hideHlToolbar();
+    const colorName = color === "yellow" ? "노란" : color === "green" ? "초록" : "분홍";
+    showToast(`${colorName} 형광펜이 저장되었습니다.`);
+  }
+
+  function erasePendingHighlight() {
+    if (!pendingHighlight) return;
+    const { cardId, start, end, text } = pendingHighlight;
+    if (userState.highlights[cardId]) {
+      userState.highlights[cardId] = userState.highlights[cardId].filter((h) => {
+        if (typeof h.start === "number" && typeof h.end === "number") {
+          return h.end <= start || h.start >= end;
+        }
+        return !text.includes(h.text) && !h.text.includes(text);
+      });
+      saveState();
+      rerenderPreservingScroll();
+    }
+    window.getSelection()?.removeAllRanges();
+    hideHlToolbar();
+    showToast("선택 영역의 형광펜을 지웠습니다.");
+  }
+
+  document.addEventListener("mouseup", (e) => {
+    if (e.target && e.target.closest && e.target.closest("#hlToolbar")) return;
     setTimeout(() => {
       const sel = window.getSelection();
-      if (!sel || sel.isCollapsed) {
+      if (!sel || sel.isCollapsed || sel.rangeCount === 0) {
         hideHlToolbar();
         return;
       }
-      const text = sel.toString().trim();
-      if (text.length < 2 || text.length > 200) {
+      const range = sel.getRangeAt(0);
+      const startEl = range.startContainer.nodeType === 1 ? range.startContainer : range.startContainer.parentElement;
+      const endEl = range.endContainer.nodeType === 1 ? range.endContainer : range.endContainer.parentElement;
+      const startCard = startEl?.closest?.("[data-hl-card]");
+      const endCard = endEl?.closest?.("[data-hl-card]");
+      if (!startCard || !endCard || startCard !== endCard) {
         hideHlToolbar();
         return;
       }
-      const node = sel.anchorNode;
-      const el = node && node.nodeType === 1 ? node : node?.parentElement;
-      const cardBody = el?.closest?.("[data-hl-card]");
-      if (!cardBody) {
+      const { start, end, text } = getSelectionOffsetsInCard(startCard, range);
+      if (text.length < 1 || text.length > 300 || end <= start) {
         hideHlToolbar();
         return;
       }
-      const rect = sel.getRangeAt(0).getBoundingClientRect();
-      pendingHighlightRange = text;
-      pendingHighlightCardId = cardBody.dataset.hlCard;
+      const rect = range.getBoundingClientRect();
+      pendingHighlight = { cardId: startCard.dataset.hlCard, start, end, text };
       dom.hlToolbar.style.top = `${Math.max(8, rect.top + window.scrollY - 46)}px`;
       dom.hlToolbar.style.left = `${Math.max(8, rect.left + window.scrollX + rect.width / 2 - 110)}px`;
       dom.hlToolbar.hidden = false;
     }, 10);
   });
 
+  dom.hlToolbar.addEventListener("mousedown", (e) => {
+    e.preventDefault();
+  });
+
   dom.hlToolbar.addEventListener("click", (e) => {
     const swatch = e.target.closest("[data-color]");
-    if (swatch && pendingHighlightCardId && pendingHighlightRange) {
-      const color = swatch.dataset.color;
-      if (!userState.highlights[pendingHighlightCardId]) userState.highlights[pendingHighlightCardId] = [];
-      userState.highlights[pendingHighlightCardId] = userState.highlights[pendingHighlightCardId].filter(
-        (h) => h.text !== pendingHighlightRange
-      );
-      userState.highlights[pendingHighlightCardId].push({ text: pendingHighlightRange, color });
-      saveState();
-      updateCountsAndLabels();
-      renderCards();
-      window.getSelection()?.removeAllRanges();
-      hideHlToolbar();
-      showToast("형광펜이 저장되었습니다.");
+    if (swatch && pendingHighlight) {
+      applyPendingHighlight(swatch.dataset.color);
       return;
     }
-    if (e.target.closest("#hlEraseSelectionBtn") && pendingHighlightCardId && pendingHighlightRange) {
-      if (userState.highlights[pendingHighlightCardId]) {
-        userState.highlights[pendingHighlightCardId] = userState.highlights[pendingHighlightCardId].filter(
-          (h) => !pendingHighlightRange.includes(h.text) && !h.text.includes(pendingHighlightRange)
-        );
-        saveState();
-        updateCountsAndLabels();
-        renderCards();
-      }
-      window.getSelection()?.removeAllRanges();
-      hideHlToolbar();
-      showToast("선택 영역의 형광펜을 지웠습니다.");
+    if (e.target.closest("#hlEraseSelectionBtn") && pendingHighlight) {
+      erasePendingHighlight();
     }
   });
 
@@ -925,17 +1027,25 @@
       return;
     }
 
-    // Delete single highlight on click
+    // Delete single highlight on click (match exact start/end so same word elsewhere is untouched)
     const mark = e.target.closest("mark.user-hl");
     if (mark) {
+      const sel = window.getSelection();
+      if (sel && !sel.isCollapsed && sel.toString().trim().length > 0) return;
       const cardEl = mark.closest("[data-hl-card]");
       const cardId = cardEl?.dataset.hlCard;
+      const hlStart = Number(mark.dataset.hlStart);
+      const hlEnd = Number(mark.dataset.hlEnd);
       const hlText = mark.dataset.hlText;
-      if (cardId && hlText && userState.highlights[cardId]) {
-        userState.highlights[cardId] = userState.highlights[cardId].filter((h) => h.text !== hlText);
+      if (cardId && userState.highlights[cardId]) {
+        userState.highlights[cardId] = userState.highlights[cardId].filter((h) => {
+          if (!Number.isNaN(hlStart) && !Number.isNaN(hlEnd) && typeof h.start === "number" && typeof h.end === "number") {
+            return !(h.start === hlStart && h.end === hlEnd);
+          }
+          return h.text !== hlText;
+        });
         saveState();
-        updateCountsAndLabels();
-        renderCards();
+        rerenderPreservingScroll();
         showToast("형광펜을 삭제했습니다.");
       }
       return;
@@ -1118,16 +1228,37 @@
     e.target.value = "";
   });
 
-  // Keyboard shortcuts (⌘K / Ctrl+K for search, ESC for modals)
+  // Keyboard shortcuts (⌘K / Ctrl+K for search, 1/2/3 for highlighter, ESC for modals)
   document.addEventListener("keydown", (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
       dom.globalSearch.focus();
       dom.globalSearch.select();
-    } else if (e.key === "Escape") {
+      return;
+    }
+    if (e.key === "Escape") {
       if (!dom.quizModal.hidden) closeQuizModal();
       if (!dom.labelModal.hidden) dom.labelModal.hidden = true;
       hideHlToolbar();
+      return;
+    }
+    // Highlighter quick keys: 1 (yellow), 2 (green), 3 (pink), 0/Backspace/Delete (erase)
+    if (!dom.hlToolbar.hidden && pendingHighlight && !e.metaKey && !e.ctrlKey && !e.altKey) {
+      const tag = (document.activeElement?.tagName || "").toUpperCase();
+      if (tag === "INPUT" || tag === "TEXTAREA") return;
+      if (e.key === "1") {
+        e.preventDefault();
+        applyPendingHighlight("yellow");
+      } else if (e.key === "2") {
+        e.preventDefault();
+        applyPendingHighlight("green");
+      } else if (e.key === "3") {
+        e.preventDefault();
+        applyPendingHighlight("pink");
+      } else if (e.key === "0" || e.key === "Backspace" || e.key === "Delete") {
+        e.preventDefault();
+        erasePendingHighlight();
+      }
     }
   });
 
