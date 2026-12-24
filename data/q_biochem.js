@@ -9,19 +9,19 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-03-q2",
       "q": "[20_3차] 82. 다음 중 Tetramer 형태의 알로스테릭 효소의 일종으로 해당과정의 조절 단계에 작용하는 효소로 적절한 것은?\n① aconitase \n② phosphofructokinase \n③ glucose-6-phosphatase\n④ fructose-1,6-bisphosphatase \n⑤ succinate dehydrogenase",
-      "a": "2",
+      "a": "2\n[개념 해설] Phosphofructokinase-1(PFK-1)은 사량체(tetramer) 알로스테릭 효소로 해당과정의 속도 결정(조절) 단계를 촉매합니다. F2,6BP·AMP·ADP가 활성화하고 ATP·Citrate가 억제합니다.",
       "imgs": []
     },
     {
       "id": "bc-03-q3",
       "q": "[20 국시] 83. 기질수준 인산화(substrate-level phosphorylation)에 의한 ATP 생산이 감소되어 만성 용혈성 빈혈을 보이는 환자에게 결핍되었을 것으로 예상되는 효소는?\n① ATP synthase \n② pyruvate kinase \n③ lactate dehydrogenase\n④ glucose 6-phosphatase \n⑤ pyruvate dehydrogenase",
-      "a": "2",
+      "a": "2\n[개념 해설] 미토콘드리아가 없는 성숙 적혈구는 기질수준 인산화에 의존하므로, Pyruvate kinase(PK) 결핍 시 ATP 생산이 급감해 Na⁺/K⁺-ATPase가 정지하여 만성 용혈성 빈혈이 발생합니다.",
       "imgs": []
     },
     {
       "id": "bc-03-q4",
       "q": "[23 국시] 82. 혈당 조절에 중요한 glycogen의 주요 저장 부위는?\n① 간과 신장 \n② 간과 심장 \n③ 신장과 심장 \n④ 골격근과 간 \n⑤ 골격근과 뇌",
-      "a": "4",
+      "a": "4\n[개념 해설] 글리코겐(Glycogen)의 주요 저장 부위는 간(혈당 유지용)과 골격근(자체 수축 에너지용)입니다.",
       "imgs": []
     },
     {
@@ -39,7 +39,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-03-q7",
       "q": "[24국시 우24_1차]\n82. 탄수화물을 에너지원으로 근육에 저장하는 과정에서 필요한 효소는?\n① aconitase ② glycogen synthase ③ phosphoglucomutase ④ glycogen phosphorylase ⑤ succinate dehydrogenase",
-      "a": "2",
+      "a": "2\n[개념 해설] 글리코겐 합성(Glycogenesis)에서 α-1,4 결합으로 포도당 사슬을 연장하는 핵심 효소는 Glycogen synthase입니다.\n💡 암기법: 글리코겐 합성 = UTP + UDP-glucose pyrophosphorylase + Glycogenin + Glycogen synthase + Branching / 분해 = Glycogen phosphorylase + Debranching!",
       "imgs": []
     },
     {
@@ -51,13 +51,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-03-q9",
       "q": "[우23/21_1차 20 국시] 82. 금식 초기에 일어나는 현상에 관한 설명으로 옳은 것은?\n① insulin 분비 증가 \n② glucagon 분비 감소 \n③ glycogen synthase 활성 증가\n④ glycogen phosphorylase 활성 증가 \n⑤ cAMP-dependent protein kinase A 활성 억제",
-      "a": "4",
+      "a": "4\n[개념 해설] 금식 초기에는 인슐린이 감소하고 글루카곤이 증가하여 Adenylate cyclase → cAMP → PKA 경로를 통해 Glycogen phosphorylase가 인산화 활성화되어 글리코겐 분해가 촉진됩니다.",
       "imgs": []
     },
     {
       "id": "bc-03-q10",
       "q": "[우18_1차] 84. 간으로의 glycogen 합성을 촉진하는 호르몬은?\n① insulin \n② cyclic AMP \n③ glucagon \n④ epinephrine \n⑤ thyroid hormone",
-      "a": "1",
+      "a": "1\n[개념 해설] 식후 분비되는 인슐린(Insulin)은 탈인산화를 유도해 Glycogen synthase를 활성화시켜 간에서의 글리코겐 합성을 촉진합니다. (글루카곤·에피네프린·cAMP는 분해 촉진)",
       "imgs": []
     },
     {
@@ -69,7 +69,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-03-q12",
       "q": "[20_2차] 81. 탄수화물 대사 관련 효소의 결손으로 글리코겐의 분해가 저해되어 나타나는 질환이 아닌 것은?\n①  폰 기에르케병 \n② 맥카들 증후군 \n③ 폼페병 \n④ 고셰병 \n⑤ 코리병",
-      "a": "4",
+      "a": "4\n[개념 해설] 폰 기에르케병(1형, G6Pase), 폼페병(2형, 리소좀 α-1,4-glucosidase), 코리병(3형, debranching), 맥카들병(5형, 근육 phosphorylase)은 당원병이지만, 고셰병(Gaucher)은 스핑고지질(glucocerebroside) 축적질환입니다.\n💡 암기법: 당원병 4대장 — 폰 기르케(1형)=G6Pase / 코리(3형)=Debranching / 맥카들(5형)=근육(Muscle) phosphorylase / 폼페(2형)=리소좀!",
       "imgs": []
     }
   ],
@@ -77,61 +77,61 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-01-q1",
       "q": "[21_2차] 81. 다음 중 Glycolysis에서 일어나지 않는 반응은?\n① 인산화반응 (phosphorylation) \n② 가인산분해 (phosphorolysis) \n③ 산화반응 (oxidation)\n④ 탈수반응 (dehydration) \n⑤ 이성화반응 (isomerization)",
-      "a": "2",
+      "a": "2\n[개념 해설] 해당과정(Glycolysis)에서는 인산화, 산화, 탈수(enolase), 이성화 반응은 모두 일어나지만, 가인산분해(phosphorolysis)는 일어나지 않습니다.\n💡 암기법: 물 대신 Pi로 결합을 끊는 가인산분해는 해당과정이 아니라 글리코겐 분해(glycogen phosphorylase) 반응!",
       "imgs": []
     },
     {
       "id": "bc-01-q2",
       "q": "[19_1차] 81. Glycolysis에 관여하지 않는 효소는?\n① Aldolase \n② Gluconokinase \n③ Enolase \n④ Pyruvate kinase \n⑤ Phosphoglucose isomerase",
-      "a": "2",
+      "a": "2\n[개념 해설] Aldolase, Enolase, Pyruvate kinase, Phosphoglucose isomerase는 모두 해당과정(10단계) 효소이지만, Gluconokinase는 해당과정 효소가 아닙니다.",
       "imgs": []
     },
     {
       "id": "bc-01-q3",
       "q": "[23_1차] 82. Glycolysis 과정 중 ATP를 소모하는 단계는?\n① Glucose → glucose-6-phosphate\n② Glucose-6-phosphate → fructose-6-phosphate\n③ Dihydroxyacetone phosphate → glyceraldehyde-3- phosphate\n④ Glyceraldehyde-3-phosphate → 1,3-bisphosphoglycerate\n⑤ 1,3-bisphosphoglycerate → 3-phosphoglycerate",
-      "a": "1",
+      "a": "1\n[개념 해설] 해당과정에서 ATP를 소비하는 단계는 ① Glucose → G6P (Hexokinase)와 ② F6P → F1,6BP (PFK-1)입니다.\n💡 암기법: 해당과정 ATP Kinase 4형제 — 앞부분 2명(Hexokinase, PFK-1) = ATP 씀(-2 ATP) / 뒷부분 2명(Phosphoglycerate kinase, Pyruvate kinase) = ATP 범(+4 ATP)!",
       "imgs": []
     },
     {
       "id": "bc-01-q4",
       "q": "[18_2차] 87. 해당과정을 조절할 때 사용되는 주요 효소인 hexokinase, pyruvate kinase, phosphofrutokinase-1이 관여 하는 대사반응의 특징은?\n① 비가역반응 \n② 가역반응 \n③ ATP 생성반응 \n④ NADH 생성반응 \n⑤ 산화반응",
-      "a": "1",
+      "a": "1\n[개념 해설] Hexokinase(HK), Phosphofructokinase-1(PFK-1), Pyruvate kinase(PK)는 해당과정의 3대 비가역(조절) 효소입니다.",
       "imgs": []
     },
     {
       "id": "bc-01-q5",
       "q": "[26국시]\n**81.** glycolysis에서 ATP를 소비하는 비가역적인 과정을 촉매하는 효소는? \n① enolase \n② aldolase \n③ pyruvate kinase \n④ phosphofructokinase \n⑤ phosphoglucose isomerase",
-      "a": "4",
+      "a": "4\n[개념 해설] 해당과정 3대 비가역 효소 중 ATP를 소비하는 효소는 Hexokinase와 Phosphofructokinase-1(PFK-1, 속도 결정 단계)입니다. Pyruvate kinase는 비가역이지만 ATP를 생성합니다.\n💡 암기법: 해당과정 ATP Kinase 4형제 — 앞부분 2명(Hexokinase, PFK-1) = ATP 소비 / 뒷부분 2명(PGK, PK) = ATP 생성!",
       "imgs": []
     },
     {
       "id": "bc-01-q6",
       "q": "[우24_1차]\n81. 효소 반응에 무기질이 요구되며, 결손 시 만성 용혈성 빈혈을 유발하는 glycolysis의 효소는 무엇인가? \n① hexokinase \n② aldolase \n③ enolase \n④ phosphofructokinase-1 \n⑤ pyruvate kinase",
-      "a": "5",
+      "a": "5\n[개념 해설] Pyruvate kinase(PK)는 무기질(Mg²⁺/K⁺)을 요구하며, 결손 시 미토콘드리아가 없는 성숙 적혈구에서 기질수준 인산화 ATP 생산이 급감해 Na⁺/K⁺-ATPase가 정지되어 만성 용혈성 빈혈을 유발합니다.",
       "imgs": []
     },
     {
       "id": "bc-01-q7",
       "q": "[21_1차] 81. glycolysis에서 비가역단계의 촉매 효소는?\n① aldolase, phosphoglycerate mutase \n② enolase, glucokinase\n③ pyruvate kinase, triose phosphate isomerase\n④ phosphoglycerate kinase, phosphoglucose isomerase \n⑤ pyruvate kinase, phosphofructokinase",
-      "a": "5",
+      "a": "5\n[개념 해설] 해당과정의 3대 비가역 효소는 Hexokinase(Glucokinase), Phosphofructokinase-1(PFK-1), Pyruvate kinase(PK)입니다. 보기 중 두 효소가 모두 비가역인 것은 ⑤번뿐입니다.",
       "imgs": []
     },
     {
       "id": "bc-01-q8",
       "q": "[경24_1차]\n81. glycolysis에서 2ATP를 생성하는 비가역단계의 촉매 효소는?\n(1) hexokinase\n(2) phosphofructokinase-1\n(3) phosphoglycerate kinase\n(4) pyruvate kinase\n(5) enolase",
-      "a": "4",
+      "a": "4\n[개념 해설] Pyruvate kinase(PK)는 PEP → Pyruvate 비가역 단계를 촉매하며 기질수준 인산화로 2 ATP를 생성합니다. (PGK도 ATP를 생성하지만 가역 단계)\n💡 암기법: 해당과정 ATP Kinase 4형제 — 뒷부분 2명(Phosphoglycerate kinase, Pyruvate kinase) = ATP 범(+4 ATP), 이 중 비가역은 Pyruvate kinase!",
       "imgs": []
     },
     {
       "id": "bc-01-q9",
       "q": "[21 국시] 81. glycolysis에서 ATP를 소비하는 비가역단계의 촉매 효소는?\n① enolase, glucokinase \n② hexokinase, phosphofructokinase\n③ aldolase, phosphoglycerate mutase \n④ pyruvate kinase, triose phosphate isomerase\n⑤ phosphoglycerate kinase, phosphoglucose isomerase",
-      "a": "2",
+      "a": "2\n[개념 해설] 해당과정에서 ATP를 소비하는 비가역 단계 효소는 Hexokinase(Glucose → G6P)와 Phosphofructokinase-1(F6P → F1,6BP)입니다.\n💡 암기법: 해당과정 ATP Kinase 4형제 — 앞부분 2명(Hexokinase, PFK-1) = ATP 씀(-2 ATP)!",
       "imgs": []
     },
     {
       "id": "bc-01-q10",
       "q": "[우23_1차] 82. glycolysis에서 ATP를 생성하는 단계에서의 촉매 효소는?\n① hexokinase, phosphofructikinase \n② phosphotiose isomerase, pyruvate kinase\n③ phosphoglycerate mutase, hexokinase \n④ enolase, phosphoglycerate kinase\n⑤ phosphoglycerate kinase, pyruvate kinase",
-      "a": "5",
+      "a": "5\n[개념 해설] 해당과정에서 기질수준 인산화로 ATP를 생성하는 효소는 Phosphoglycerate kinase(PGK)와 Pyruvate kinase(PK) 2종입니다.\n💡 암기법: 해당과정 ATP Kinase 4형제 — 뒷부분 2명(Phosphoglycerate kinase, Pyruvate kinase) = ATP 범(+4 ATP)!",
       "imgs": []
     },
     {
@@ -143,31 +143,31 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-01-q12",
       "q": "[우18_2차 우19_1차] 81. 해당과정에 대한 설명으로 옳은 것은?\n가. glucose 1 분자의 분해는 2분자의 lactate와 4분자의 알짜 ATP를 형성한다.\n나. ATP가 생성되면 중간 생성단계는 없다.\n다. pyruvate kinase는 phosphoenol pyruvate 형성에 필요하다.\n라. 중간생성물의 대부분은 인산 ester이며 세포에서 중간생성물의 형태로 이탈하지 않는다.\n① 가,나,다 \n② 가,다 \n③ 나,라 \n④ 라 \n⑤ 가,나,다,라",
-      "a": "4",
+      "a": "4\n[개념 해설] 해당과정 중간생성물은 대부분 음전하 인산 ester여서 세포막을 통과해 이탈하지 못합니다(라 옳음). 가: 포도당 1분자당 총 4 ATP 생성 - 2 소비 = 알짜 2 ATP(4 ATP 오답). 다: Pyruvate kinase는 PEP를 피루브산으로 전환(PEP 형성은 Enolase).",
       "imgs": []
     },
     {
       "id": "bc-01-q13",
       "q": "[우24_3차]\n81. 다음 중 glycolysis에서 에너지 준위가 높은 물질은 무엇인가? \n① fructose-6-phosphate \n② 3-phosphoglycerate \n③ glucose-6-phosphate \n④ phosphoenolpyruvate \n⑤ glyceraldehyde 3-phosphate",
-      "a": "4",
+      "a": "4\n[개념 해설] Enolase의 탈수반응으로 생성되는 PEP(Phosphoenolpyruvate)는 해당과정 중 에너지 준위가 매우 높은 고에너지 인산화합물이며, 이후 Pyruvate kinase에 의해 ATP를 생성합니다.",
       "imgs": []
     },
     {
       "id": "bc-01-q14",
       "q": "[경25_3차]\n81. glycolysis에서 물 한분자가 빠져나가는데 관여하는 효소는?\n① enolase\n② hexokinase\n③ pyruvate kinase\n④ aldolase\n⑤ pyruvate carboxylase",
-      "a": "1",
+      "a": "1\n[개념 해설] Enolase는 2-phosphoglycerate(2-PG)에서 물(H₂O) 1분자가 빠져나가는 탈수반응을 촉매하여 고에너지 물질인 PEP(Phosphoenolpyruvate)를 생성합니다.",
       "imgs": []
     },
     {
       "id": "bc-01-q15",
       "q": "[우18_3차] 90. 근육에서 anaerobic glycolysis의 최종산물은?\n① lactic acid \n② pyruvate \n③ acetyl CoA \n④ CO2 \n⑤ glyceraldehyde",
-      "a": "1",
+      "a": "1\n[개념 해설] 인체 근육에서 혐기적 해당과정(anaerobic glycolysis)의 최종 산물은 Lactate dehydrogenase에 의해 생성되는 젖산(lactic acid)입니다.",
       "imgs": []
     },
     {
       "id": "bc-01-q16",
       "q": "[24졸시]\n5. glucose가 glucose 투과효소에 의하여 적혈구 내로 이동하는 수송 방식은?\n① 단순확산 ② 촉진확산 ③ 1차 능동수송 ④ 2차 능동수송 ⑤ 삼투현상",
-      "a": "2",
+      "a": "2\n[개념 해설] 적혈구에서 포도당이 포도당 투과효소(GLUT)를 통해 세포 내로 이동하는 수송 방식은 에너지를 쓰지 않는 촉진확산입니다.",
       "imgs": []
     }
   ],
@@ -181,13 +181,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-04-q2",
       "q": "[우19_2차] 86. glycolysis에 대한 설명으로 옳은 것은?\n가. galactose, mannose, fructose와 같은 당류도 당분해 과정에 참여할 수 있다.\n나. 당분해반응의 반응의 속도와 조절되는 방법은 생물의 종에 따라 다르고, 생물종 사이의 가장 중요한 차이는 생성물인 피부르산이 이용되는 방법이다.\n다. 이 경로의 시작반응은 글루코오스의 6번 탄소에 인산화로 시작하는데, 이 과정은 열역학적으로 불리하며 이때 ATP가 필요하다.\n라. 당분해 과정에서 글루코오스 분자의 전체 대사에너지가 고에너지 화합물인 ATP로 전환 된다.\n①  가,나,다 \n② 가,다 \n③ 나,라 \n④ 라 \n⑤ 가,나,다,라",
-      "a": "1",
+      "a": "1\n[개념 해설] 갈락토스·만노스·과당도 해당과정에 진입 가능하며(가), 피루브산의 이용 경로는 생물종마다 다르고(나), 첫 단계인 포도당 6번 탄소 인산화에는 ATP가 필요합니다(다). 포도당의 전체 에너지가 모두 ATP로 전환되지는 않으므로 라는 오답입니다.",
       "imgs": []
     },
     {
       "id": "bc-04-q3",
       "q": "[우18_1차] 81. 혐기적 조건에서 glucose 분해과정은?\n① HMP shunt \n② glycogenesis \n③ glycogenolysis \n④ citric acid cycle \n⑤ Embden-Meyerhof pathway",
-      "a": "5",
+      "a": "5\n[개념 해설] 포도당이 피루브산으로 분해되는 해당과정(Glycolysis)의 다른 이름이 바로 Embden-Meyerhof pathway입니다.",
       "imgs": []
     },
     {
@@ -199,7 +199,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-04-q5",
       "q": "[23 국시] 83. 항균제인 chloramphenicol, 항말라리아제인 primaquine 복용 시에 hemolytic anemia를 일으키는 유전질환이 있는 환자에게 결핍된 효소는?\n① hexokinase \n② galactokinase \n③ glucose-6-phosphatase\n④ glycogen phosphorylase \n⑤ glucose-6-phosphate dehydrogenase",
-      "a": "5",
+      "a": "5\n[개념 해설] G6PD(Glucose-6-phosphate dehydrogenase) 결핍 환자가 항균제(chloramphenicol)나 항말라리아제(primaquine) 등 산화 스트레스 약물을 복용하면 NADPH 부족으로 적혈구 글루타티온(GSH) 환원이 안 되어 용혈성 빈혈이 발생합니다.",
       "imgs": []
     },
     {
@@ -211,13 +211,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-04-q7",
       "q": "[21 국시] 82. 다음 효소들이 관여하는 대사 과정은?\n• UDP-glucose pyrophosphorylase \n• branching enzyme (4 : 6 transferase) \n• phosphoglucomutase\n① glycogenesis \n② glycosylation \n③ glycogenolysis \n④ gluconeogenesis \n⑤ galactose degradation",
-      "a": "1",
+      "a": "1\n[개념 해설] UDP-glucose pyrophosphorylase, Branching enzyme(4:6 transferase), Phosphoglucomutase는 모두 글리코겐 합성(Glycogenesis)에 관여하는 효소들입니다.\n💡 암기법: 합성 전용 = UTP + UDP-glucose pyrophosphorylase + Glycogenin + Glycogen synthase + Branching! (Phosphoglucomutase는 양쪽 공통)",
       "imgs": []
     },
     {
       "id": "bc-04-q8",
       "q": "[우23_2차] 82. 다음 효소들이 관여하는 대사 과정은?\n glycogen phosphorylase  debranching enzyme  phosphoglucomutase\n① glycogenesis \n② glycoslylation \n③ glycogenolysis \n④ gluconeogensis \n⑤ galactose degration",
-      "a": "3",
+      "a": "3\n[개념 해설] Glycogen phosphorylase(α-1,4 가인산분해), Debranching enzyme(α-1,6 가지 제거), Phosphoglucomutase(G1P→G6P)는 글리코겐 분해(Glycogenolysis) 효소들입니다.\n💡 암기법: 분해 전용 = Glycogen phosphorylase + Debranching! (Phosphoglucomutase는 양쪽 공통)",
       "imgs": []
     },
     {
@@ -235,7 +235,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-04-q11",
       "q": "[경23_2차 우23_3차] 84. glucose 6-phosphate를 출발물질로 하는 대사과정으로, 지방합성이 많이 일어나는 liver, adipose, mammary gland에서 필요한 NADPH를 주로 공급하는 것은?\n① citric acid cycle \n② glycogenesis \n③ glycolysis \n④ ketogenesis \n⑤ pentose phosphate pathway",
-      "a": "5",
+      "a": "5\n[개념 해설] 오탄당 인산 경로(Pentose Phosphate Pathway, HMP shunt)는 세포질에서 G6P로 시작하여 지방산·스테로이드 합성 등에 필요한 NADPH와 Ribose-5-phosphate를 공급합니다.\n💡 암기법: HMP shunt = 조효소 NADP⁺ → NADPH(지방산·스테로이드 합성, CYP450, GSH 환원) & Ribose-5-P!",
       "imgs": []
     },
     {
@@ -247,13 +247,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-04-q13",
       "q": "[23_2차] 82. 오탄당 인산 경로 및 말산(malate)에서 피루브산 (pyruvate)로 전환될 때 공통적으로 생성되는 물질은?\n① ATP \n② GTP \n③ NADH \n④ NADPH \n⑤ ribose-5-phosphate",
-      "a": "4",
+      "a": "4\n[개념 해설] 오탄당 인산 경로(HMP shunt)와 말산(Malate) → 피루브산(Pyruvate) 전환 반응에서 공통적으로 생성되는 환원 조효소는 NADPH입니다.",
       "imgs": []
     },
     {
       "id": "bc-04-q14",
       "q": "[20_2차] 82. Pentose Phosphate Pathway를 통하여 얻어지는 중요한 생성물 두 가지는?\n① NADH, ATP \n② NADH, GTP \n③ NADPH, ATP \n④ NADPH, GTP \n⑤ NADPH, ribose-5-phosphate",
-      "a": "5",
+      "a": "5\n[개념 해설] Pentose Phosphate Pathway(HMP shunt)의 2대 핵심 산물은 환원제인 NADPH와 핵산 합성 전구체(PRPP)가 되는 Ribose-5-phosphate입니다.\n💡 암기법: HMP shunt = NADPH & Ribose-5-P!",
       "imgs": []
     },
     {
@@ -265,67 +265,67 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-04-q16",
       "q": "[우20_1차] 87. 어느 환자가 항말라리아제제를 복용한 후 적혈구의 용혈성이 높아져 용혈현상을 초래하였다. 이 환자에게 선천적으로 결핍된 효소는?\n① transketolase \n② transaldolase \n③ gluconolactone hydrolase\n④ glucose – 6 – P dehydrogenase \n⑤ phosphogluconate dehydrogenase",
-      "a": "4",
+      "a": "4\n[개념 해설] 항말라리아제(primaquine) 복용 후 용혈성 빈혈을 일으키는 유전질환은 HMP shunt의 속도 결정 효소인 G6PD(Glucose-6-phosphate dehydrogenase) 결핍증입니다.",
       "imgs": []
     },
     {
       "id": "bc-04-q17",
       "q": "[18_2차] 88. glucose 6-phosphate dehydrogenase 결핍시 나타나는 증상은?\n① 적혈구 파괴 \n② 적혈구의 glycolysis 증가 \n③ 지방세포의 지방합성 증가\n④ 근육세포의 glycogen 분배 증가 \n⑤ 간세포의 지방합성 증가",
-      "a": "1",
+      "a": "1\n[개념 해설] G6PD 결핍 시 HMP shunt에서 NADPH 생성이 감소하여 적혈구 내 글루타티온(GSH)을 환원·재생하지 못하므로 산화 손상에 의해 적혈구 파괴(용혈성 빈혈)가 나타납니다.",
       "imgs": []
     },
     {
       "id": "bc-04-q18",
       "q": "[경24_2차]\n81. glucose의 직접적 산화작용으로 NADPH를 생성해 생체 내 환원적 환경을 제공하며 ribose 5-phosphate를 생성하는 것은?**\n① glycolysis\n② beta oxidation\n③ phosphoglycerate kinase\n④ HMP shunt (pentose phosphate pathway)\n⑤ enolase",
-      "a": "4",
+      "a": "4\n[개념 해설] 세포질에서 포도당(G6P)의 직접 산화를 통해 NADPH(환원적 환경 제공)와 Ribose-5-phosphate를 생성하는 경로는 HMP shunt(Pentose phosphate pathway)입니다.\n💡 암기법: HMP shunt = NADPH & Ribose-5-P!",
       "imgs": []
     },
     {
       "id": "bc-04-q19",
       "q": "[19_1차] 83. 간에서 지방산 산화로 생성되는 아세틸-CoA (Acetyl-CoA)는 다음중 어느 효소를 활성화시켜서 당신생(gluconeogenesis)을 증가시키는가?\n① 당(glucose)의 합성 전구체 생성 \n② Pyruvate carboxylase 활성\n③ Phosphoenolpyruvate carboxylase 활성 \n④ Pyruvate kinase 저해 \n⑤ Phosphofructokinase-2 저해",
-      "a": "2",
+      "a": "2\n[개념 해설] 간에서 지방산 β-산화로 생성된 Acetyl-CoA는 당신생합성 첫 우회 효소인 Pyruvate carboxylase(Pyruvate → OAA)를 알로스테릭 활성화시켜 당신생을 촉진합니다.",
       "imgs": []
     },
     {
       "id": "bc-04-q20",
       "q": "[18_2차] 90. 당신생반응 (gluconeogenesis)의 전구체가 아닌 것은?\n① Acetate \n② Glycerol \n③ Lactate \n④ α-Ketoglutarate \n⑤ Oxaloacetate",
-      "a": "1",
+      "a": "1\n[개념 해설] 당신생합성(Gluconeogenesis)의 전구체는 Lactate, Glycerol, 아미노산, TCA 중간체(OAA, α-KG)이며, Acetate(Acetyl-CoA)와 짝수 지방산은 포도당으로 순합성될 수 없어 전구체가 아닙니다.",
       "imgs": []
     },
     {
       "id": "bc-04-q21",
       "q": "[23 졸시 경23_3차] 82. gluconeogenesis 과정 중, pyruvate가 oxaloacetate로 전환되기 위하여 필요한 비타민은?\n① Vit. B1 (thiamine) \n② Vit. B3 (niacin) \n③ Vit. B7 (biotin) \n④ Vit. C \n⑤ Vit. D",
-      "a": "3",
+      "a": "3\n[개념 해설] 당신생합성에서 Pyruvate → Oxaloacetate를 촉매하는 Pyruvate carboxylase의 필수 조효소(비타민)는 Biotin(Vit B₇)입니다.",
       "imgs": []
     },
     {
       "id": "bc-04-q22",
       "q": "[20_3차] 81. Glucose 신생합성 중 최종적으로 glucose-6-phosphate가 glucose로 전환되는 장소는?\n① 소포체 \n② 세포질 \n③ 글라이옥시좀 \n④ 미토콘드리아 기질 \n⑤ 미토콘드리아 내막",
-      "a": "1",
+      "a": "1\n[개념 해설] 당신생합성 최종 단계인 G6P → Glucose는 Glucose-6-phosphatase에 의해 소포체(ER)에서 일어납니다.\n💡 암기법: 양다리 대사 3형제(당신생·요소·헴) — 당신생합성은 Pyruvate→OAA만 미토콘드리아, 중간은 세포질, G6P→Glc만 소포체(ER)!",
       "imgs": []
     },
     {
       "id": "bc-04-q23",
       "q": "[19 국시] 82. 신생아 선천성대사질환 검사 과정을 통해 혈액과 소변에서과량의 galactose가 검출되었고, 간손상, 백내장, 신경장애 발생을 예방하기 위해 제한식이가 필요한 질환임이 확인되었다. 이 질환을 출산 전에 미리 진단하고 싶다면 어떤 효소를 검사해야 하는가?\n① sucrase \n② hexokinase \n③ fructokinase\n④ galactosyltransferase \n⑤ galactose 1-phosphate uridylyltransferase",
-      "a": "5",
+      "a": "5\n[개념 해설] 혈액·소변의 과량 갈락토스, 간손상, 백내장, 신경장애를 보이는 상염색체 열성 질환은 갈락토스혈증(Galactosemia)이며, 결핍 효소는 Galactose-1-phosphate uridylyltransferase(GALT)입니다.",
       "imgs": []
     },
     {
       "id": "bc-04-q24",
       "q": "[19_1차] 82. 다음설명에 해당되는 질환은?\n• 유제품 소화에 장애가 있어서 설사와 가스 차는 증상이 있음\n• 북유럽사람들에 비해 아시아, 아프리카계 사람들에게 흔하게 나타난다.\n① von Gierke&#x27;s disease \n② lactose intolerance \n③ Maltose intolerance\n④ Galactosemia \n⑤ isomaltase-sucrase deficiency",
-      "a": "2",
+      "a": "2\n[개념 해설] 아시아·아프리카계에 흔하며 유제품 섭취 시 복부팽만·가스·설사를 유발하는 질환은 Lactase(β-galactosidase) 결핍에 의한 유당불내증(Lactose intolerance)입니다.",
       "imgs": []
     },
     {
       "id": "bc-04-q25",
       "q": "[우20_2차] 83. glutamate가 대사를 통해 α-ketoglutarate와 NH4+로 전환시키는 반응은?\n① β-oxidation \n② glycogenesis \n③ glycogenolysis \n④ transamination \n⑤ gluconeogenesis",
-      "a": "4",
+      "a": "4\n[개념 해설] Glutamate가 α-ketoglutarate와 NH₄⁺로 전환되는 반응은 아미노산 질소 대사의 핵심인 아미노기 전이(transamination) / 산화적 탈아미노화 과정입니다.",
       "imgs": []
     },
     {
       "id": "bc-04-q26",
       "q": "[경19_1차] (84-85) 사람의 세포에서 다음과 같은 현상이 관찰되었다.\n가) glucose transporter 4의 cytosol에서 세포표면으로의 이동 감소\n나) 혈중 glucose의 세포내 이동 감소 \n다) glycolysis감소\n라) pentose phosphate pathway 감소\n 마) acetoacetate, β-hydroxybutyrate 생성증가\n84. 상기현상과 관련성이 높은 호르몬은?\n① cortisol \n② insulin \n③ oxytocin \n④ renin \n⑤ thyroxine\n85. 상기현상과 관련되어 있는 질병은?\n① 당뇨 \n② 치매 \n③ 암 \n④ 고혈압 \n⑤ 관절염",
-      "a": "2,1",
+      "a": "2,1\n[개념 해설] 인슐린(Insulin) 결핍 또는 저항성 시 GLUT4의 세포막 이동 감소 → 혈중 포도당 유입·해당·HMP shunt 감소 및 과잉 Acetyl-CoA로 케톤체(acetoacetate, β-hydroxybutyrate) 생성 증가가 나타나며, 이는 당뇨병의 전형적 소견입니다.",
       "imgs": []
     },
     {
@@ -357,31 +357,31 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-05-q3",
       "q": "[19_3차] 86. 보조효소 NAD+와 FAD를 정상적으로 유지하기 위하여 필요한 비타민의 종류로 알맞은 것은?\n① Vit. B1, Vit. B2 \n② Vit. B2, Vit. B3 \n③ Vit. B3, Vit. B4 \n④ Vit. B4, Vit. B5 \n⑤ Vit. B5, Vit. B6",
-      "a": "2",
+      "a": "2\n[개념 해설] 보조효소 NAD⁺(NADP⁺)는 Vit B₃(Niacin)에서, FAD(FMN)는 Vit B₂(Riboflavin)에서 유래합니다.\n💡 암기법: NAD⁺ = Niacin (B₃, N-N) / FAD = Riboflavin (B₂, Flavin-F)!",
       "imgs": []
     },
     {
       "id": "bc-05-q4",
       "q": "[20_2차] 83. Valinomycin, gramicidin A는 이온 운반체로 미토콘드리아 내막에 통로를 형성하여 양성자 기울기를 감소시킴으로써 동반작용을 억제하는 기능으로 항생제로 사용된다. 이들 성분이 억제하는 과정은?\n① 전자 전달계 \n② TCA cycle \n③ 산화적 인산화 \n④ Glyoxylate Cycle \n⑤ Gluconeogenesis",
-      "a": "3",
+      "a": "3\n[개념 해설] Valinomycin, Gramicidin A 같은 이온 운반체(짝풀림제, uncoupler)는 미토콘드리아 내막의 양성자 기울기(H⁺ gradient)를 소멸시켜 산화적 인산화(ATP 합성)를 억제합니다.",
       "imgs": []
     },
     {
       "id": "bc-05-q5",
       "q": "[24졸시]\n2. 전자전달계에서 전자 운반체로써 역할을 하는 인자를 모두 고른 것은?\n가. coenzyme Q 나. cytochrome 다. acetyl-CoA 라. NADPH\n① 가, 나 ② 가, 다 ③ 가, 라 ④ 나, 다 ⑤ 나, 라",
-      "a": "1",
+      "a": "1\n[개념 해설] 미토콘드리아 전자전달계(ETC)의 전자운반체는 Coenzyme Q(Ubiquinone), Cytochrome(b, c₁, c, a, a₃), Fe-S 단백질입니다. Acetyl-CoA와 NADPH는 전자전달계 운반체가 아닙니다.",
       "imgs": []
     },
     {
       "id": "bc-05-q6",
       "q": "[20_3차] 83. 호기성 조건에서 glycogen 한 분자가 분해되어 glucose-6-phosphate이 된 후, Malate-Aspartate Shuttle을 거쳐 생성되는 ATP 생산량은?\n① 2 \n② 3 \n③ 30 \n④ 32 \n⑤ 33",
-      "a": "5",
+      "a": "5\n[개념 해설] 글리코겐 분해로 얻은 G6P는 Hexokinase 단계(-1 ATP)를 건너뛰므로 해당과정에서 알짜 3 ATP를 얻으며, Malate-Aspartate 셔틀을 거친 호기성 조건에서 신 기준 총 33 ATP(구 기준 39 ATP)를 생산합니다.",
       "imgs": []
     },
     {
       "id": "bc-05-q7",
       "q": "[우18_4차] 89. Second messenger가 아닌 것은?\n① Ca2+ \n② PIP2 \n③ cAMP \n④ cGMP \n⑤ cGTP",
-      "a": "5",
+      "a": "5\n[개념 해설] 대표적인 세포 내 2차 전령자(second messenger)는 cAMP, cGMP, Ca²⁺, IP₃, DAG(PIP₂ 관련)이며, cGTP는 2차 전령자가 아닙니다.",
       "imgs": []
     }
   ],
@@ -389,7 +389,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-13-q1",
       "q": "[18_3차] 88. pyruvate dehydrogenase complex의 활성 억제와 관련된 물질은?\n①ATP \n② pyruvate \n③ ADP \n④ malate \n⑤ succinate",
-      "a": "1",
+      "a": "1\n[개념 해설] 피루브산 탈수소효소 복합체(PDH complex)는 고에너지 신호인 고농도 ATP, NADH, Acetyl-CoA에 의해 활성이 억제됩니다.",
       "imgs": []
     },
     {
@@ -425,31 +425,31 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-13-q7",
       "q": "[22_1차 21 국시] 83. glucose 6-phosphatase 결핍으로 발생하는 질환은?\n① galactosemia \n② Pompe disease \n③ McArdle syndrome\n④ von Gierke disease \n⑤ mucopolysaccharidosis",
-      "a": "4",
+      "a": "4\n[개념 해설] Glucose-6-phosphatase 결핍으로 발생하는 제1형 당원병은 Von Gierke disease입니다.\n💡 암기법: 당원병 4대장 — 폰 기르케(1형)=G6Pase(저혈당·간비대) / 폼페(2형)=리소좀 / 코리(3형)=Debranching / 맥카들(5형)=근육 phosphorylase.",
       "imgs": []
     },
     {
       "id": "bc-13-q8",
       "q": "[우18_1차] 85. glucose-6-phosphatase의 결핍으로 glycogen이 체내에 과다하게 축적되어 저혈당을 일으키는 질환은?\n① Pompe병 \n② Tauri병 \n③ Forbes병 \n④ Andersen병 \n⑤ von Gierke병",
-      "a": "5",
+      "a": "5\n[개념 해설] Glucose-6-phosphatase 결핍으로 간·신장에 글리코겐이 축적되고 공복 저혈당이 나타나는 질환은 Von Gierke병(제1형 당원병)입니다.\n💡 암기법: 폰 기르케(1형) = G6Pase(저혈당·간비대).",
       "imgs": []
     },
     {
       "id": "bc-13-q9",
       "q": "[19_3차] 85. glucose-6-phosphatase의 결손으로 글리코겐이 정상적으로 분해되지 못하여 간 비대, 저혈당증, 과요산혈증이 나타나는 질환은?\n① 폼페병 \n② 코리병 \n③ 맥카들 증후군 \n④ 갈락토오스혈증 \n⑤ 폰 기에르케병",
-      "a": "5",
+      "a": "5\n[개념 해설] Glucose-6-phosphatase 결손으로 간 비대, 심한 저혈당증, 과요산혈증이 나타나는 질환은 제1형 당원병인 폰 기에르케병(Von Gierke disease)입니다.\n💡 암기법: 폰 기르케(1형) = G6Pase(저혈당·간비대).",
       "imgs": []
     },
     {
       "id": "bc-13-q10",
       "q": "[경19_1차 경23_2차 우23_3차] 81. 다양한 종류의 약물이 효소를 억제하여 작용한다. 효소의 kinetics 실험을 했을 때, 겉보기 Km 값이 증가하고, 겉보기 Vmax는 일정한 가역적 억제의 효과는?\n① 무경쟁 억제제 (uncompetitive inhibitor) \n② 비경쟁 억제제 (noncompetitive inhibitor)\n③ 경쟁 억제제 (Competitive inhibitor) \n④ 자살 불활성제 (suicide inactivator)\n⑤ 혼합 억제제 (mixted inhibitor)",
-      "a": "3",
+      "a": "3\n[개념 해설] 경쟁적 저해제(Competitive inhibitor)는 활성부위에 결합하므로 기질 증량으로 극복 가능해 Vmax는 일정하고 겉보기 Km 값만 증가합니다.\n💡 암기법: 경쟁적 = 기질 많이 넣으면 이김 → Vmax 불변, Km↑ / 비경쟁적 = Vmax↓, Km 불변.",
       "imgs": []
     },
     {
       "id": "bc-13-q11",
       "q": "[18_3차] 85. 효소의 kinetics 실험을 했을 때, 겉보기 Km 값이 증가하고, 겉보기 Vmax 는 일정한 가역적 억제의 효과는?\n① 무경쟁 억제제 (uncompetitive inhibitor) \n② 비경쟁 억제제 (noncompetitive inhibitor)\n③ 경쟁 억제제 (competitive inhibitor) \n④ 자살 불활성제 (suicide inactivator)\n⑤ 혼합억제제 (mixed inhibitor)",
-      "a": "3",
+      "a": "3\n[개념 해설] 겉보기 Km이 증가하고 Vmax는 변하지 않는 가역적 저해는 효소의 활성부위에서 기질과 경쟁하는 경쟁 억제제(Competitive inhibitor)의 특징입니다.\n💡 암기법: 경쟁적 = Vmax 불변, Km↑ / 비경쟁적 = Vmax↓, Km 불변.",
       "imgs": []
     },
     {
@@ -485,13 +485,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-13-q17",
       "q": "[우23_1차] 87. homogentisate 1,2-dioxygenase 결핍으로 인한 질환은?\n① 페닐케토뇨증 \n② 백색증 \n③ 알캅톤뇨증 \n④ 단풍당밀뇨증 \n⑤ 통풍",
-      "a": "3",
+      "a": "3\n[개념 해설] Homogentisate 1,2-dioxygenase 결핍으로 호모젠티스산이 축적되어 흑색뇨와 관절염을 유발하는 질환은 알캅톤뇨증(Alkaptonuria)입니다.",
       "imgs": []
     },
     {
       "id": "bc-13-q18",
       "q": "[19_1차] 87. 리소좀에 들어있는 hexosaminidase A효소의 결핍으로 뇌 세포 내에 스핑고지질의 종류 중 하나인 ganglioside가 축적되는 열성 유전질환으로 지적장애, 시력상실 근육 위축 등의 증상을 보이는 질환은?\n① Gaucher&#x27;s disease \n② Tay-Sach&#x27;s diease \n③ Zellweger syndrome\n④ Lesch-nyhan syndrome \n⑤ Adrenaleukodystrophy (ALD)",
-      "a": "2",
+      "a": "2\n[개념 해설] 리소좀의 β-Hexosaminidase A 결핍으로 뇌세포에 GM₂ Ganglioside가 축적되어 지적장애, 시력상실, 근육위축을 일으키는 질환은 Tay-Sachs병입니다.\n💡 암기법: 테이-삭스 = Hexosaminidase A / Ganglioside(GM₂).",
       "imgs": []
     },
     {
@@ -503,7 +503,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-13-q20",
       "q": "[21_1차] 86. 고콜레스테롤혈증의 치료약물의 target 지점이 되는 곳은?\n① phenylalanine hydroxylase \n② G-6-P deghydrogenase \n③ pyruvate dehydrogenase\n④ HMG CoA reductase \n⑤ xanthine oxidase",
-      "a": "4",
+      "a": "4\n[개념 해설] 고콜레스테롤혈증 치료제(스타틴)의 표적 효소는 콜레스테롤 생합성의 속도 결정 효소인 HMG-CoA reductase입니다.\n💡 암기법: 스타틴 = HMG-CoA reductase 억제!",
       "imgs": []
     },
     {
@@ -521,7 +521,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-13-q23",
       "q": "[18_3차] 84. 핵산을 완전히 가수분해했을 때 생기는 것이 아닌 것은?\n① Phosphoric acid \n② Adenosine \n③ Purines \n④ Adenine \n⑤ 5-Carbon sugar",
-      "a": "2",
+      "a": "2\n[개념 해설] 핵산을 완전히 가수분해하면 인산(Phosphoric acid), 오탄당(5-Carbon sugar), 염기(Purine/Pyrimidine, 예: Adenine)가 생성되며, Adenosine은 염기+오탄당인 뉴클레오사이드(부분 가수분해 산물)입니다.",
       "imgs": [
         "스크린샷 2026-12-11 오전 1.21.30.png"
       ]
@@ -529,7 +529,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-13-q24",
       "q": "[23 국시 우24_3차]\n 89. 퓨린 뉴클레오타이드 합성과 피리미딘 뉴클레오타이드 합성 모두에 사용되는 물질은?\n① orotate \n② xanthine \n③ carbamoyl phosphate\n④ inosine monophosphate(IMP) \n⑤ 5-phosphoribosyl-1-pyrophosphate(PRPP)",
-      "a": "5",
+      "a": "5\n[개념 해설] PRPP(5-phosphoribosyl-1-pyrophosphate)는 퓨린과 피리미딘 뉴클레오타이드의 신생합성 및 회수경로 모두에 공통으로 사용되는 핵심 중간체입니다.",
       "imgs": []
     },
     {
@@ -547,7 +547,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-13-q27",
       "q": "[19_3차] 90. 퓨린 뉴클레오타이드의 생합성에 있어서, 완성된 퓨린환을 가지는 물질로서 제일 처음에 만들어지는 것은?\n① AMP \n② GMP \n③ IMP \n④ XMP \n⑤ OMP",
-      "a": "3",
+      "a": "3\n[개념 해설] 퓨린 뉴클레오타이드 신생합성은 PRPP 위에 고리를 조립하여 최초의 완성된 퓨린 뉴클레오타이드인 IMP를 만든 뒤 AMP/GMP로 갈라집니다.\n💡 암기법: 피리미딘(OMP) vs 퓨린(IMP) — 피리미딘은 고리 먼저 만들고 PRPP 붙여 OMP, 퓨린은 PRPP 위에 조립해서 첫 완성품 IMP!",
       "imgs": []
     },
     {
@@ -573,7 +573,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-13-q31",
       "q": "[우18_4차] 81. Purine 대사 장해의 통풍과 관련 있는 효소는?\n① aconitase \n② aldolase \n③ decarboxylase \n④ dehydrogenase \n⑤ xanthine oxidase",
-      "a": "5",
+      "a": "5\n[개념 해설] 통풍(Gout)은 퓨린 분해 최종산물인 요산 축적 질환이며, 요산 생성을 촉매하는 Xanthine oxidase가 핵심 관련 효소(Allopurinol의 억제 표적)입니다.",
       "imgs": []
     },
     {
@@ -585,7 +585,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-13-q33",
       "q": "[20 국시] 89. 발가락과 무릎에 심한 염증과 통증을 호소하는 환자의 검사결과가 다음과 같다. 예상되는 장애는?\n• 혈중 요산 농도 증가 \n• 관절 부위의 sodium urate 결정 침착 \n• 5-phosphoribosyl-1-pyrophosphate (PRPP) synthetase 활성 정상\n① purine 합성 감소 \n② pyrimidine 합성 증가 \n③ pyrimidine 분해 증가\n④ purine 분해산물의 배설 감소 \n⑤ pyrimidine 분해산물의 배설 감소",
-      "a": "4",
+      "a": "4\n[개념 해설] 관절의 sodium urate 결정 침착과 고요산혈증은 퓨린 분해 최종산물인 요산이 축적되는 통풍이며, PRPP synthetase 활성이 정상이라면 퓨린 분해산물(요산)의 배설 감소가 원인입니다.",
       "imgs": []
     },
     {
@@ -597,25 +597,25 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-13-q35",
       "q": "[우18_4차] 83. X-linked 열성유전질환인 Lesch-Nyhan syndrome과 관련있는 질환은?\n① gout \n② Tay-sachs \n③ Niemann-Pick \n④ galactosemia \n⑤ albinism",
-      "a": "1",
+      "a": "1\n[개념 해설] Lesch-Nyhan 증후군은 X-연관 열성으로 퓨린 회수경로 효소 HGPRT가 결핍되어 요산이 과다 생성되므로 통풍(Gout)과 자해 행동이 나타납니다.",
       "imgs": []
     },
     {
       "id": "bc-13-q36",
       "q": "[경24_3차]\n84.** 퓨린 대사와 관련된 HGPRT 등의 효소가 결핍되어 요산이 축적되면서 발생하는 질환은?\n(1) 크산틴뇨증\n(2) 통풍\n(3) 레쉬-니한 증후군\n(4) 담석증\n(5) 케톤증",
-      "a": "3\n(문제오류가능성)",
+      "a": "3\n(문제오류가능성)\n[개념 해설] 퓨린 회수경로 효소인 HGPRT 결핍으로 요산이 과다 축적되어 통풍 증상과 자해 행동을 유발하는 X-연관 열성 질환은 레쉬-니한 증후군(Lesch-Nyhan syndrome)입니다.",
       "imgs": []
     },
     {
       "id": "bc-13-q37",
       "q": "[25국시]\n89. 통풍의 설명으로 옳은 것은?\n① 요산의 저생산, 과배설에 의해 야기된다\n② adenosine deaminase의 결핍으로 야기된다\n③ Lesch-Nyhan syndrome 환자의 주증상이다\n④ 치료제인 allopurinol은 요산 생성을 증가시킨다\n⑤ pyrimidine base의 분해 과정 이상 시에 야기된다",
-      "a": "3",
+      "a": "3\n[개념 해설] 통풍은 퓨린 분해산물인 요산의 과생산·저배설로 발생하며, HGPRT 결핍인 Lesch-Nyhan syndrome의 주증상입니다. (Allopurinol은 Xanthine oxidase 억제로 요산 생성 감소, ADA 결핍은 SCID).",
       "imgs": []
     },
     {
       "id": "bc-13-q38",
       "q": "[우18_4차] 85. Nucleotide 생합성과정 중 dehydrofolate reductase의 저해를 통해 항암제로 사용되는 약물은?\n① bleomycin \n② vinblastine \n③ paclitaxel \n④ methotrexate \n⑤ fluorouracil",
-      "a": "4",
+      "a": "4\n[개념 해설] 항암제 Methotrexate(MTX)는 Dihydrofolate reductase(DHFR)를 억제하여 뉴클레오타이드 생합성을 차단합니다. (5-FU는 Thymidylate synthase 억제).",
       "imgs": []
     },
     {
@@ -647,7 +647,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-08-q3",
       "q": "[우20_1차] 89. 효소활성에 대한 설명으로 옳은 것은?\n① 효소는 기질의 자유에너지를 낮춘다. \n② 온도가 높을수록 효소활성이 증가한다.\n③ 모든 효소는 중성 pH에서 가장 높은 활성을 가진다.\n④ pH는 활성자리의 이온화를 통해 효소활성도를 변화시킨다.\n⑤ nonprotein 부분을 포함하여 활성을 가지는 효소는 apoenzyme이다.",
-      "a": "4",
+      "a": "4\n[개념 해설] pH는 효소 활성자리 아미노산의 이온화 상태를 변화시켜 효소 활성을 조절합니다(④ 옳음). 효소는 활성화 에너지(ΔG‡)를 낮추며(① 오답), 고온에서는 변성되고(② 오답), 최적 pH는 효소마다 다릅니다(③ 오답). 비단백질 보조인자를 포함한 활성 효소는 Holoenzyme입니다(⑤ 오답).",
       "imgs": []
     },
     {
@@ -665,91 +665,91 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-08-q6",
       "q": "[우18_1차] 89. Michaelis-Menten 식은?\n(초기속도(V0), 최대속도(Vmax), Michaelis-Menten상수 (Km), 기질농도[S])\n① V0 = Vmax \n② V0 = 1/2Vmax \n③ V0 = Vmax[S]/Km \n④ V0 = Vmax[S]/Km+[S] \n⑤ V0= Km+[S]/Vmax[S]",
-      "a": "4",
+      "a": "4\n[개념 해설] Michaelis-Menten 식은 V₀ = Vmax[S] / (Km + [S])입니다.",
       "imgs": []
     },
     {
       "id": "bc-08-q7",
       "q": "[19_3차] 87. Michaelis-Menten equation의 일반식은?\n① V = 1/2Vmax[S]/(Km+[S]) \n② V = VmaxKm/(Km+[S]) \n③ V = Vmax/(Km+[S])\n④ V = Vmax[S]/(Km+[S]) \n⑤ V = 1/2VmaxKm/(Km+[S])",
-      "a": "4",
+      "a": "4\n[개념 해설] Michaelis-Menten 방정식의 일반식은 V = Vmax[S] / (Km + [S])입니다.",
       "imgs": []
     },
     {
       "id": "bc-08-q8",
       "q": "[우19_2차] 87. 효소에 관한 Michaelis-Meten equation에서 기질의 mole 농도가 Km과 일치되는 경 우 효소반응속도 (V)와 최대반응속도 (Vmax)와의 관계는?\n① V = Vmax + 2 \n② V = l/2Vmax + 1 \n③ V = l/2Vmax \n④ V = 2Vmax \n⑤ V = 2Vmax + 1/2",
-      "a": "3",
+      "a": "3\n[개념 해설] Michaelis-Menten 식 V₀ = Vmax[S] / (Km + [S])에 [S] = Km을 대입하면 V₀ = Vmax·Km / (2Km) = ½ Vmax가 됩니다.",
       "imgs": []
     },
     {
       "id": "bc-08-q9",
       "q": "[20 국시] 85. 효소촉매반응에 관한 Michaelis-Menten 반응식에서 기질의 농도가 Km값과 동일할 때 초기반응속도(V0)는?\n (Vmax는 최대 반응속도, Km은 Michaelis-Menten상수) \n①Vmax \n② 1/2× Vmax \n③ Vmax/Km\n④ Vmax × Km \n⑤ Vmax ＋ Km",
-      "a": "2",
+      "a": "2\n[개념 해설] Michaelis-Menten 식 V₀ = Vmax[S] / (Km + [S])에서 [S] = Km일 때 초기반응속도 V₀ = ½ × Vmax입니다.",
       "imgs": []
     },
     {
       "id": "bc-08-q10",
       "q": "[23 국시] 수정필요 85. Michaelis-Menten식에서 기질농도([S])가 Michaelis 상수(Km)와 일치할 때, 효소의 초기반응속도(V0)와 최대반응속도(Vmax)의 관계는?\n① V0＝2×Vmax \n② V0＝Vmax/2\n③ V0＝Vmax + 2 \n④ V0＝Vmax/2+ 2 \n⑤ V0＝2×Vmax + 1/2",
-      "a": "2",
+      "a": "2\n[개념 해설] Michaelis-Menten 식에서 기질 농도 [S]가 Km과 같을 때([S] = Km), 초기반응속도 V₀ = Vmax / 2입니다.",
       "imgs": []
     },
     {
       "id": "bc-08-q11",
       "q": "[18_1차] 84. 효소에 관한 Michaelis-Menten 식에서 기질의 농도가 Km과 일치되는 경우, 효소반응속도 (V)와 최대반응 속도 (Vmax)와의 관계는 어떠한가?\n① V = Vmax + 2 \n② V = 1/2 Vmax + 1 \n③ V = 1/2 Vmax \n④ V= 2 Vmax \n⑤ V = 2 Vmax + 1/2",
-      "a": "3",
+      "a": "3\n[개념 해설] Michaelis-Menten 식에서 기질 농도 [S] = Km을 대입하면 효소반응속도 V = ½ Vmax가 됩니다.",
       "imgs": []
     },
     {
       "id": "bc-08-q12",
       "q": "[우20_1차] 90. Michaelis-Menten식의 Km값에 대한 설명으로 옳은 것은?\n① V0 값과 동일 \n② Vmax 값과 동일 \n③ 경쟁적 저해가 있을 때 감소\n④ 비경쟁적 저해가 있을 때 감소 \n⑤ 최대반응속도의 반일 때 기질의 농도와 동일",
-      "a": "5",
+      "a": "5\n[개념 해설] Km(Michaelis 상수)은 반응속도가 최대반응속도의 절반(½ Vmax)에 도달할 때의 기질 농도이며, 효소-기질 친화성의 지표입니다. (경쟁적 저해 시 증가, 비경쟁적 저해 시 불변)",
       "imgs": []
     },
     {
       "id": "bc-08-q13",
       "q": "[18_1차] 83. 다음 중 효소와 기질과의 친화성을 나타내는 지표는?\n① 기질의 농도 \n② 생성물의 농도 \n③ Vmax \n④ Km \n⑤ 효소의 농도",
-      "a": "4",
+      "a": "4\n[개념 해설] 효소와 기질 간의 친화성을 나타내는 지표는 Km이며, Km 값이 작을수록 효소-기질 친화성이 높습니다.",
       "imgs": []
     },
     {
       "id": "bc-08-q14",
       "q": "[21/22_1차 우25_2차] 85. 경쟁적 저해제의 Michaelis-Menten 반응식에 대한 설명으로 옮은 것은?\n① Vmax와 Km은 감소한다. \n② Vmax는 감소하고 Km은 증가한다.\n③ Vmax에는 영향이 없고 Km은 감소한다. \n④ Vmax에는 영향이 없고 Km은 증가한다.\n⑤ Vmax와 Km에 영향이 없다.",
-      "a": "4",
+      "a": "4\n[개념 해설] 경쟁적 저해제는 활성부위에 결합해 기질과 경쟁하므로 기질을 증량하면 극복 가능해 Vmax는 불변이고, 겉보기 Km은 증가합니다.\n💡 암기법: 경쟁적 vs 비경쟁적 1초 컷 — 경쟁적 = 기질 많이 넣으면 이김 → Vmax 불변, Km↑!",
       "imgs": []
     },
     {
       "id": "bc-08-q15",
       "q": "[우23_1차] 84. Michaelis-Menten의 Km 값을 증가시키고 Vmax값은 일정한 가역적 저해제는?\n① 무경쟁적 저해제\n② 비경쟁적 저해제\n③ 경쟁적 저해제\n④ 자살불활성체\n⑤ 혼합 저해제",
-      "a": "3",
+      "a": "3\n[개념 해설] Km 값을 증가시키고 Vmax 값은 일정하게 유지하는 가역적 저해제는 경쟁적 저해제(Competitive inhibitor)입니다.\n💡 암기법: 경쟁적 vs 비경쟁적 1초 컷 — 경쟁적 = Vmax 불변, Km↑ / 비경쟁적 = Vmax↓, Km 불변!",
       "imgs": []
     },
     {
       "id": "bc-08-q16",
       "q": "[경23/20_1차 19 국시] 87. 스타틴(statin)계 약물의 HMG CoA reductase에 대한 영향으로 옳은 것은?\n① 경쟁적 저해제로 Vmax와 Km은 감소한다.\n② 비가역적 저해제로 Vmax는 감소하고 Km은 증가한다.\n③ 경쟁적 저해제로 Vmax에는 영향이 없고 Km은 증가한다.\n④ 비경쟁적 저해제로 Vmax에는 영향이 없고 Km은 감소한다.\n⑤ 자살불활성제(suicide inactivator)로 Vmax와 Km에 영향이 없다.",
-      "a": "3",
+      "a": "3\n[개념 해설] 스타틴(Statin)계 약물은 콜레스테롤 생합성의 속도 결정 효소인 HMG-CoA reductase의 경쟁적 저해제로, Vmax에는 영향이 없고 Km을 증가시킵니다.\n💡 암기법: 경쟁적 vs 비경쟁적 1초 컷 — 경쟁적(스타틴, 스피로노락톤) = Vmax 불변, Km↑!",
       "imgs": []
     },
     {
       "id": "bc-08-q17",
       "q": "[우24_1차]\n85. 다음 빈칸에 적절한 담으로 꼭지어진 것은? \n경정적 저해제의 경우, Km은 (A)하며, Vmax는 (B)한다. \n① (A) 감소 (B) 불변 \n② (A) 불변 (B) 감소 \n③ (A) 불변 (B) 증가 \n④ (A) 증가 (B) 불변 \n⑤ (A) 증가 (B) 증가",
-      "a": "4",
+      "a": "4\n[개념 해설] 경쟁적 저해제는 활성부위에서 기질과 경쟁하므로 (A) Km은 증가하고, 고농도 기질로 극복 가능해 (B) Vmax는 불변합니다.\n💡 암기법: 경쟁적 vs 비경쟁적 1초 컷 — 경쟁적 = Vmax 불변, Km↑!",
       "imgs": []
     },
     {
       "id": "bc-08-q18",
       "q": "[우23_2차] 87. 스타틴계 약물의 HMG CoA reductase에 대한 영향으로 옳은 것은?\n① 경쟁적 저해제로 Vmax는 감소한다.\n② 경쟁적 저해제로 Km은 감소한다.\n③ 경쟁적 저해제로 Vmax에는 영향이 없다.\n④ 비경쟁적 저해제로 Vmax에는 영향이 없다.\n⑤ 비경쟁적 저해제로 Km은 감소한다.",
-      "a": "3",
+      "a": "3\n[개념 해설] 스타틴계 약물은 HMG-CoA reductase의 경쟁적 저해제로, Km을 증가시키며 Vmax에는 영향이 없습니다(불변).\n💡 암기법: 경쟁적 vs 비경쟁적 1초 컷 — 경쟁적(스타틴) = Vmax 불변, Km↑!",
       "imgs": []
     },
     {
       "id": "bc-08-q19",
       "q": "[우24_2차]\n85. 다음 그래프에 해당하는 저해제에 대한 설명으로 맞는 것은? \n① 이는 경쟁적 저해제로, Km이 변하지 않는다. \n② 이는 경쟁적 저해제로, Vmax가 불변하다. \n③ 이는 무경쟁적 저해제로, Km이 증가한다. \n④ 이는 무경쟁적 저해제로, Vmax가 감소한다. \n⑤ 이는 반경쟁적 저해제로, Km이 감소한다.",
-      "a": "4",
+      "a": "4\n[개념 해설] 무경쟁적 저해제(Uncompetitive inhibitor)는 ES 복합체에만 결합하여 Km 감소, Vmax 감소(Lineweaver-Burk 평행선)를 일으킵니다. (비경쟁적: Km 불변·Vmax 감소 / 경쟁적: Km 증가·Vmax 불변)",
       "imgs": []
     },
     {
       "id": "bc-08-q20",
       "q": "[우20_1차] 88. 효소 활성의 allosteric 조절에 대한 설명으로 옳은 것은?\n① 생성물의 성질을 변화시킨다. \n② 공유결합으로 효소를 변화시키다.\n③ 기질과 활성자리에 대해 경쟁한다. \n④ 효소의 기질에 대한 특이성을 변화시킨다.\n⑤ 효소의 활성자리(촉매자리) 이외의 지역에 비공유결합 한다.",
-      "a": "5",
+      "a": "5\n[개념 해설] Allosteric 조절은 조절인자가 효소의 활성자리(촉매자리) 이외의 부위에 비공유결합하여 효소의 입체구조를 변화시킴으로써 기질 친화도나 촉매효율을 조절하는 기전입니다.",
       "imgs": []
     },
     {
@@ -761,7 +761,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-08-q22",
       "q": "[우18_3차] 81. zymogen의 형태로 분비되지 않는 것은?\n①pepsin \n② chymotrypsin \n③ trypsin \n④ renin \n⑤ carboxypeptidase",
-      "a": "4",
+      "a": "4\n[개념 해설] Pepsinogen, Chymotrypsinogen, Trypsinogen, Procarboxypeptidase는 펩타이드 절단으로 비가역 활성화되는 대표적 Zymogen(효소원)이며, Renin은 이들과 구분되어 출제됩니다.",
       "imgs": []
     }
   ],
@@ -769,19 +769,19 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-02-q1",
       "q": "[우20_1차] 85. TCA cycle을 통한 acetyl CoA의 산화를 증가시키는 조건은?\n① NADH/NAD+ 비율감소 \n② NADH/NAD+ 비율증가 \n③ NADH/NAD+ 비율일정\n④ NAD+/NADH 비율감소 \n⑤ NAD+/NADH 비율일정",
-      "a": "1",
+      "a": "1\n[개념 해설] TCA 회로는 고에너지 상태(ATP, NADH↑)에서 억제되고 저에너지 상태(ADP, NAD⁺↑ 즉 NADH/NAD⁺ 비율 감소, Ca²⁺↑)에서 촉진됩니다.\n💡 암기법: TCA 브레이크(억제) = NADH, ATP, Citrate, Malonate ↔ 액셀(촉진) = NAD⁺(NADH/NAD⁺↓), ADP, Ca²⁺↑!",
       "imgs": []
     },
     {
       "id": "bc-02-q2",
       "q": "[19_3차] 81. Pyruvic acid가 citric acid cycle에 들어가기 전에 변환되어야 하는 물질은?\n① Acetyl-CoA \n② Lactate \n③ Fumarate \n④ citrate \n⑤ Malate",
-      "a": "1",
+      "a": "1\n[개념 해설] 피루브산(Pyruvic acid)은 TCA 회로 진입 전 미토콘드리아에서 PDH 복합체에 의해 Acetyl-CoA로 전환되어야 합니다.",
       "imgs": []
     },
     {
       "id": "bc-02-q3",
       "q": "[우18_1차] 86. pyruvate가 TCA cycle에 도입되기 위해서 산화적 탈탄산 반응을 거치게 되는데, 이 때 생성되는 물질은?\n① CO2 \n② lactate \n③ ethanol \n④ acyl-CoA \n⑤ acetyl-CoA",
-      "a": "5",
+      "a": "5\n[개념 해설] Pyruvate는 PDH 복합체의 산화적 탈탄산 반응(Pyruvate → Acetyl-CoA + CO₂ + NADH)을 거쳐 Acetyl-CoA로 전환된 뒤 TCA 회로에 진입합니다.",
       "imgs": []
     },
     {
@@ -793,7 +793,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-02-q5",
       "q": "[19_2차] 82. 시트르산 회로의 중간물질인 것은?\n① Pyruvate \n② Ornitine \n③ Citrullin \n④ Succinate \n⑤ 2-phosphoglycerate",
-      "a": "4",
+      "a": "4\n[개념 해설] TCA 회로 8단계 중간체는 Citrate → Isocitrate → α-KG → Succinyl-CoA → Succinate → Fumarate → Malate → OAA입니다. Ornithine·Citrulline은 요소회로, 2-PG는 해당과정 중간체입니다.\n💡 암기법: TCA 중간체 순서 = 시-아-이-알-석-석-푸-말-옥!",
       "imgs": []
     },
     {
@@ -805,13 +805,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-02-q7",
       "q": "[우18_3차] 88. TCA cycle에 관여하는 효소로만 짝지어진 것은?\n① aconitase와 succinate dehydrogenase \n② fumarase와 hexokinase\n③ pyruvate dehydrogenase와 cyclooxygenase \n④ citrate synthetase와 aldolase\n⑤ fumarase와 phosphofructokinase",
-      "a": "1",
+      "a": "1\n[개념 해설] Aconitase(Citrate ↔ Isocitrate)와 Succinate dehydrogenase(Succinate → Fumarate, 유일한 내막 효소)는 모두 TCA 회로 효소입니다. Hexokinase·Aldolase·PFK는 해당과정 효소입니다.",
       "imgs": []
     },
     {
       "id": "bc-02-q8",
       "q": "[우24_3차]문제 좀 이상함\n81.acetyl CoA와 succinyl-CoA의 합성에 관여하는 보효소는 무엇인가?\n① VitB1② VitB12③ VitB6④ VitC⑤ VitE",
-      "a": "1,2",
+      "a": "1,2\n[개념 해설] PDH 복합체(Pyruvate → Acetyl-CoA)와 α-KG dehydrogenase(α-KG → Succinyl-CoA)의 산화적 탈탄산에는 TPP(Vit B₁)가 필수이며, 분지/홀수 아미노산(Ile, Val, Met, Thr)에서 Succinyl-CoA로 전환 시에는 Vit B₁₂가 관여합니다.",
       "imgs": []
     }
   ],
@@ -819,91 +819,91 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-10-q1",
       "q": "[경24_1차]\n82. TCA cycle에서 acetyl CoA의 산화를 돕는 보조 효소로 옳은 것은?\n(1) TPP\n(2) AMP\n(3) 지방산\n(4) FMN\n(5) NADH",
-      "a": "1",
+      "a": "1\n[개념 해설] 피루브산 산화(PDH) 및 TCA 회로의 산화적 탈카복실화(α-KG → Succinyl-CoA)에는 Vit B₁ 유래 조효소인 TPP(Thiamine pyrophosphate)가 필수입니다.",
       "imgs": []
     },
     {
       "id": "bc-10-q2",
       "q": "[경19_1차 경23_2차 우23_3차] 88. 당신생에 대해 옳은 설명은?\n① 단백질을 혈중 glucose로 전환할 수 없다.\n② 고 탄수화물 식사 후 혈당을 낮추는데 도움을 준다. \n③ 글루카곤 호르몬에 의해 활성화된다.\n④ 지방산을 glucose로 전환하는데 필수적이다. \n⑤ hexokinase효소를 필요로 한다.",
-      "a": "3",
+      "a": "3\n[개념 해설] 포도당 신생합성(Gluconeogenesis)은 공복 시 글루카곤에 의해 활성화됩니다. (아미노산·젖산·글리세롤은 전구체 O, 짝수 지방산은 전구체 X, Hexokinase는 해당과정 효소).",
       "imgs": []
     },
     {
       "id": "bc-10-q3",
       "q": "[20_1차] 87. 다음 중 DOPA의 생합성 전구물질은?\n① arachidonic acid \n② tyrosine \n③ lysine \n④ propionyl-CoA \n⑤ tryptophan",
-      "a": "2",
+      "a": "2\n[개념 해설] 방향족 아미노산인 Tyrosine은 DOPA → Dopamine → Norepinephrine → Epinephrine(카테콜아민), 멜라닌, 갑상선 호르몬(T₃/T₄)의 전구체입니다.",
       "imgs": []
     },
     {
       "id": "bc-10-q4",
       "q": "[23_1차] 90. 다음 중 페닐알라닌 대사의 이상으로 발생하는 질환은?\n① 단풍당밀뇨증 (maple syrup urine disease) \n② 타이로신혈증 (tyrosinemia)\n③ 테이-삭스 질병 (Tay-Sacks disease) \n④ 잔트호프병 (Sandhoff’s disease)\n⑤ 폰 기에르케병 (Von Gierke disease)",
-      "a": "2",
+      "a": "2\n[개념 해설] 페닐알라닌은 타이로신으로 전환되어 분해되므로, 이 경로의 대사 이상으로 페닐케톤뇨증·타이로신혈증·알캅톤뇨증 등이 발생합니다. (Tay-Sachs/Sandhoff는 스핑고지질, Von Gierke는 당원병).",
       "imgs": []
     },
     {
       "id": "bc-10-q5",
       "q": "[22 국시] 87. 다음에서 설명하는 지질은?\n• 불포화 결합을 지닌다. \n• 혈중 LDL 콜레스테롤을 높이고 HDL 콜레스테롤을 낮춘다.\n• 산업적으로 식물성 기름을 hydrogenation 하는 과정에서 생성된다.\n① ceramide \n② sphingomyelin \n③ ω-3 fatty acid \n④ trans fatty acid \n⑤ glycerophospholipid",
-      "a": "4",
+      "a": "4\n[개념 해설] 트랜스지방산(Trans fatty acid)은 식물성 기름에 수소첨가(hydrogenation)하는 과정에서 생성되며, 불포화 결합을 지니고 혈중 LDL을 높이며 HDL을 낮춥니다.",
       "imgs": []
     },
     {
       "id": "bc-10-q6",
       "q": "[19_2차] 87. 인체 내에서 생합성되지 못하는 지방산은?\n① Oleic acid \n② Linoleic acid \n③ Palmitoleic acid \n④ Stearic acid \n⑤ Palmitic acid",
-      "a": "2",
+      "a": "2\n[개념 해설] 인체 내에서 생합성되지 못해 식이로 섭취해야 하는 필수지방산은 Linoleic acid(ω-6)와 α-Linolenic acid(ω-3)입니다.",
       "imgs": []
     },
     {
       "id": "bc-10-q7",
       "q": "[23_2차] 86. 탄소 수가 20개로 구성된 불포화지방산 중 녹는점이 가장 낮은 경우의 이중결합 수는?\n① 1개 \n② 2개 \n③ 3개 \n④ 4개 \n⑤ 5개",
-      "a": "5",
+      "a": "5\n[개념 해설] 불포화지방산은 이중결합 수가 많을수록 꺾임 구조가 심해져 분자 간 인력이 약해지므로, 동일 탄소수(C20)에서는 이중결합이 가장 많은 5개일 때 녹는점이 가장 낮습니다.",
       "imgs": []
     },
     {
       "id": "bc-10-q8",
       "q": "[경24_2차]\n**84. 지방산의 설명으로 옳은 것은?**\n① 소수성만 있는 단일성 화합물이다.\n② 탄소원자의 개수는 홀수이다.\n③ 불포화지방산은 포화지방산보다 녹는점이 낮다.\n④ 불포화지방산은 단일결합만 존재한다.\n⑤ 포화지방산은 이중결합만 존재한다.",
-      "a": "3",
+      "a": "3\n[개념 해설] 불포화지방산은 이중결합에 의한 꺾임 구조 때문에 포화지방산보다 녹는점이 낮습니다. (지방산은 양친매성, 주로 짝수 탄소, 포화지방산이 단일결합만 존재).",
       "imgs": []
     },
     {
       "id": "bc-10-q9",
       "q": "[23 졸시 경23_3차] 86. 산소가 충분한 조건에서 동일한 수의 탄소로 구성된 물질이 분해될 때, 가장 많은 ATP를 생성하는 물질은?\n① 탄수화물 \n② 포화지방산 \n③ cis형 불포화지방산 \n④ trans형 불포화지방산 \n⑤ 비타민 C",
-      "a": "2",
+      "a": "2\n[개념 해설] 동일한 탄소수를 가진 물질이 완전 산화될 때, 가장 환원된 상태인 포화지방산이 가장 많은 ATP를 생성합니다.",
       "imgs": []
     },
     {
       "id": "bc-10-q10",
       "q": "[20_3차] 85. Tay-Sacks 질병, Niemann-Pick 질병, Sandhoff’s 질병와 같은 지질대사 관련 질환은 이 지질의 축적에 따른 유전적 질환이다. 이 지질은 무엇인가?\n① glycolipid \n② phosphoacylglycerol \n③ spingolipid \n④ triacylglycerol \n⑤ steroid",
-      "a": "3",
+      "a": "3\n[개념 해설] Tay-Sachs병, Niemann-Pick병, Sandhoff병은 모두 리소좀 효소 결핍으로 스핑고지질(Sphingolipid)이 축적되는 유전 질환입니다.\n💡 암기법: 스핑고지질 4대장 — 테이-삭스(GM₂) / 니만-픽(Sphingomyelin) / 고셔(Glucocerebroside) / 크라베(Galactocerebroside).",
       "imgs": []
     },
     {
       "id": "bc-10-q11",
       "q": "[23 국시] 88. 체내에 축적되면 Tay-Sachs disease를 유발하는 지질은?\n① globoside \n② ganglioside \n③ sphingomyelin \n④ glucocerebroside \n⑤ galactocerebroside",
-      "a": "2",
+      "a": "2\n[개념 해설] 테이-삭스병(Tay-Sachs disease)은 β-Hexosaminidase A 결핍으로 뇌세포에 GM₂ Ganglioside가 축적되어 지적장애, 시력상실, 근육위축을 일으킵니다.\n💡 암기법: 테이-삭스 = Hexosaminidase A / Ganglioside(GM₂).",
       "imgs": []
     },
     {
       "id": "bc-10-q12",
       "q": "[25졸시]\n6. β-hexosaminidase의 결핍으로 Ganglioside M2 (GM2)가 세포 내에 축적되어 정신발달 지연, 근육약화, 발작, 간 비대 등의 증상이 나타나는 질환은?\n① Niemann-Pick 질병\n② Krabbe’s 질병\n③ Gaucher’s 질병\n④ Sandhoff’s 질병\n⑤ Tay-Sacks 질병",
-      "a": "5",
+      "a": "5\n[개념 해설] β-Hexosaminidase A 결핍으로 GM₂ Ganglioside가 축적되어 정신발달 지연, 근육약화, 발작 등이 나타나는 질환은 테이-삭스병(Tay-Sachs disease)입니다.\n💡 암기법: 테이-삭스 = Hexosaminidase A / Ganglioside(GM₂).",
       "imgs": []
     },
     {
       "id": "bc-10-q13",
       "q": "[경25_3차]\n86. β-Hexosaminidase A 효소의 결핍으로 GM2가 축적되는 질환은?\n➀ Niemann-Pick disease\n➁ Gaucher’s disease\n➂ Tay-Sach’s disease\n➃ Generalized gangliosidosis\n➄ Sandhoff’s disease",
-      "a": "3",
+      "a": "3\n[개념 해설] β-Hexosaminidase A 효소 결핍으로 GM₂ Ganglioside가 축적되는 스핑고지질 축적질환은 Tay-Sachs병입니다.\n💡 암기법: 테이-삭스 = Hexosaminidase A / Ganglioside(GM₂).",
       "imgs": []
     },
     {
       "id": "bc-10-q14",
       "q": "[20_1차 21 국시] 88. sphingomyelinase 결핍으로 sphingomyelin이 축적되어 간과 비장이 비대되고 신경변성을 일으키는 질환은?\n① Krabbe disease \n② Gaucher disease \n③ Sandhoff disease \n④ Tay-Sachs disease \n⑤ Niemann-Pick disease",
-      "a": "5",
+      "a": "5\n[개념 해설] 니만-픽병(Niemann-Pick disease)은 Sphingomyelinase 결핍으로 Sphingomyelin이 축적되어 간·비장 비대와 신경변성을 일으키는 질환입니다.\n💡 암기법: 니만-픽 = Sphingomyelinase / Sphingomyelin.",
       "imgs": []
     },
     {
       "id": "bc-10-q15",
       "q": "[경23_1차] 86. sphingomyelin 축적 질환은?\n① Generalized gangliosidosis \n② Tay sach’s disease \n③ Sandhoff’s disease\n④ Gaucher’s disease \n⑤ Niemann-pick disease",
-      "a": "5",
+      "a": "5\n[개념 해설] Sphingomyelinase 결핍으로 Sphingomyelin이 축적되는 리소좀 축적질환은 Niemann-Pick disease입니다.\n💡 암기법: 니만-픽 = Sphingomyelinase / Sphingomyelin.",
       "imgs": []
     },
     {
@@ -915,25 +915,25 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-10-q17",
       "q": "[경24_2차]\n*86. glucocerebrosidase가 작용하지 않으며 glucocerebroside가 축적되는 질환은?**\n① Generalized gangliosidosis\n② Niemann-pick disease\n③ Sandhoff&#x27;s disease\n④ Tay-Sach&#x27;s disease\n⑤ Gaucher&#x27;s disease",
-      "a": "5",
+      "a": "5\n[개념 해설] 고셔병(Gaucher's disease)은 β-Glucosidase(Glucocerebrosidase) 결핍으로 Glucocerebroside가 축적되어 간·비장 비대와 뼈 통증을 유발하는 질환입니다.\n💡 암기법: 고셔 = Glucocerebrosidase / Glucocerebroside.",
       "imgs": []
     },
     {
       "id": "bc-10-q18",
       "q": "[21_1차] 82. ß-galactosidase 결핍으로 galactocerebroside이 축적되어 탈수초형성, 정신발달지연을 일으키는 질환은?\n① Krabbe disease \n② Gaucher disease \n③ Sandhoff disease \n④ Tay-Sachs disease \n⑤ Niemann-Pick disease",
-      "a": "1",
+      "a": "1\n[개념 해설] 크라베병(Krabbe disease)은 β-Galactosidase(Galactocerebrosidase) 결핍으로 Galactocerebroside가 축적되어 탈수초화와 정신발달지연을 일으키는 질환입니다.\n💡 암기법: 크라베 = β-Galactosidase / Galactocerebroside.",
       "imgs": []
     },
     {
       "id": "bc-10-q19",
       "q": "[경19_1차] 81. Prostaglandin, thromboxane, leukotriene은 생체 내에서 다양한 작용을 한다. 이 세 가지 물질모두의 전구체가 되는 지방산은?\n① stearate \n② arachidonate \n③ oleate \n④ linoleate \n⑤ palmitate",
-      "a": "2",
+      "a": "2\n[개념 해설] Prostaglandin, Thromboxane, Leukotriene 등 에이코사노이드(C20 지방산 유도체)의 공통 전구체는 Arachidonic acid(Arachidonate, C20:4)입니다.",
       "imgs": []
     },
     {
       "id": "bc-10-q20",
       "q": "[18_3차] 86. Eicosanoid 호르몬의 전구체는?\n① leukotriene \n② thromboxane \n③ prostaglandin \n④ prostacyclin \n⑤ arachidonate",
-      "a": "5",
+      "a": "5\n[개념 해설] 에이코사노이드(Eicosanoid) 호르몬(프로스타글란딘, 트롬복산, 류코트리엔 등)의 공통 전구체는 C20 불포화지방산인 Arachidonate입니다.",
       "imgs": []
     },
     {
@@ -951,13 +951,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-10-q23",
       "q": "[22_1차 21 국시] 87. 다음에서 설명하는 물질은?\n• 백혈구에서 처음 발견되었다. \n• 3개의 징검다리식 이중결합을 지닌다. \n• 기관지 평활근 수축 작용이 있다.\n① leukotriene \n② prostacyclin \n③ thromboxane \n④ arachidonic acid \n⑤ eicosapentaenoic acid",
-      "a": "1",
+      "a": "1\n[개념 해설] Leukotriene은 백혈구에서 처음 발견되었으며, 3개의 징검다리식 이중결합(triene)을 갖고 기관지 평활근 수축을 유발합니다.\n💡 암기법: Leukotriene = 백혈구(Leukocyte) + 3개 이중결합(triene) + 천식! (Thromboxane = 혈소판, 아스피린 타겟).",
       "imgs": []
     },
     {
       "id": "bc-10-q24",
       "q": "[21_3차] 89. 다음 내용에 해당하는 물질은?\n• 백혈구에서 발견됨 \n• 3개의 징검다리식 이중결합(triene)을 가지고 있음\n• 폐의 평활근 수축을 통한 천식 유발, 류머티스성 관절염을 유도함\n① thromboxane \n② arachidonic acid \n③ prostaglandin \n④ eicosapentaenoic acid \n⑤ leukotriene",
-      "a": "5",
+      "a": "5\n[개념 해설] 백혈구에서 발견되며 3개의 징검다리식 이중결합(triene)을 가지고 천식과 류마티스 관절염을 유도하는 에이코사노이드는 Leukotriene입니다.\n💡 암기법: Leukotriene = 백혈구(Leukocyte) + 3개 이중결합(triene) + 천식!",
       "imgs": []
     }
   ],
@@ -965,13 +965,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-09-q1",
       "q": "[우24_3차]\n82.단백질 대사에서 생성되어 Kreb’s cycle로 이동하여 사용되는 대사물은 무엇인가?\n① oxalate② aspartate③ ornithine④ fumarate⑤ citrulline",
-      "a": "4",
+      "a": "4\n[개념 해설] 요소회로와 TCA 회로를 연결하는 중간체는 Fumarate와 Aspartate이며, 단백질(아미노산) 대사 분해로 생성되어 TCA 회로로 진입하는 중간체 4종은 α-Ketoglutarate, Succinyl-CoA, Fumarate, Oxaloacetate입니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q2",
       "q": "[우19_2차] 88. \"Hexose monophosphate shunt\"에 관여하는 효소는?\n① Glucose-6-phosphale \n② Phosphorylase \n③ Aldolase \n④ Glucose—6—phosphate dehydrogenase \n⑤ Arginase",
-      "a": "4",
+      "a": "4\n[개념 해설] 오탄당 인산 경로(HMP shunt)의 속도 결정 효소는 Glucose-6-phosphate dehydrogenase(G6PD, 조효소 NADP⁺)이며, NADPH와 Ribose-5-phosphate를 생성합니다.\n💡 암기법: HMP shunt = NADPH & Ribose-5-P (조효소 NADP⁺ → NADPH → 지방산·스테로이드 합성, CYP450, 글루타티온 환원).",
       "imgs": []
     },
     {
@@ -983,25 +983,25 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-09-q4",
       "q": "[경24_3차]\n83.** glucose-6-phosphatase 결손으로 발생되는 탄수화물 대사 질환은?\n(1) galactosemia\n(2) Leigh병\n(3) phenylketonuria\n(4) Von Gierke disease\n(5) lactose intolerance",
-      "a": "4",
+      "a": "4\n[개념 해설] 제1형 당원병인 Von Gierke병은 Glucose-6-phosphatase 결핍으로 간·신장에 글리코겐이 축적되어 간종대, 심한 공복 저혈당, 고요산혈증을 일으킵니다.\n💡 암기법: 당원병 4대장 — 폰 기르케(1형)=G6Pase(저혈당·간비대) / 폼페(2형)=리소좀 / 코리(3형)=Debranching / 맥카들(5형)=근육 phosphorylase.",
       "imgs": []
     },
     {
       "id": "bc-09-q5",
       "q": "[21 국시] 86. branched-chain α-keto acid dehydrogenase의 유전적 결함으로 α-keto acid가 축적되어 식이 장애, 구토, 탈수, 대사성 산증을 나타내는 질환은?\n① albinism \n② alkaptonuria \n③ homocystinuria \n④ phenylketonuria \n⑤ maple syrup urine disease",
-      "a": "5",
+      "a": "5\n[개념 해설] 단풍시럽뇨병(MSUD)은 Branched-chain α-keto acid dehydrogenase 결핍으로 분지아미노산의 α-케토산이 축적되어 식이 장애, 구토, 대사성 산증을 유발하는 질환입니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q6",
       "q": "[우23_1차] 83. 다음에서 설명하는 대사질환은?\n• 아미노산에서 생성된 α-케토산의 산화적 탈탄산 다효소복체의 이상이 원인이다.\n• 정신지체, 영아사망을 일으킨다. \n• thiamin 보충제 투여 시 완화된다.\n① Maple syrup urine disease \n② Galcatosemia \n③ Porphyria\n④ Lactose intlerance \n⑤ Von Gieke&#x27;s disease",
-      "a": "1",
+      "a": "1\n[개념 해설] 아미노산 유래 α-케토산의 산화적 탈탄산 다효소복합체(Branched-chain α-keto acid DH) 결함은 단풍시럽뇨병(MSUD)이며, 조효소인 Vit B₁(Thiamine) 보충으로 증상이 완화됩니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q7",
       "q": "[경23_1차] 82. Uridyl pyrophosphate transferase 결핍으로 인해 구토 및 설사 등의 증상을 나타내는 질환은?\n① Phenylketonuria \n② Albinism \n③ Alkaptonuria \n④ Galactosemia \n⑤ Homocystinuria",
-      "a": "4",
+      "a": "4\n[개념 해설] 갈락토스혈증(Galactosemia)은 상염색체 열성 질환으로 Galactose-1-phosphate uridyltransferase(GALT) 결핍에 의해 수유 장애, 구토, 설사, 간 비대, 황달, 백내장을 유발합니다.",
       "imgs": []
     },
     {
@@ -1013,25 +1013,25 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-09-q9",
       "q": "[20_2차] 87. 헤모글로빈(Hb)에 대한 설명으로 옳은 것은?\n① H+의 증가로 인하여 헤모글로빈의 산소 결합력이 높아지는 것을 보어 효과라 한다.\n② 헤모글로빈의 산소 결합 양상은 쌍곡선형이다. \n③ 3차 구조를 가진 대표적인 구형 단백질이다.\n④ 헤모글로빈을 구성하는 146개 아미노산 사슬 중 β-사슬의 6번째 아미노산인 글루탐산이 발린으로 치환되면 겸상적혈구빈혈증이 발생한다.\n⑤ 태아의 Hb F는 성인의 Hb A보다 bisphospho-glycerate(BPG)에 강하게 결합하므로, 태아의 헤모글로빈 이 산모의 헤모글로빈보다 산소 친화력이 높다.",
-      "a": "4",
+      "a": "4\n[개념 해설] 겸상적혈구빈혈증(HbS)은 헤모글로빈 β-사슬 6번째 아미노산인 친수성 Glu가 소수성 Val으로 치환되어 발생합니다. (보어 효과는 H⁺ 증가 시 산소 결합력 감소, Hb는 4차 구조·시그모이드형, HbF는 2,3-BPG 결합력이 낮아 산소 친화도가 높음).\n💡 암기법: 겸상적혈구 = 베6 글발 (β-사슬 6번 Glu → Val).",
       "imgs": []
     },
     {
       "id": "bc-09-q10",
       "q": "[21 국시] 85. 질소 제거 과정에서 carbamoyl phosphate로부터 citrulline이 형성될 때 필요한 물질은?\n① arginine \n② aspartate \n③ ornithine \n④ fumarate \n⑤ argininosuccinate",
-      "a": "3",
+      "a": "3\n[개념 해설] 요소회로의 미토콘드리아 단계에서 Ornithine과 Carbamoyl phosphate가 Ornithine transcarbamoylase에 의해 반응하여 Citrulline을 형성합니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q11",
       "q": "[26국시]\n**86.** urea cycle에서 ornithine transcarbamoylase가 촉매하는 반응으로 생성되는 물질은? \n① arginine \n② citrulline \n③ ornithine \n④ fumarate \n⑤ argininosuccinate",
-      "a": "2",
+      "a": "2\n[개념 해설] 미토콘드리아에서 Ornithine transcarbamoylase는 Ornithine과 Carbamoyl phosphate의 반응을 촉매하여 Citrulline을 생성합니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q12",
       "q": "[23 졸시 경23_3차] 90. 요소 회로(urea cycle)의 시작물질이자, 회로가 진행된 다음 재생되는 물질은?\n① fumarate \n② malate \n③ ornithine \n④ aspartic acid \n⑤ arginine",
-      "a": "3",
+      "a": "3\n[개념 해설] 요소회로의 시작 물질이자, 마지막 단계에서 Arginase에 의해 Arginine이 요소(Urea)와 함께 분해되며 다시 재생되는 물질은 Ornithine입니다.",
       "imgs": []
     },
     {
@@ -1043,13 +1043,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-09-q14",
       "q": "[우19_1차 우18/우20_2차] 85. urea의 질소 원자를 제공하는 아미노산은?\n① glutamic acid \n② aspartic acid \n③ phenylalanine \n④ tryptophan \n⑤ methionine",
-      "a": "2",
+      "a": "2\n[개념 해설] 요소(Urea)의 질소 원자 2개는 Carbamoyl phosphate를 통한 NH₄⁺와 아미노산인 Aspartate(Aspartic acid)에서 각각 1개씩 공급됩니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q15",
       "q": "[우18_3차] 89. urea cycle에 대한 설명으로 옳은 것은?\n가. ammonia는 urea의 형태로 바뀌어 배출된다.\n나. arginine은 urea의 전구체로 존재한다.\n다. ornithine은 carbamoyl phosphate와 반응하여 citrulline이 된다.\n라. 척추동물이나 조류에서는 urea대신 uric acid가 배출된다.\n① 가,나,다 \n② 가,다 \n③ 나,라 \n④ 라 \n⑤ 가,나,다,라",
-      "a": "1",
+      "a": "1\n[개념 해설] 요소회로는 암모니아를 요소로 전환해 배출하며, 미토콘드리아에서 Ornithine + Carbamoyl-P → Citrulline을 만들고 Arginine이 요소의 직접 전구체입니다. (라: 포유류 등 육상 척추동물은 주로 요소를 배출하므로 오답).",
       "imgs": []
     },
     {
@@ -1067,25 +1067,25 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-09-q18",
       "q": "[우24_1차]\n86. 요소회로에서 urea가 생성되는 단계에 작용하는 효소는 무엇인가? \n① carbamoyl phosphate synthase \n② arginase \n③ ornithine transcarbamoylase \n④ argininosuccinase \n⑤ argininosuccinic acid synthetase",
-      "a": "2",
+      "a": "2\n[개념 해설] 세포질에서 Arginase가 Arginine을 가수분해하여 Urea와 Ornithine을 생성합니다.\n💡 암기법: Arginase = 요소를 만드는 효소(Arg → Urea) / Urease = 요소를 가수분해하는 세균 효소(Urea → NH₃+CO₂).",
       "imgs": []
     },
     {
       "id": "bc-09-q19",
       "q": "[25국시]\n86. 요소 합성 시 질소 공급원은?\n① NH₄⁺, aspartate\n② NH₄⁺, glutamine\n③ glutamate, aspartate\n④ glutamate, asparagine\n⑤ glutamine, asparagine",
-      "a": "1",
+      "a": "1\n[개념 해설] 요소회로에서 요소(Urea) 합성에 필요한 질소 원자 2개의 공급원은 NH₄⁺(Carbamoyl phosphate 경로)와 Aspartate입니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q20",
       "q": "[경24_2차]\n83. 유아기·소년기까지 생존하며 glycine synthase의 결핍으로 나타나는 아미노산 대사 질환은?**\n① phenylketonuria\n② hyperglycinemia\n③ hyperlysinemia\n④ homocystinuria\n⑤ alkaptonuria",
-      "a": "2",
+      "a": "2\n[개념 해설] 고글리신혈증(Hyperglycinemia)은 Glycine synthase 결핍으로 체내 Glycine이 축적되어 발생하는 아미노산 대사 질환입니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q21",
       "q": "[경23_1차] 84. 페닐케톤뇨증이 발생시 결핍효소는?\n① histidase \n② cystathione γ-lylase \n③ phenylalanine 4-hydroxylase\n④ dimethylglycine dehydrogenase \n⑤ homogentisate 1,2-dioxygenase",
-      "a": "3",
+      "a": "3\n[개념 해설] 페닐케톤뇨증(PKU)은 Phenylalanine 4-hydroxylase 결핍으로 페닐알라닌이 타이로신으로 전환되지 못하고 혈중에 축적되는 질환입니다.",
       "imgs": []
     },
     {
@@ -1097,31 +1097,31 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-09-q23",
       "q": "[22_1차] 87. 페닐케톤뇨증이나 백색증이 유발되는 것은 어떤 아미노산의 대사에 관여하는 효소의 결함에의한 것인가?\n① histidine \n② arginine \n③ tyrosine \n④ tryptophan \n⑤ methionine",
-      "a": "3",
+      "a": "3\n[개념 해설] 페닐케톤뇨증(PKU, Phe→Tyr 장애)과 백색증(Albinism, Tyrosinase 결핍으로 Tyr→멜라닌 장애)은 모두 방향족 아미노산(Phe/Tyr) 대사 경로의 효소 결함으로 발생합니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q24",
       "q": "[우18_3차] 85. 페닐케톤뇨증(PKU)이나 백색증(albinism)은 어느 효소의 결함에 의해 생기는가?\n① methionine \n② histidine \n③ arginine \n④ tryptophan \n⑤ tyrosine",
-      "a": "5",
+      "a": "5\n[개념 해설] 페닐케톤뇨증(PKU)은 Phe→Tyr 전환 효소 결핍, 백색증(Albinism)은 Tyr→멜라닌 전환 효소(Tyrosinase) 결핍으로 모두 Tyrosine 관련 대사 이상에 해당합니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q25",
       "q": "[19_2차] 85. 어떤 아미노산의 대사에 관여하는 효소에 결함이 있을 때. 페닐케톤뇨증(PKU)이나 백색증(albinism)이 유발되는가?\n① histidine \n② arginine \n③ tyrosine \n④ tryptophan \n⑤ methionine",
-      "a": "3",
+      "a": "3\n[개념 해설] 페닐케톤뇨증(PKU)과 백색증(Albinism)은 모두 방향족 아미노산(Phenylalanine/Tyrosine) 대사에 관여하는 효소 결함으로 유발됩니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q26",
       "q": "[24국시]\n86. phenylalanine hydroxylase 결핍으로 유발되는 아미노산 대사이상 질환은?\n① albinism\n② alkaptonuria\n③ homocystinuria\n④ phenylketonuria\n⑤ maple syrup urine disease",
-      "a": "4",
+      "a": "4\n[개념 해설] Phenylalanine hydroxylase 결핍 시 페닐알라닌이 타이로신으로 전환되지 못해 혈중 페닐알라닌이 축적되는 페닐케톤뇨증(PKU)이 유발됩니다.",
       "imgs": []
     },
     {
       "id": "bc-09-q27",
       "q": "[20_2차] 90. 백색증은 이 효소의 결핍으로 인하여 멜라닌이 생성되지 못하고 색소가 결핍되어, 햇빛에 오래 노출 시 화상이나 피부암이 발병하는 페닐알라닌 대사이상증이다. 이 효소는?\n① tyrosinase \n② fumarylacetoacetase \n③ phenylalanine hydroxylase\n④ homogentisate 1, 2-dioxygenase \n⑤ hydroxyphenylpyruvate dioxygenase",
-      "a": "1",
+      "a": "1\n[개념 해설] 백색증(Albinism)은 Tyrosinase 결핍으로 멜라닌이 생성되지 못해 색소 결핍, 광선공포증, 피부암 위험 증가가 나타나는 질환입니다.",
       "imgs": []
     },
     {
@@ -1133,7 +1133,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-09-q29",
       "q": "[23 국시] 86. 간에서 homogentisate 1,2-dioxygenase 결핍으로 유발되는 아미노산 대사장애는?\n① albinism \n② cystinuria \n③ alkaptonuria \n④ phenylketonuria \n⑤ maple syrup urine disease",
-      "a": "3",
+      "a": "3\n[개념 해설] 알캅톤뇨증(Alkaptonuria)은 간에서 Homogentisate 1,2-dioxygenase 결핍으로 호모젠티스산이 축적되어 흑색뇨증과 관절염을 일으키는 질환입니다.",
       "imgs": []
     },
     {
@@ -1151,7 +1151,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-09-q32",
       "q": "[경23_2차 경23_1차 우23_3차 19 국시]86. glycine으로부터 heme이 합성되는 과정에 관여하는 효소들의 유전적 결함으로 생기는 질환은?\n① jaundice \n② porphyria \n③ Cori disease \n④ alkaptonuria \n⑤ glycine encephalopathy",
-      "a": "2",
+      "a": "2\n[개념 해설] 포르피리아(Porphyria)는 Glycine과 Succinyl-CoA로부터 Heme이 합성되는 경로의 효소 결함으로 발생하는 유전 질환입니다.",
       "imgs": []
     },
     {
@@ -1163,7 +1163,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-09-q34",
       "q": "[23_2차] 90. 암모늄 이온과 α-Ketoglutaric acid가 NADPH의 도움으로 결합하고 생성할 수 있는 아미노산은?\n① 글루탐산 \n② 글루타민 \n③ 세린 \n④ 트레오닌 \n⑤ 시스테인",
-      "a": "2",
+      "a": "2\n[개념 해설] 암모니아(NH₄⁺)는 α-Ketoglutarate 및 NADPH와 반응해 Glutamate를 거쳐 무독성 암모니아 운반 형태인 Glutamine으로 합성됩니다.",
       "imgs": []
     }
   ],
@@ -1171,13 +1171,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-11-q1",
       "q": "[우18_3차] 83. citric acid cycle의 중간체가 아닌 것은?\n① acetoacetate \n② succinate \n③ oxaloacetate \n④ fumarate \n⑤ oxalosuccinate",
-      "a": "1",
+      "a": "1\n[개념 해설] Acetoacetate는 케톤체이며 TCA 회로 중간체가 아닙니다. (TCA 중간체: Citrate-Aconitate-Isocitrate-α-KG-Succinyl-CoA-Succinate-Fumarate-Malate-OAA).\n💡 암기법: TCA 중간체 순서 = 시-아-이-알-석-석-푸-말-옥.",
       "imgs": []
     },
     {
       "id": "bc-11-q2",
       "q": "[18_2차] 89. 치료하지 않은 당뇨환자의 경우 지방산의 산화로 생성된 Acetyl-CoA가 citric acid cycle 중간체에 고갈로 인해 citric acid cycle로 들어가지 못하고 간에 축적된다. 이와 같은 현상이 나타나는 이유는?\n① 간에서 포도당 분해 증가 \n② 간에서 지방산 분해 증가 \n③ 간에서 아미노산 대사 증가\n④ 간에서 포도당 신생성 증가 \n⑤ 간에서 지방산 합성 증가",
-      "a": "4",
+      "a": "4\n[개념 해설] 미치료 당뇨병이나 장기 기아 시 간에서 포도당 신생합성(Gluconeogenesis)이 증가하여 TCA 중간체인 OAA가 고갈되므로, 과잉 Acetyl-CoA가 TCA 회로에 들어가지 못하고 케톤체로 전환됩니다.",
       "imgs": []
     },
     {
@@ -1189,19 +1189,19 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-11-q4",
       "q": "[21_1차] 89. 우유 및 유제품 섭취 시 소화에 장애가 있어서 복부 팽창, 설사를 유발하며 북유럽 사람들에 비해 아시아, 아프리카계 사람들에게 흔하게 나타나는 질환은?\n① 저혈당증 \n② 제1형 당뇨병 \n③ 제2형 당뇨병 \n④ lactose intolerance \n⑤ glycogen storage disease",
-      "a": "4",
+      "a": "4\n[개념 해설] 유당불내증(Lactose intolerance)은 Lactase(β-galactosidase) 결핍으로 아시아·아프리카계에 흔하며 유제품 섭취 시 가스, 복부팽만, 설사를 유발합니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q5",
       "q": "[우23_1차] 85. 다음에서 설명하는 비타민은?\n• 항괴혈병인자이다. \n• 콜라겐 합성에 관여한다.\n① thiamin \n② ascorbic acid \n③ cobalamin \n④ carnitine \n⑤ biotin",
-      "a": "2",
+      "a": "2\n[개념 해설] 비타민 C(Ascorbic acid)는 항괴혈병인자로, Prolyl hydroxylase의 보조인자로 작용해 콜라겐 합성에 필수적입니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q6",
       "q": "[19 국시] 84. phenylketonuria의 발병기전은?\n① 식이단백질 흡수 이상 \n② ketone body 분해 감소 \n③ phenylacetate와 phenyllactate 합성 감소\n④ phenylalanine을 이용한 tyrosine 합성 이상 \n⑤ chorismate를 이용한 phenylalanine 합성 이상",
-      "a": "4",
+      "a": "4\n[개념 해설] 페닐케톤뇨증(PKU)은 Phenylalanine hydroxylase 결핍으로 페닐알라닌을 이용한 타이로신 합성에 이상이 생겨 혈중 페닐알라닌이 축적되는 질환입니다.",
       "imgs": []
     },
     {
@@ -1213,37 +1213,37 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-11-q8",
       "q": "[21_2차] 89. 지방산 ß-산화가 일어나는 장소는?\n① 소포체 \n② 세포질 \n③ 글라이옥시좀 \n④ 미토콘드리아 기질 \n⑤ 미토콘드리아 내막",
-      "a": "4",
+      "a": "4\n[개념 해설] 지방산 β-산화 본 반응이 일어나는 장소는 미토콘드리아 기질(Mitochondrial matrix)입니다.\n💡 암기법: 미기 - 지방산 베타 산화 ('미친 기집애야 지방 뱉어 이제 살빼!' → 미토콘드리아 기질).",
       "imgs": []
     },
     {
       "id": "bc-11-q9",
       "q": "[23 졸시 경23_3차] 85. 지방산 산화 과정에서 지방산의 carboxyl기와 coenzyme A의 thiol기 사이에 thioester bond가 형성되는 장소는?\n① cytosol \n② mitochondrial matirx \n③ inner mitochondrial membrane\n④ outer mitochondrial membrane \n⑤ endoplasmic reticulum",
-      "a": "1",
+      "a": "1\n[개념 해설] 지방산 β-산화 본 반응은 미토콘드리아 기질에서 일어나지만, 지방산과 CoA 사이에 thioester bond를 형성하는 활성화(Acyl-CoA 형성) 단계는 세포질(cytosol)에서 일어납니다.\n💡 암기법: 미기 - 지방산 베타 산화 (단, 활성화 thioester 결합만 세포질!).",
       "imgs": []
     },
     {
       "id": "bc-11-q10",
       "q": "[23_2차] 85. β-oxidation을 위해 acyl-CoA가 미토콘드리아로 운반되기 위하여 필요한 효소는?\n① thiolase \n② enoyl-CoA hydratase \n③ carnitine acyltransferase\n④ acyl-CoA dehydrogenase \n⑤ 3-hydroxyacyl-CoA dehydrogenase",
-      "a": "3",
+      "a": "3\n[개념 해설] 세포질에서 활성화된 긴사슬 Acyl-CoA가 미토콘드리아 내막을 통과해 기질로 운반되려면 Carnitine acyltransferase(CPT-1)가 필요합니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q11",
       "q": "[23 국시] 87. β-oxidation을 위해 활성화된 지방산이 mitochondria 내막을 통과할 때 어떤 물질과 결합되어 운반되는가?\n① biotin \n② lecithin \n③ carnitine \n④ cardiolipin \n⑤ mevalonate",
-      "a": "3",
+      "a": "3\n[개념 해설] 긴사슬 지방산(Acyl-CoA)은 미토콘드리아 내막을 직접 통과할 수 없어 Carnitine과 결합(Carnitine 셔틀)하여 운반됩니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q12",
       "q": "[경23_2차 우23_3차] 87. 식이로 섭취되거나 지방세포에서 만들어진 탄소수 14개 이상으로 이루어진 지방산이 미토콘드리아 내막으로 운반되기 위해서 필요한 물질은?\n① Hexokinase \n② carnitine \n③ pyruvate dehydrogenase \n④ ATP \n⑤ Acyl-CoA dehydrogenase",
-      "a": "2",
+      "a": "2\n[개념 해설] 탄소수 14개 이상의 긴사슬 지방산이 β-산화를 위해 미토콘드리아 내막으로 운반될 때 필요한 물질은 Carnitine입니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q13",
       "q": "[21_3차] 86. 지방산의 ß-oxidation 과정으로 생성되는 물질은?\n① citrate \n② malonyl-CoA \n③ NADPH \n④ FADH2 \n⑤ acyl-CoA",
-      "a": "4",
+      "a": "4\n[개념 해설] 지방산 β-산화 4단계 사이클에서는 FADH₂, NADH, Acetyl-CoA 등이 생성됩니다. (Malonyl-CoA와 NADPH는 지방산 생합성 관련).\n💡 암기법: β-산화 1단계(Acyl-CoA → Enoyl-CoA) 산물 = FADH₂!",
       "imgs": []
     },
     {
@@ -1255,25 +1255,25 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-11-q15",
       "q": "[24졸시]\n6. 지방산의 ß-oxidation 과정에 관여하지 않는 효소는?\n① FAD-의존성 아실-CoA 탈수소효소 ② 엔오일-CoA 수화효소 ③ 아코니테이스\n④ ß-하이드록시아실-CoA 탈수소효소 ⑤ 싸이올레이스",
-      "a": "3",
+      "a": "3\n[개념 해설] β-산화 4대 효소는 Acyl-CoA DH, Enoyl-CoA hydratase, β-Hydroxyacyl-CoA DH, Thiolase이며, Aconitase(아코니테이스)는 TCA 회로 효소입니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q16",
       "q": "[우24_1차]\n87. 지방산의 β-산화에 대한 설명으로 옳은 것은? \n① NADPH의 합성 \n② 세포질에서 대사 \n③ CO₂ 의존적 반응 \n④ malonyl CoA 생성 \n⑤ acyl CoA 생성",
-      "a": "5",
+      "a": "5\n[개념 해설] 지방산 β-산화는 미토콘드리아 기질에서 진행되며 한 사이클마다 짧은 Acyl-CoA와 Acetyl-CoA, FADH₂, NADH를 생성합니다. (NADPH, 세포질 대사, CO₂ 의존, Malonyl-CoA 생성은 모두 지방산 생합성 설명).",
       "imgs": []
     },
     {
       "id": "bc-11-q17",
       "q": "[22 국시] 82. 몸무게가 70kg인 성인 남성이 5주 동안 단식했을 때, 뇌의 주요 에너지원은?\n① glucose \n② pyruvate \n③ fatty acids \n④ amino acids \n⑤ β-hydroxybutyrate",
-      "a": "5",
+      "a": "5\n[개념 해설] 5주 이상의 장기 단식 시 간에서 생성된 케톤체 중 D-β-Hydroxybutyrate가 뇌조직의 주요 대체 에너지원으로 사용됩니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q18",
       "q": "[경25_3차]\n83. 단식시에 발생할 수 있는 결과는?\n① 혈당의 증가\n② 인슐린 분비의 증가\n③ 단백질 합성의 증가\n④ 지방 합성의 증가\n⑤ 케톤체의 증가",
-      "a": "5",
+      "a": "5\n[개념 해설] 단식 시에는 혈당과 인슐린이 감소하고, 지방산 산화가 증가하며 OAA 고갈로 과잉 Acetyl-CoA가 간에서 케톤체(Ketone bodies)로 전환되어 혈중 케톤체가 증가합니다.",
       "imgs": []
     },
     {
@@ -1291,13 +1291,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-11-q21",
       "q": "[25졸시]\n5. 고지질-저탄수화물 식단을 지속하여 과량의 acetyl-CoA가 citrate cycle로 들어가지 못하는 경우 생성되는\n물질은?\n① oxaloacetate\n② acyl-CoA\n③ acetoacetate\n④ palmitate\n⑤ propionyl-CoA",
-      "a": "3",
+      "a": "3\n[개념 해설] 저탄고지 식단·장기 단식·미치료 당뇨병으로 과량의 Acetyl-CoA가 TCA 회로에 들어가지 못하면 간에서 케톤체(Acetoacetate, D-β-Hydroxybutyrate, Acetone)가 생성됩니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q22",
       "q": "[우20_2차] 86. 기아상태나 치료하지 않는 당뇨병이 있는 사람의 혈중과 뇨에 acetoacetate와 D-β-hydroxybutyrate가 정상인에 비해 30배까지 증가되는 임상증상은?\n① alkalosis \n② ketoacidosis \n③ phenylkrtonuria \n④ alkaptonuria \n⑤ cystinuria",
-      "a": "2",
+      "a": "2\n[개념 해설] 기아 상태나 미치료 당뇨병에서 혈중 및 뇨 중 Acetoacetate와 D-β-Hydroxybutyrate가 30배까지 증가하여 혈액이 산성화되는 증상은 케토산증(Ketoacidosis)입니다.",
       "imgs": []
     },
     {
@@ -1309,19 +1309,19 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-11-q24",
       "q": "[경23_2차 우23_3차 19 국시] 83. A물질은 식사 후 췌장의 β 세포에서 분비되며 혈액으로부터 포도당을 흡수하여 glycogen을 합성하도록 한다. A물질의 생성 보다는 반응하는 체계에 문제가 있고, 케토산증은 드물게 나타나며, 중년에 진단될 때까지 자각 증상이 없는 진행적 발병을 특징으로 하는 질환은?\n① 저혈당증 \n② 제1형 당뇨병 \n③ 제2형 당뇨병 \n④ lactose intolerance \n⑤ glycogen storage disease",
-      "a": "3",
+      "a": "3\n[개념 해설] 인슐린(A물질)의 분비보다는 수용체 반응 체계 문제(인슐린 저항성, GLUT4 이동 감소)로 발생하며 케토산증이 드물고 중년에 서서히 발병하는 질환은 제2형 당뇨병입니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q25",
       "q": "[우24_1차]\n83. 랑게르런스섬 β 세포의 파괴에 의해 장애가 나타나며 초기에는 구갈 현상으로 감기로 착각하기도 하고, 자가면역에 의해 발생하기도 하는 이 질병은 무엇인가? \n① 1형 당뇨 \n② 2형 당뇨 \n③ 갈락토스혈증 \n④ 신생아황달 \n⑤ 피루브산혈증",
-      "a": "1",
+      "a": "1\n[개념 해설] 췌장 랑게르한스섬 β세포의 자가면역 파괴로 인슐린이 절대 결핍되는 질환은 제1형 당뇨병입니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q26",
       "q": "[경23_2차 우23_3차] 86. 아래의 화합물을 호기성생물의 에너지원으로 공급한다고 할 때, 1분자당 생성되는 에너지 크기 순서를 바르게 나타낸 것은?\n① alanine> glucose > palmitate (16:0) \n② palmitate (16:0)> glucose > alanine\n③ palmitate (16:0)> alanine > glucose \n④ glucose > palmitate (16:0) > alanine\n⑤ glucose > alanine > palmitate (16:0)",
-      "a": "2",
+      "a": "2\n[개념 해설] 호기성 조건에서 1분자당 ATP 생성량 크기는 지방산인 Palmitate(16:0, ~106 ATP) > Glucose(~30~32 ATP) > 아미노산(Alanine) 순입니다.",
       "imgs": [
         "스크린샷 2026-12-10 오후 10.56.22.png"
       ]
@@ -1341,13 +1341,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-11-q29",
       "q": "[25국시]\n87. 호기성 생물의 에너지원으로 공급 시, 1 분자당 생성되는 에너지가 큰 순서로 나열한 것은?\n① glucose > glutamate > palmitate (16:0)\n② glutamate > glucose > palmitate (16:0)\n③ glutamate > palmitate (16:0) > glucose\n④ palmitate (16:0) > glucose > glutamate\n⑤ palmitate (16:0) > glutamate > glucose",
-      "a": "4",
+      "a": "4\n[개념 해설] 호기성 생물에서 1분자당 생성되는 에너지 크기는 Palmitate(16:0, ~106 ATP) > Glucose(~30~32 ATP) > 아미노산(Glutamate) 순입니다.",
       "imgs": []
     },
     {
       "id": "bc-11-q30",
       "q": "[26국시]\n**88.** 지방산 생합성 과정에서 acetyl CoA로부터 malonyl CoA가 합성될 때 cofactor로 작용하는 비타민은? \n① biotin \n② niacin \n③ thiamine \n④ riboflavin \n⑤ cobalamin",
-      "a": "1",
+      "a": "1\n[개념 해설] 세포질 지방산 생합성의 속도결정효소인 Acetyl-CoA carboxylase(Acetyl-CoA → Malonyl-CoA)의 필수 보조인자(비타민)는 Biotin(Vit B₇)입니다.",
       "imgs": []
     },
     {
@@ -1367,13 +1367,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-06-q2",
       "q": "[우24_2차]\n83. HMP shunt를 통해 생성된 물질의 역할로 올바른 것은? \n① acetyl CoA 합성 \n② 2차 전령자 \n③ 글루타치온 환원 \n④ 전자전달계에서 에너지 합성 \n⑤ 아미노산 합성",
-      "a": "3",
+      "a": "3\n[개념 해설] HMP shunt(오탄당 인산 경로)에서 생성되는 NADPH는 지방산·스테로이드 합성, 간 CYP450 약물 대사, 그리고 적혈구 내 글루타티온(GSH) 환원에 사용됩니다.\n💡 암기법: HMP shunt = 조효소 NADP⁺ → NADPH 생성 → 지방산·스테로이드 합성, CYP450 약물대사, 글루타티온 환원(적혈구 보호)!",
       "imgs": []
     },
     {
       "id": "bc-06-q3",
       "q": "[23 졸시 경23_3차] 81. 녹말의 α-1,4-glycosidic bond를 분해하는 효소는?\n① amylase \n② cellulase \n③ lactase \n④ debranching enzyme \n⑤ prolyl hydroxylase",
-      "a": "1",
+      "a": "1\n[개념 해설] 녹말(전분)의 α-1,4-glycosidic 결합을 가수분해하는 소화 효소는 Amylase입니다.",
       "imgs": []
     },
     {
@@ -1385,19 +1385,19 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-06-q5",
       "q": "[20 국시] 84. dopamine과 melanin 합성 시 공통으로 필요한 아미노산은?\n① proline \n② glycine \n③ tyrosine \n④ histidine \n⑤ tryptophan",
-      "a": "3",
+      "a": "3\n[개념 해설] 방향족 아미노산 Tyrosine은 DOPA → Dopamine → Norepinephrine → Epinephrine, Melanin, 갑상선 호르몬(T₃/T₄)의 공통 전구체입니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q6",
       "q": "[19_1차] 84. Dopamine, norepinephrine과 같은 neurotransmitter들의 전구물질은?\n① tyrosine \n② tryptophan \n③ glycogen \n④ Acetyl CoA \n⑤ Tetrahydrofolate",
-      "a": "1",
+      "a": "1\n[개념 해설] Dopamine, Norepinephrine, Epinephrine 등 카테콜아민 신경전달물질의 전구 아미노산은 Tyrosine입니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q7",
       "q": "[19_3차] 82. 다음 아미노산 중 disulfide bond를 가지는 것은?\n① methionine \n② cysteine \n③ cystine \n④ glutathione \n⑤ lysine",
-      "a": "3",
+      "a": "3\n[개념 해설] Cysteine은 자유 티올기(-SH)를 가지며, 시스테인 2분자가 산화되어 이황화결합(-S-S-)을 이미 형성한 이량체 아미노산이 Cystine(시스틴)입니다.\n💡 암기법: 이황화결합(-S-S-)을 이미 가진 아미노산은 Cysteine이 아니라 Cystine(시스틴)!",
       "imgs": []
     },
     {
@@ -1409,7 +1409,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-06-q9",
       "q": "[23_1차] 83. 전기적으로 중성이면서 극성 side chain을 가지는 amino acid는?\n① Phe \n② Gly \n③ Asp \n④ Ser \n⑤ His",
-      "a": "4",
+      "a": "4\n[개념 해설] 전기적으로 중성(비전하)이면서 극성 곁사슬을 가진 아미노산은 Ser, Thr, Cys, Tyr, Asn, Gln입니다. (Phe·Gly=비극성, Asp=산성, His=염기성)",
       "imgs": []
     },
     {
@@ -1421,31 +1421,31 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-06-q11",
       "q": "[21_3차] 83. 산성 아미노산인 aspartic acid, glutamic acid가 공통적으로 가지는 작용기는?\n① -NH2 \n② -OH \n③ -SH \n④ -CH3 \n⑤ -COOH",
-      "a": "5",
+      "a": "5\n[개념 해설] 산성 아미노산인 Aspartic acid(Asp)와 Glutamic acid(Glu)는 곁사슬에 카복실기(-COOH)를 공통으로 가집니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q12",
       "q": "[우20_2차] 81. 인산화가 일어나는 아미노산은?\n① serine \n② threonine \n③ cysteine \n④ lysine \n⑤ tyrosine",
-      "a": "1,2",
+      "a": "1,2\n[개념 해설] 단백질 인산화는 곁사슬에 수산기(-OH)를 가진 Serine(Ser), Threonine(Thr), Tyrosine(Tyr)에서 일어납니다. (기출 복수정답 1,2 / Tyr 포함 3종 암기)",
       "imgs": []
     },
     {
       "id": "bc-06-q13",
       "q": "[우24_1차]\n84. 해독 작용에 효능이 있는 단백질들은 cysteine을 많이 함유하고 있다. 이 아미노산은 어떤 원소를 함유하고 있어 그 효과를 발휘할 수 있는가? \n① 구리 \n② 인 \n③ 황 \n④ 산소 \n⑤ 질소",
-      "a": "3",
+      "a": "3\n[개념 해설] Cysteine은 곁사슬(-SH)에 황(S) 원소를 함유하고 있어 글루타티온 합성 및 해독 작용에 핵심 역할을 합니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q14",
       "q": "[우24_2차]\n84. 갑상생 호르몬, epinephrine과 같은 생체물질의 전구물질은 무엇인가? \n① glycine \n② tyrosine \n③ tryptophan \n④ glutamine \n⑤ histidine",
-      "a": "2",
+      "a": "2\n[개념 해설] 갑상선 호르몬(T₃/T₄), Epinephrine, Dopamine, Melanin 등의 공통 전구 아미노산은 Tyrosine입니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q15",
       "q": "[22 국시] 84. pH 7 조건에서 peptide인 Tyr-Asp-Phe-Gly-Lys-Gln-Arg의 알짜전하(net charge)는?\n① -2 \n② -1 \n③ 0 \n④ +1 \n⑤ +2",
-      "a": "4",
+      "a": "4\n[개념 해설] pH 7에서 N-말단(+1)과 C-말단(-1)은 상쇄되고, 곁사슬 전하는 Asp(-1), Lys(+1), Arg(+1)이므로 알짜전하는 -1 + 1 + 1 = +1입니다.",
       "imgs": []
     },
     {
@@ -1457,61 +1457,61 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-06-q17",
       "q": "[21_2차] 87. 생체 내 합성할 수 없어 식이를 통해 섭취해야 하는 아미노산으로 구성된 것이 아닌 것은?\n① Threonine \n② Valine \n③ Lysine \n④ Leucine \n⑤ Alanine",
-      "a": "5",
+      "a": "5\n[개념 해설] 필수아미노산은 Val, Leu, Ile, Thr, Met, Lys, Phe, Trp, His(+Arg 조건부)이며, Alanine(Ala)과 Glycine(Gly)은 체내 합성 가능한 비필수아미노산입니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q18",
       "q": "[우19_2차] 81. 사람에게 필수아미노산이 아닌 것은?\n문제가 좀 애매\n① lysine \n② glycine \n③ valine \n④ methionine \n⑤ threonine",
-      "a": "2",
+      "a": "2\n[개념 해설] Lysine, Valine, Methionine, Threonine은 필수아미노산이지만, Glycine(Gly)은 체내 합성이 가능한 비필수아미노산입니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q19",
       "q": "[우18_2차 우19_1차] 86. 단백질 구조에 관한 설명으로 옳은 것은?\n가. 단백질의 기능은 그것의 3차원적 구조에 의해서 결정된다.\n나. 단백질의 3차원 구조는 그 단백질의 아미노산 서열에 따라 결정된다.\n다. 특정한 단백질의 3차원 구조를 안정화시키는 데는 비공유 상호작용이 매우 중요한 역할을 한다.\n라. 단백질들의 구조에는 서로서로 공통적인 구조적 패턴이 존재하지 않는다.\n① 가,나,다 \n② 가,다 \n③ 나,라 \n④ 라 \n⑤ 가,나,다,라",
-      "a": "1",
+      "a": "1\n[개념 해설] 단백질의 기능은 3차원 구조로 결정되고(가), 3차원 구조는 아미노산 서열(1차 구조)에 의해 결정되며(나), 비공유 상호작용(소수성 등)이 이를 안정화합니다(다). 단백질 간에는 α-helix·β-sheet 등 공통 구조 패턴이 존재하므로 라는 오답입니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q20",
       "q": "[26국시]\n**84.** imino기를 가지고 있으면서, 단백질의 α–helix 구조 형성을 어렵게 만드는 아미노산은? \n① serine \n② proline \n③ alanine \n④ leucine \n⑤ cysteine",
-      "a": "2",
+      "a": "2\n[개념 해설] Proline은 곁사슬이 아미노기와 고리를 이룬 imino기 구조 때문에 자유 회전과 수소결합을 막아 단백질의 α-helix 형성을 방해(파괴)합니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q21",
       "q": "[21_2차] 85. 콜라겐끼리의 수소결합이 약해져서 피부나 혈관 등 손상으로 출혈이 쉽게 발생하는 증상이 있으며 프롤린 수산화효소(prolyl hydroxylase)의 활성에 필수적인 아스코브산의 부족으로 유발되는 질환은?\n① 폰 기에르케병 \n② 맥카들 증후군 \n③ 폼페병 \n④ 고셰병 \n⑤ 괴혈병",
-      "a": "5",
+      "a": "5\n[개념 해설] Vit C(아스코브산) 결핍으로 Prolyl hydroxylase 활성이 저하되면 콜라겐 3중나선과 수소결합이 약해져 피부·혈관 출혈이 나타나는 괴혈병이 발생합니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q22",
       "q": "[20_3차] 87. 프롤린 수산화효소(prolyl hydroxylase)의 활성에 필수적인 비타민으로, 결핍되면 콜라겐 3중 나선 구성을 약화시키는 것은?\n① Vit.A \n② Vit.B \n③ Vit.C \n④ Vit.D \n⑤ Vit.E",
-      "a": "3",
+      "a": "3\n[개념 해설] Prolyl hydroxylase의 활성에 필수적인 비타민은 Vit C(Ascorbic acid)이며, 결핍 시 콜라겐 수산화 장애로 3중나선이 약화되어 괴혈병을 일으킵니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q23",
       "q": "[19_2차] 83. 괴혈병과 관련 없는 내용은?\n(문제오류)\n① collagen 구조 약화 \n② prolyl hydroxylase의 활성 저하\n③ aldose 산화로 생성되는 ascorbic acid 부족이 원인 \n④ 피부 손상 및 혈관 약화\n⑤ 단백질의 1차 구조의 변화",
-      "a": "3,5",
+      "a": "3,5\n[개념 해설] 괴혈병은 Vit C 결핍 → Prolyl hydroxylase 활성 저하 → 콜라겐 수산화·수소결합 약화(피부·혈관 손상)로 발생합니다. 단백질의 1차 구조(아미노산 서열) 변화와는 무관하며, 알도스 산화 선지도 문제 오류로 복수정답 처리되었습니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q24",
       "q": "[24국시]\n85. 신선한 채소나 과일 등을 충분히 섭취하지 못한 청년의 팔다리에 멍이 자주 생기는 증상과 연관된 것은?\n① collagenase 활성 저하 \n② elastin 합성 증가 및 cross-link 저하 \n③ procollagen peptidase 활성 증가\n④ elastin 합성 중 glycosylation 감소 \n⑤ collagen 합성 중 hydroxylation 감소",
-      "a": "5",
+      "a": "5\n[개념 해설] 신선한 채소·과일 부족으로 Vit C가 결핍되면 Prolyl hydroxylase 활성이 떨어져 콜라겐 합성 중 hydroxylation(수산화)이 감소하고, 혈관이 약해져 팔다리에 멍이 잘 듭니다(괴혈병).",
       "imgs": []
     },
     {
       "id": "bc-06-q25",
       "q": "[18_3차] 83. 수용액에서 더 강해지는 단백질 결합의 접힘(folding)에 가장 중요한 원동력은 무엇인가?\n① 소수성 상호작용 (hydrophobic interaction) \n② 반 데어 발스 힘 (Van der waals force)\n③ 이온 결합 (ionic bond) \n④ 수소 결합 (hydrogen bond) \n⑤ 공유 결합 (covalent bond)",
-      "a": "1",
+      "a": "1\n[개념 해설] 수용액에서 단백질이 3차원 구조로 접히는(folding) 가장 중요한 원동력은 소수성 곁사슬이 물 분자를 피해 내부로 모이는 소수성 상호작용(hydrophobic interaction)입니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q26",
       "q": "[경23_1차] 83. 3차 단백질 구조의 이황화결합 (Disulfide bond)의 형태는 어떤 것인가?\n① Lysine–Threonine \n② Cystein-Cystein \n③ Valine-Isoleucine \n④ Lysine-Glutamate \n⑤ Glycine-Glycine",
-      "a": "2",
+      "a": "2\n[개념 해설] 단백질 3차 구조를 안정화하는 이황화결합(Disulfide bond, -S-S-)은 두 개의 Cysteine(Cys-Cys) 잔기 사이에서 형성됩니다.",
       "imgs": []
     },
     {
@@ -1535,13 +1535,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-06-q30",
       "q": "[우18_2차 우19_1차] 84. 당단백질에서 탄수화물 성분이 결합하는 아미노산은?\n① asparagine, serine, threonine \n② alanine, valine, leucine \n③ glycine, serine, tryptophan\n④ asparagine, lysine, cysteine \n⑤ glycine, methionine, threonine",
-      "a": "1",
+      "a": "1\n[개념 해설] 당단백질에서 당사슬이 결합하는 아미노산은 N-결합의 Asparagine(Asn)과 O-결합의 Serine(Ser)·Threonine(Thr)입니다.",
       "imgs": []
     },
     {
       "id": "bc-06-q31",
       "q": "[18_3차] 81. 단백질의 UV정량과 관련된 아미노산으로 짝지어진 것은?\n① Gly, Ala, Leu \n② Ile, Ser, Met \n③ Cys, Met, Asp \n④ Trp, Tyr, Phe \n⑤ Ala, Phe, Lys",
-      "a": "4",
+      "a": "4\n[개념 해설] 단백질의 UV(280 nm) 흡광 정량과 관련된 아미노산은 방향족 고리를 가진 Tryptophan(Trp), Tyrosine(Tyr), Phenylalanine(Phe)입니다.",
       "imgs": []
     },
     {
@@ -1553,7 +1553,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-06-q33",
       "q": "[우20_2차] 84. 단백질의 전하의 차이를 이용한 분리법은?\n① 가스 크로마토그래피 \n② 친화 크로마토그래피 \n③ 겔 여과 크로마토그래피\n④ 이온교환 크로마토그래피 \n⑤ 흡착 칼럼 크로마토그래피",
-      "a": "4",
+      "a": "4\n[개념 해설] 단백질의 전하(charge) 차이를 이용해 분리하는 방법은 이온교환 크로마토그래피(ion-exchange chromatography)입니다. (크기=겔 여과, 특이결합=친화)",
       "imgs": []
     },
     {
@@ -1579,13 +1579,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-12-q3",
       "q": "[23 졸시 경23_3차] 84. 헤모글로빈을 구성하는 아미노산 중 β-사슬의 6번째 아미노산인 glutamic acid이 valine으로 치환되어 발생하는 질환은?\n① 헌팅턴병 \n② 괴혈병 \n③ 죽상동맥경화증 \n④ 유전성 용혈성 빈혈 \n⑤ 겸상적혈구빈혈증",
-      "a": "5",
+      "a": "5\n[개념 해설] 헤모글로빈 β-사슬 6번째 아미노산인 친수성 Glutamic acid(Glu)가 소수성 Valine(Val)으로 치환되어 발생하는 질환은 겸상적혈구빈혈증(HbS)입니다.\n💡 암기법: 겸상적혈구 = 베6 글발 (β-사슬 6번 Glu → Val).",
       "imgs": []
     },
     {
       "id": "bc-12-q4",
       "q": "[21_2차] 86. 포유류의 주요 에너지 저장 형태로 주로 피하에 존재하는 것은?\n① phospholipid \n② monoglyceride \n③ diglyceride \n④ triglyceride \n⑤ cholesterol",
-      "a": "4",
+      "a": "4\n[개념 해설] 포유류의 피하 지방조직에 저장되는 주요 에너지 저장 지질은 중성지방인 Triglyceride(TAG)입니다.",
       "imgs": []
     },
     {
@@ -1597,25 +1597,25 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-12-q6",
       "q": "[우24_2차]\n88. hypertriglyceridemia의 원인으로 맞는 것은? \n(문제오류 가능성)\n① LDL 수용체 결핍 \n② insulin 결핍 \n③ HDL 수용체 증가 \n④ apo E2 증가 \n⑤ chylomicron 감소",
-      "a": "2",
+      "a": "2\n[개념 해설] 인슐린이 결핍되면 지방조직의 중성지방(TG) 분해 억제와 혈중 지단백질(CM/VLDL)의 TG 제거가 저하되어 고중성지방혈증(Hypertriglyceridemia)이 유발됩니다. (LDL 수용체 결핍은 가족성 고콜레스테롤혈증).",
       "imgs": []
     },
     {
       "id": "bc-12-q7",
       "q": "[19_3차] 83. 체내에 과다 축적되었을 때 테이삭스 질병을 일으키는 물질은?\n① triacylglycerol \n② cholesterol \n③ spingolipid \n④ ganglioside \n⑤ palmitic acid",
-      "a": "4",
+      "a": "4\n[개념 해설] 테이-삭스병(Tay-Sachs disease)은 β-Hexosaminidase A 결핍으로 GM₂ Ganglioside가 축적되어 발생합니다.\n💡 암기법: 테이-삭스 = Hexosaminidase A / Ganglioside(GM₂).",
       "imgs": []
     },
     {
       "id": "bc-12-q8",
       "q": "[우24_1차]\n88. sphingomyelin의 축적으로 인해 정신발달지연, 영아의 초기 사망과 관련한 질병은 무엇인가? \n① Tay-Sachs질병 \n② Gaucher’s 질병 \n③ Niemann-Pick 질병 \n④ Krabbe’s 질병 \n⑤ dysbetalipoproteinemia",
-      "a": "3",
+      "a": "3\n[개념 해설] Sphingomyelinase 결핍으로 Sphingomyelin이 축적되어 정신발달지연과 영아 조기 사망을 유발하는 질환은 Niemann-Pick병입니다.\n💡 암기법: 니만-픽 = Sphingomyelinase / Sphingomyelin.",
       "imgs": []
     },
     {
       "id": "bc-12-q9",
       "q": "[23_1차] 86. prostagladin, leukotriene, thromboxane의 전구체로 염증 반응을 억제하는 타겟이 되는 물질은?\n① cortisone \n② cholesterol \n③ arachidonic acid \n④ eicosapentaenoic acid \n⑤ gangglioside",
-      "a": "3",
+      "a": "3\n[개념 해설] Prostaglandin, Leukotriene, Thromboxane의 공통 전구체는 C20 불포화지방산인 Arachidonic acid입니다.",
       "imgs": []
     },
     {
@@ -1633,25 +1633,25 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-12-q12",
       "q": "[경24_2차]\n87. 3개의 6탄소 고리와 1개의 5탄소 고리를 함유한 지질이며 성호르몬, 콜레스테롤이 대표적인 예시인 것은?**\n① 탄수화물\n② 아미노산\n③ 스테로이드\n④ 당\n⑤ 케톤",
-      "a": "3",
+      "a": "3\n[개념 해설] 6탄소 고리 3개와 5탄소 고리 1개로 구성된 지질 골격은 스테로이드(Steroid)이며, 콜레스테롤과 성호르몬이 대표적입니다.",
       "imgs": []
     },
     {
       "id": "bc-12-q13",
       "q": "[우18_2차 우19_1차] 90. cholesterol 합성과정에 관한 설명으로 옳지 않은 것은?\n① cholesterol을 구성하는 27개의 탄소는 모두 acetate로부터 온 것이다.\n② HMG-CoA reductase가 cholesterol 생합성과정의 주요 조절 효소이다.\n③ monooxygenase에 의한 squalene 대사 과정에 2개의 ATP가 소모된다.\n④ 3개의 ATP를 소모하면서 mevalonate는 activated isoprene으로 전환된다.\n⑤ 6개의 activated isoprene의 condensation으로 squalene이 형성된다.",
-      "a": "3",
+      "a": "3\n[개념 해설] 콜레스테롤의 27개 탄소는 모두 Acetate 유래이며, HMG-CoA reductase가 속도 결정 효소입니다. Squalene의 산화적 고리화(monooxygenase)에는 ATP가 아니라 NADPH와 O₂가 사용되므로 ③이 틀립니다.",
       "imgs": []
     },
     {
       "id": "bc-12-q14",
       "q": "[20_2차] 85. 콜레스테롤 합성 과정 중 lovastatin, simvastatin 등 스타틴계 약물이 생성을 억제하는 효소는?\n① ß-hexosaminidase \n② HMG-CoA reductase \n③ sphingomyelinase\n④ ß-galactosidase \n⑤ ß-glucocerebrosidase",
-      "a": "2",
+      "a": "2\n[개념 해설] Lovastatin, Simvastatin 등 스타틴계 약물은 콜레스테롤 생합성의 속도 결정 효소인 HMG-CoA reductase를 경쟁적으로 저해합니다.\n💡 암기법: 스타틴 = HMG-CoA reductase 억제 / 제2형 고지혈증(FH) = LDL 수용체 결핍!",
       "imgs": []
     },
     {
       "id": "bc-12-q15",
       "q": "[21 국시] 88. HMG CoA reductase를 저해하는 약물이 개선할 수 있는 질환은?\n① 고셰병 \n② 케토산증 \n③ 파브리병 \n④ 낭성섬유증 \n⑤ 고콜레스테롤혈증",
-      "a": "5",
+      "a": "5\n[개념 해설] HMG-CoA reductase를 경쟁적으로 저해하는 스타틴계 약물은 콜레스테롤 생합성을 억제하여 고콜레스테롤혈증을 개선합니다.\n💡 암기법: 스타틴 = HMG-CoA reductase 억제!",
       "imgs": []
     },
     {
@@ -1669,13 +1669,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-12-q18",
       "q": "[우20_2차] 90. familial hypercholesterolemia(FH) 환자는 동맥경화 발생 빈도가 높다. 이 환자의 유전적 이상은?\n① ApoA-1 \n② LDL receptor \n③ HDL receptor \n④ HMG CoA synthase \n⑤ HMG CoA reductase",
-      "a": "2",
+      "a": "2\n[개념 해설] 가족성 고콜레스테롤혈증(FH, 제2형 고지혈증)은 LDL 수용체(LDL receptor)의 유전적 결핍으로 혈중 LDL을 제거하지 못해 조기 죽상동맥경화증이 발생합니다.\n💡 암기법: 제2형 고지혈증(FH) = LDL 수용체 결핍!",
       "imgs": []
     },
     {
       "id": "bc-12-q19",
       "q": "[22 국시] 88. 다음과 같은 대사과정으로 야기되는 질환은?\n• 혈관으로 과량의 LDL이 침투되고 변형된다. \n• 변형 LDL이 흡착성 물질 생성을 촉진한다.\n• 단핵세포가 유인되어 대식세포로 성숙된다.\n• 변형 LDL 소화로 대식세포에 cholesteryl ester가 축적되어 거품세포가 생성된다.\n①   빈혈 \n② 지방간 \n③ 당뇨병 \n④ 부정맥 \n⑤ 동맥경화증",
-      "a": "5",
+      "a": "5\n[개념 해설] 혈관 내로 침투해 산화된 변형 LDL을 대식세포가 포식하여 거품세포(foam cell)를 형성하면서 발생하는 질환은 죽상동맥경화증입니다.",
       "imgs": []
     },
     {
@@ -1689,13 +1689,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-07-q1",
       "q": "[우18_1차 우24_3차]\n 83. galactose-1-phosphate uridyl transferase의 결핍으로 나타나는 유전질환으로 구토, 설사, 간의 비대와 황달, 백내장과 신경장해 등이 나타나는 질환은?\n① anemia \n② emphysemia \n③ glucosemia \n④ galactosemia \n⑤ methemoglobinemia",
-      "a": "4",
+      "a": "4\n[개념 해설] Galactose-1-phosphate uridyltransferase(GALT) 결핍으로 구토, 설사, 간 비대, 황달, 백내장, 신경장애가 나타나는 상염색체 열성 유전질환은 갈락토스혈증(Galactosemia)입니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q2",
       "q": "[22 국시] 83. 다음에서 설명하는 대사이상은?\n• autosomal recessive disorder \n• galactosemia, galactosuria를 유발한다.\n• 신생아 수유 장애, 구토, 황달이 관찰된다. \n• galactose와 lactose 제한 식이를 통해 치료한다.\n• 치료하지 않으면 간 손상, 정신발달 지연, 백내장이 발생한다.\n① galactosidase 결핍 \n② galactosyltransferase 결핍 \n③ galactosyltransferase 과활성\n④ galactose 1-phosphate uridyltransferase 결핍\n⑤ galactose 1-phosphate uridyltransferase 과활성",
-      "a": "4",
+      "a": "4\n[개념 해설] 신생아 수유 장애, 구토, 황달, 간 손상, 백내장, galactosemia·galactosuria를 일으키는 상염색체 열성 질환은 Galactose-1-phosphate uridyltransferase(GALT) 결핍증입니다.",
       "imgs": []
     },
     {
@@ -1707,49 +1707,49 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-07-q4",
       "q": "[우25_4차]\n83. 우유를 먹으면 토하거나 설사, 간의 비대와\n황달, 백내장과 신경장애 발생하는 질환에서 결핍\n된 효소는?\n① UDP-glucose pyrophosphorylase\n② galactose-1-phosphate uridyl transferase\n③ galactose-6-phosphatase\n④ hexokinase\n⑤ glycogen phosphorylase",
-      "a": "2",
+      "a": "2\n[개념 해설] 우유(유당/갈락토스) 섭취 후 구토, 설사, 간 비대, 황달, 백내장, 신경장애가 발생하는 질환은 갈락토스혈증이며, 결핍 효소는 Galactose-1-phosphate uridyltransferase(GALT)입니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q5",
       "q": "[우19/18_2차 18/20_1차] 83. 괴혈병과 직접 관련 있는 단백질은?\n① Hemoglobin \n② Myoglobin \n③ Collagen \n④ Proteoglycan \n⑤ Fibronectin",
-      "a": "3",
+      "a": "3\n[개념 해설] 괴혈병은 Vit C 결핍으로 Prolyl hydroxylase 활성이 저하되어 3중나선 구조가 약화되는 콜라겐(Collagen)과 직접 관련이 있습니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q6",
       "q": "[18_1차] 82. myoglobin(마이오글로빈)에서 heme(헴)구조에 있는 철분자와 결합을 하고 있는 아미노산은?\n① histidine \n② cysteine \n③ tyrosine \n④ lysine \n⑤ aspartate",
-      "a": "1",
+      "a": "1\n[개념 해설] Myoglobin과 Hemoglobin에서 Heme 구조 중심의 철(Fe²⁺)과 배위결합하는 아미노산은 Histidine입니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q7",
       "q": "[경23_1차 19 국시 23 국시] 84. 4개의 소단위체(α2β2)로 구성된 헤모글로빈의 구조를 산소 친화력이 높은 이완형(R형)으로 유도하는 조건은?\n① α사슬에 O2를 결합 \n② 주변 조직의 낮은 pH \n③ 주변 조직의 높은 CO2 농도\n④ heme내 Fe2+를 Fe3+로 변환 \n⑤ β사슬에 2,3-bisphosphoglycerate (2,3-BPG)를 결합",
-      "a": "1",
+      "a": "1\n[개념 해설] 헤모글로빈(α₂β₂)을 산소 친화도가 높은 R형(이완형)으로 유도하는 조건은 α/β 사슬에 O₂가 결합하는 것입니다. 낮은 pH(보어효과), 높은 CO₂, 2,3-BPG 결합은 모두 T형(산소 방출)을 유도합니다.\n💡 암기법: 말초 산소 방출(T형) = pH↓(H⁺↑) + CO₂↑ + 2,3-BPG↑ + 고산지대 / R형 = O₂ 결합, pH↑, CO 중독!",
       "imgs": []
     },
     {
       "id": "bc-07-q8",
       "q": "[21_1차] 88. 단백질의 3차 구조로 구성된 Myoglobin과 4차 구조로 구성된 Hemoglobin을 비교한 내용으로 옳지 않은 것은?\n① 산소가 Heme에 느슨하게 결합되어 있는 이유는 어디까지나 일시적으로 결합해서운반하는 것이 목적이기 때문이다.\n② Hemoglobin은 양성적 협동성이 있다.\n③ Hemoglobin의 산소 결합 양상은 알로스테릭 단백질이기 때문에 반응 곡선 형태가 쌍곡선을 나타낸다.\n④ Myoglobin의 산소 결합 형태는 hyperbolic curve이다.\n⑤ 산소압의 조건에 따라 Myoglobin의 포화도가 Hemoglobin보다 높다.",
-      "a": "3",
+      "a": "3\n[개념 해설] Myoglobin(3차 구조, 단량체)은 쌍곡선형(hyperbolic) 곡선을, Hemoglobin(4차 구조, 4량체 알로스테릭 단백질)은 협동적 결합으로 시그모이드형(S자형) 곡선을 나타냅니다. 따라서 ③번은 오답입니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q9",
       "q": "[19_2차] 90. Myoglobin과 hemoglobin에 대한 차이점으로 옳지 않은 것은?\n① Hemoglobin의 산소 결합 양상은 알로스테릭 단백질이기 때문에 반응 곡선 형태가 쌍곡선형을 나타낸다.\n② Myoglobin은 X-선 결정학에 의해 구조가 결정된 최초의 단백질이다.\n③ Heme이 hemoglobin에 결합하여 Fe에 CO의 친화력을 크게 감소시킨다.\n④ O2가 heme에 완벽하게 결합하지 않는 이유는 어디까지나 일시적으로 결합해서 운반하는 것이 목적이기 때문이다.\n⑤ Myoglobin은 3차 구조, hemoglobin은 4차 구조를 가진 산소 결합 단백질이다.",
-      "a": "1",
+      "a": "1\n[개념 해설] Hemoglobin은 알로스테릭 단백질(4차 구조, 양성 협동성)이므로 쌍곡선형이 아니라 시그모이드형(S자형) 산소 결합 곡선을 나타냅니다. 쌍곡선형은 Myoglobin의 특징입니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q10",
       "q": "[우23_2차] 84. 태아가 산모의 보다 산소친화도가 높을 수 있는 이유로 산모보다 태아 헤모글로빈의 산소친화력이 높도록 유도하는 조건은?\n① α사슬에 CO2를 결합 \n② 주변 조직의 낮은 pH \n③ 주변 조직의 높은 CO2 농도\n④ Heme내 Fe2+를 Fe3+로 변환 \n⑤ β사슬에 2,3-bisphosphoglycerate (2,3-BPG)를 결합",
-      "a": "5",
+      "a": "5\n[개념 해설] 태아 헤모글로빈(HbF, α₂γ₂)은 성인(HbA, α₂β₂)의 β사슬 대신 γ사슬을 가져 2,3-BPG 결합력이 낮으므로 산소 친화도가 더 높습니다. 즉 성인 HbA의 β사슬에 2,3-BPG가 결합하여 산소 친화도가 낮아지는 것이 태아의 상대적 고친화도 원인입니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q11",
       "q": "[18_2차] 85. 체내에서 산소 분압이 증가함에 따라서 헤모글로빈의 산소 결합 비율은 어떻게 되는가?\n① 직선으로 증가 \n② 초기에 급격히 증가하다 증가폭이 감소\n③ 초기에 천천히 증가하다 증가폭이 급증 \n④ 직선적으로 증가하다 증가폭이 감소\n⑤ 서서히 증가하다 중간에 급증한 후 증가폭이 감소",
-      "a": "5",
+      "a": "5\n[개념 해설] 헤모글로빈은 4량체 양성 협동 결합으로 인해 시그모이드형(S자형) 산소 해리 곡선을 그리므로, 산소 분압 증가 시 서서히 증가하다 중간에 급증한 뒤 포화에 가까워지면 증가폭이 감소합니다.",
       "imgs": []
     },
     {
@@ -1761,55 +1761,55 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-07-q13",
       "q": "[19_2차 20_1차] 84. 겸상적혈구성 빈혈 환자의 헤모글로빈(HbS)은 정상적인 헤모글로빈(HbA)의 β-사슬의 6번 위치에 있는 Glutamic acid 잔기가 어떤 다른 아미노산으로 치환된 것인가?\n① Arginine \n② Valine \n③ Isoleucine \n④ Aspartate \n⑤ Cysteine",
-      "a": "2",
+      "a": "2\n[개념 해설] 겸상적혈구빈혈증(HbS)은 헤모글로빈 β-사슬 6번째 아미노산인 친수성 Glutamic acid(Glu)가 소수성 Valine(Val)으로 치환되어 발생합니다.\n💡 암기법: 겸상적혈구 = 베6 글발 (β-사슬 6번 Glu → Val)!",
       "imgs": []
     },
     {
       "id": "bc-07-q14",
       "q": "[19_1차] 85. Hemoglobin의 beta subunit의 6번째 아미노산이 glutamate에서 valine으로 바뀌어 Hemoglobin의 구조가 변하여 생기게 되는 질환은?\n① Hb S disease \n② Amyloidoses \n③ beta-thalassemia \n④ Methemoglobinemia \n⑤ Creutsfeldt-Jakob disease",
-      "a": "1",
+      "a": "1\n[개념 해설] 헤모글로빈 β-소단위체 6번째 아미노산이 Glu → Val로 치환되어 발생하는 질환은 겸상적혈구빈혈증(Hb S disease)입니다.\n💡 암기법: 겸상적혈구 = 베6 글발 (β-사슬 6번 Glu → Val)!",
       "imgs": []
     },
     {
       "id": "bc-07-q15",
       "q": "[24졸시]\n3. 겸상적혈구빈혈증의 발생 원인은?\n① Hb에 bisphosphoglycerate이 결합함\n② 적혈구에서의 이황화결합 파괴\n③ prolyl hydroxylase의 결핍\n④ Hb를 구성하는 β-사슬의 6번째 아미노산인 Glu가 Val으로 치환됨\n⑤ Hb F가 Hb A로 변화됨",
-      "a": "4",
+      "a": "4\n[개념 해설] 겸상적혈구빈혈증은 헤모글로빈 β-사슬 6번째 아미노산 Glu가 Val로 치환(미스센스 돌연변이)되어 탈산소 시 중합·낫모양 변형이 일어나는 질환입니다.\n💡 암기법: 겸상적혈구 = 베6 글발 (β-사슬 6번 Glu → Val)!",
       "imgs": []
     },
     {
       "id": "bc-07-q16",
       "q": "[21 국시] 84. 크로이츠펠트-야콥병 등의 원인이 되는 단백질 이상접힘(misfolding)을 교정하는 단백질은?\n① myoglobin \n② amyloid β \n③ chaperone \n④ tau protein \n⑤ prion protein",
-      "a": "3",
+      "a": "3\n[개념 해설] 크로이츠펠트-야콥병(CJD, 프리온)이나 알츠하이머병(β-amyloid, Tau) 등의 원인이 되는 단백질 이상접힘(misfolding)과 응집을 교정·방지하는 단백질은 Chaperone(HSP70 등)입니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q17",
       "q": "[21_1차] 83. 단백질의 접힘 및 풀림, 혹은 한 단백질과 결합하지 말아야 할 다른 단백질과의 결합을 막는 단백질은?\n① myoglobin \n② amyloid β \n③ chaperone \n④ tau protein \n⑤ prion protein",
-      "a": "3",
+      "a": "3\n[개념 해설] 단백질의 올바른 접힘·풀림을 돕고 부적합한 단백질 간 응집·결합을 막아주는 단백질은 Chaperone입니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q18",
       "q": "[23_2차] 83. 단백질이 제대로 접히지 못하였거나, 다른 단백질과의 부적합한 결합을 하는 경우 이를 막거나 방지할 수 있는 단백질은?\n① HSP70 \n② prion \n③ amyloid β \n④ hemoglobin \n⑤ collagen",
-      "a": "1",
+      "a": "1\n[개념 해설] 잘못 접힌(misfolded) 단백질의 접힘을 교정하고 부적합한 응집을 방지하는 대표적 샤페론 단백질이 HSP70(Heat shock protein 70)입니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q19",
       "q": "[24졸시]\n4. Protein folding이 잘못된 경우, 이를 바로잡는 역할을 하는 인자는?\n① myoglobin ② sodium dodecyl sulfate ③ chymotrypsin\n④ β-mercaptoethanol ⑤ heat shock protein 70",
-      "a": "5",
+      "a": "5\n[개념 해설] 단백질 접힘(folding)이 잘못된 경우 이를 바로잡아 주는 대표적 샤페론(chaperone) 단백질은 Heat shock protein 70(HSP70)입니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q20",
       "q": "[22_1차 20 국시] 86. 임신 8개월 만에 태어난 신생아가 매우 심한 황달증상을 보여 blue fluorescent light를 이용해 광치료를 하려고 한다. 이 신생아에게서 체내 활성이 낮다고 판단되는 효소는?\n① ferrochelatase \n② heme oxygenase \n③ biliverdin reductase\n④ UDP-glucuronosyltransferase \n⑤ uroporphyrinogen Ⅲ decarboxylase",
-      "a": "4",
+      "a": "4\n[개념 해설] 조산아·신생아는 간에서 빌리루빈에 글루쿠론산을 포합해 수용성으로 배출하는 UDP-glucuronosyltransferase 활성이 낮아 황달이 발생하며, 청색 광치료(광이성질화)로 치료합니다.",
       "imgs": []
     },
     {
       "id": "bc-07-q21",
       "q": "[우23_1차] 86. 신생아가 황달증상을 보인다. 신생아에게서 체내 활성이 낮다고 판단되는 효소는?\n① ferrochelatase \n② heme oxygenase \n③ biliverdin reductase\n④ UDP-glucuronosyltransferase \n⑤ uroporphyrinogen Ⅲ decarboxylase",
-      "a": "4",
+      "a": "4\n[개념 해설] 신생아 황달은 간에서 비결합 빌리루빈을 글루쿠론산과 포합시키는 UDP-glucuronosyltransferase 효소 활성이 미성숙해 낮기 때문에 발생합니다.",
       "imgs": []
     }
   ],
@@ -1817,13 +1817,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q1",
       "q": "[우24_2차]\n90. 모든 단백질의 합성이 개시될 때 선두에 필요한 아미노산은 무엇인가? \n① Tyr \n② Phe \n③ Met \n④ Gly \n⑤ Trp",
-      "a": "3",
+      "a": "3\n[개념 해설] 모든 단백질 합성이 개시될 때 선두(개시 코돈 AUG)에 필요한 아미노산은 황 함유 아미노산인 Methionine(Met)입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q2",
       "q": "[우24_3차]\n84.수명이 다한 적혈구가 spleen을 지나면서 생성되며, 담즙산의 색이 나타나도록 하는 색소단백질은 무엇인가?\n① casein② bilirubin③ histone④ porphyrin⑤ albumin",
-      "a": "2",
+      "a": "2\n[개념 해설] 수명이 다한 적혈구가 비장(spleen)에서 분해될 때 헴으로부터 생성되는 담즙 색소는 Bilirubin입니다.",
       "imgs": []
     },
     {
@@ -1835,13 +1835,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q4",
       "q": "[경23_1차] 85. 염기서열 CCU는 프롤린을 지정하는 염기서열인데 돌연변이가 일어나 ACU로 변경되어 트레오닌 지정으로 바뀌어 버렸다. 이로 인해 단백질의 기능에 심각한 이상이 생겼다. 어떤 돌연변이인가?\n① missense mutation \n② nonsense mutation \n③ silence mutation \n④ frameshift \n⑤ knockout mutation",
-      "a": "1",
+      "a": "1\n[개념 해설] 코돈이 CCU(Pro)에서 ACU(Thr)로 바뀌어 다른 아미노산을 지정하게 되는 점돌연변이는 Missense mutation입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q5",
       "q": "[우24_1차]\n90. 한 mRNA 염기서열에서 UGG였던 코든이 점들연변이로 인해 UGA로 변하였다. 이로 인해 발생하는 들연변이는 무엇인가? \n① neutral \n② knockout mutation \n③ missense mutation \n④ nonsense mutation \n⑤ frameshift mutation",
-      "a": "4",
+      "a": "4\n[개념 해설] 아미노산 코돈(UGG)이 종결코돈(UGA)으로 변해 단백질 합성이 조기 종료되는 점돌연변이는 Nonsense mutation입니다.",
       "imgs": []
     },
     {
@@ -1853,7 +1853,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q7",
       "q": "[경25_3차]\n88. Serine(세린)을 암호화하는 코돈 중 하나인 UCA가 UCU로 변하였다. 이 돌연변이는 어떤 종류의 mutation인가?\n① Silent mutation\n② Missense mutation\n③ Nonsense mutation\n④ Splice site mutation\n⑤ Frameshift mutation",
-      "a": "1",
+      "a": "1\n[개념 해설] 코돈이 UCA에서 UCU로 변했지만 여전히 같은 아미노산(Serine)을 암호화하는 점돌연변이는 Silent mutation입니다.",
       "imgs": []
     },
     {
@@ -1865,7 +1865,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q9",
       "q": "[18_1차] 85. Edman degradation에 관한 옳은 설명은?\n① peptide sequencing시의 N-terminal 아미노산의 배열순서를 알게 해준다.\n② peptide sequencing시의 C-terminal 아미노산의 배열순서를 알게 해준다.\n③ DNA sequencing 시의 5’end의 염기 배열순서를 알게 해준다.\n④ DNA sequencing 시의 3’end의 염기 배열순서를 알게 해준다.\n⑤ DNA sequencing 시의 N-terminal 아미노산의 배열순서를 알게 해준다.",
-      "a": "1",
+      "a": "1\n[개념 해설] Edman degradation은 펩타이드의 N-말단부터 아미노산 서열을 순차적으로 분석하는 단백질 서열 결정법입니다.",
       "imgs": []
     },
     {
@@ -1877,19 +1877,19 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q11",
       "q": "[18_1차] 90. RNA에는 함유되어 있으나, DNA에는 함유되지 않은 성분은?\n① cytosine \n② uracil \n③ thymine \n④ adenine \n⑤ guanine",
-      "a": "2",
+      "a": "2\n[개념 해설] RNA에는 존재하지만 DNA에는 없는 염기는 Uracil(U)이며, 반대로 DNA에는 Thymine(T)이 존재합니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q12",
       "q": "[우19_2차] 85. RNA 고리 부분에서 염기쌍을 이룰 때, adenine과 수소결합을 형성하는 것은?\n① cytosine \n② guanine \n③ thymine \n④ uracil \n⑤ purine",
-      "a": "4",
+      "a": "4\n[개념 해설] RNA에서는 Thymine 대신 Uracil이 존재하므로, Adenine(A)과 상보적으로 수소결합을 형성하는 염기는 Uracil(U)입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q13",
       "q": "[24국시]\n90. 아미노산을 활성화하며, 유전자 번역의 정확도를 높이는 효소는?\n① DNA gyrase\n② RNA polymerase\n③ aminotransferase\n④ peptidyl transferase\n⑤ aminoacyl-tRNA synthetase",
-      "a": "5",
+      "a": "5\n[개념 해설] Aminoacyl-tRNA synthetase는 아미노산을 활성화하여 해당 tRNA에 정확히 결합시킴으로써 유전자 번역의 정확도를 높입니다.",
       "imgs": []
     },
     {
@@ -1907,19 +1907,19 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q16",
       "q": "[18_1차] 87. Exon에 대한 설명 중 가장 적절한 것은?\n① DNA와 primary RNA transcript에는 존재하지만 mature RNA에는 나타나지 않는 서열이다.\n② DNA에는 존재하지 않지만 mature RNA에 나타나는 서열이다.\n③ DNA와 primary RNA transcript 그리고 mature RNA모두에 나타나는 서열이다.\n④ 단백질로 translation 되지 않는 서열이다. \n⑤ RNA splicing에 의해 잘려나가는 서열이다.",
-      "a": "3",
+      "a": "3\n[개념 해설] Exon은 유전정보를 가진 서열로 DNA, 1차 전사체(primary RNA), 그리고 Splicing 후의 mature mRNA 모두에 남습니다. (제거되는 서열은 Intron).",
       "imgs": []
     },
     {
       "id": "bc-14-q17",
       "q": "[23_1차] 88. 인간의 경우, mRNA로부터 필요한 단백질을 생성하는 과정과 관련된 것은?\n① Shine-Dalgarno sequence \n② methionine-tRNA \n③ 30S ribosome\n④ release factor3 \n⑤ initiation factor-3",
-      "a": "2",
+      "a": "2\n[개념 해설] 인간(진핵생물)의 번역 개시에는 Methionine-tRNA가 관여합니다. (Shine-Dalgarno 서열, 30S 리보솜, IF-3, RF-3는 원핵생물 번역 요소).",
       "imgs": []
     },
     {
       "id": "bc-14-q18",
       "q": "[22 국시] 90. 단백질 합성을 종료시키는 점돌연변이(point mutation)는?\n① AUC → AUG \n② AUU → AUG \n③ UCA → ACA \n④ UCA → CCA \n⑤ UCA → UAA",
-      "a": "5",
+      "a": "5\n[개념 해설] UCA(Ser)가 종결코돈인 UAA로 바뀌는 점돌연변이(Nonsense mutation)는 단백질 합성을 조기에 종료시킵니다. (종결코돈 3종: UAA, UAG, UGA).",
       "imgs": []
     },
     {
@@ -1937,19 +1937,19 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q21",
       "q": "[23 졸시 경23_3차] 87. 다음 중 진핵생물에만 존재하는 비정보화 RNA는?\n① transfer RNA \n② ribosomal RNA \n③ messenger RNA \n④ small nuclear RNA \n⑤ small interfering RNA",
-      "a": "4",
+      "a": "4\n[개념 해설] 진핵생물에만 존재하며 핵 내에서 스플라이소좀을 이루어 Intron 제거(Splicing)를 수행하는 비암호화 RNA는 snRNA(small nuclear RNA)입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q22",
       "q": "[20_2차] 88. Dicer에 의해 절단되어 활성화되는 짧은 가닥의 RNA로, 표적 mRNA와 염기서열이 완전히 일치하여 아르고노트 단백질(Ago)이 slicer로써 mRNA를 절단하여 발현을 억제하는 것은?\n① snRNA \n② tRNA \n③ miRNA \n④ siRNA \n⑤ rRNA",
-      "a": "4",
+      "a": "4\n[개념 해설] Dicer로 절단되어 표적 mRNA와 완전히 상보적으로 결합한 뒤 Ago slicer가 mRNA를 직접 절단하는 RNA는 siRNA입니다.\n💡 암기법: miRNA = 번역 억제(불완전 일치) / siRNA = mRNA 직접 절단(완전 일치)!",
       "imgs": []
     },
     {
       "id": "bc-14-q23",
       "q": "[20/22_1차 20 국시] 90. Drosha, Dicer에 의해 가공된 후, RISC와 함께 표적 mRNA에 결합하여 유전자 발현을 조절하는 것은?\n① miRNA \n② snRNA \n③ ribosome \n④ proteasome \n⑤ RNA polymerase",
-      "a": "1",
+      "a": "1\n[개념 해설] Drosha와 Dicer에 의해 가공된 뒤 RISC와 결합하여 표적 mRNA의 번역을 억제·조절하는 비암호화 RNA는 miRNA입니다.\n💡 암기법: miRNA = 번역 억제(불완전 일치) / siRNA = mRNA 직접 절단(완전 일치)!",
       "imgs": []
     },
     {
@@ -1963,25 +1963,25 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q25",
       "q": "[18_1차] 89. 다음 중 messenger RNA만을 특이적으로 분리하기 위한 방법으로 가장 적합한 것은?\n① oligo dT (TTTT) column chromatography \n② western blot \n③ salt fractionation\n④ ion exchange chromatography \n⑤ SDS-polyacrylamide gel",
-      "a": "1",
+      "a": "1\n[개념 해설] 진핵생물 mRNA는 3' 말단에 poly-A tail을 가지므로, 상보적인 oligo-dT column chromatography를 이용해 특이적으로 분리할 수 있습니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q26",
       "q": "[우18_2차 우19_1차] 88. replication과 transcription의 공통점으로 옳은 것은?\n가. 모든 유전자에서 일어난다.\n나. template가 필요하다.\n다. 3′-OH를 갖는 primer가 필요하다. \n라. 방향성이 모두 5′→ 3′이다.\n①   가,나,다 \n② 가,다 \n③ 나,라 \n④ 라 \n⑤ 가,나,다,라",
-      "a": "3",
+      "a": "3\n[개념 해설] DNA 복제(Replication)와 전사(Transcription)의 공통점은 주형(template)이 필요하고 5'→3' 방향으로 합성된다는 점(나, 라)입니다. (프라이머는 복제에만 필요, 전사는 특정 유전자만 선택적으로 진행).",
       "imgs": []
     },
     {
       "id": "bc-14-q27",
       "q": "[우18_3차] 86. DNA의 가닥을 일시적으로 절단하여 DNA supercoiling의 정도를 조절하는 효소로 etoposide와 같은 물질은 eukaryote에 존재하는 이 효소의 종류를 억제하여 항암효과를 나타내는 것으로 알려져 있다. 옳은 것은?\n① DNA polymerase Ⅰ \n② DNA ligase \n③ RNA polymerase \n④ reverse transcriptase \n⑤ topoisomerase",
-      "a": "5",
+      "a": "5\n[개념 해설] DNA 가닥을 일시적으로 절단해 초나선(supercoiling)을 완화하는 효소는 Topoisomerase이며, 항암제 Etoposide는 진핵 Topoisomerase II를 억제합니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q28",
       "q": "[25졸시]\n7. Topoisomerase, DNA helicase, DNA polymerase가 관여하는 과정은?\n① RNA replication\n② DNA replication\n③ transcription\n④ reverse transcription\n⑤ translation",
-      "a": "2",
+      "a": "2\n[개념 해설] Topoisomerase(초나선 완화), DNA helicase(이중나선 풀기), DNA polymerase(5'→3' 신장 및 교정)는 모두 DNA 복제(DNA replication) 핵심 효소입니다.",
       "imgs": []
     },
     {
@@ -1993,7 +1993,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q30",
       "q": "[23_1차] 87. E.coli의 DNA 복제 과정에서, 복제분기점에 결합하여 DNA를 풀어주는 물질은?\n① DNA helicase \n② primase \n③ primer \n④ polymerase δ \n⑤ single-strand binding protein",
-      "a": "1",
+      "a": "1\n[개념 해설] 대장균(E. coli) DNA 복제에서 복제분기점에 결합해 이중나선의 수소결합을 풀어주는 효소는 DNA helicase입니다.",
       "imgs": []
     },
     {
@@ -2011,7 +2011,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q33",
       "q": "[19_1차] 89. 복제(Replication) 오류에 따른 DNA 서열의 변화는 유전질환을 야기한다. DNA복제시에 일어나는 오류를 줄여 정확도(fidelity)를 유지시키는 효소 작용은?\n① DNA ligase의 DNA 연결 \n② Helicase의 DNA가닥 분리 \n③ Telomerase의 telomere 연장\n④ DNA polymerase의 3&#x27; → 5&#x27; exonuclease 활성작용\n⑤ Topoisomerase의 DNA 감김수 (DNA linking number) 감소",
-      "a": "4",
+      "a": "4\n[개념 해설] DNA polymerase의 3'→5' exonuclease 활성(교정, proofreading)은 잘못 삽입된 염기를 제거하여 복제 정확도(fidelity)를 유지합니다.",
       "imgs": []
     },
     {
@@ -2023,7 +2023,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q35",
       "q": "[19 국시] 90. 아래와 같은 DNA 손상의 수복(repair)과정 결함으로 야기되는 질환은?\n① 통풍 \n② 괴혈병 \n③ 백색증(albinism) \n④ Creutzfeldt-Jakob disease \n⑤ 색소성건피증(xeroderma pigmentosum)",
-      "a": "5",
+      "a": "5\n[개념 해설] 자외선에 의한 피리미딘 이합체를 제거하는 뉴클레오타이드 절제 복구(NER) 과정의 결함으로 발생하는 유전질환은 색소성 건피증(Xeroderma pigmentosum)입니다.",
       "imgs": []
     },
     {
@@ -2041,7 +2041,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q38",
       "q": "[19_3차] 89. 유전자 전사 시 RNA polymerase에 의해 인지되어 RNA 합성을 개시할 수 있는 DNA 부위는?\n① promoter \n② enhancer \n③ terminator \n④ inducer \n⑤ activator",
-      "a": "1",
+      "a": "1\n[개념 해설] 전사 개시 시 RNA polymerase가 인지하여 결합하는 DNA 부위는 Promoter(원핵 Pribnow box, 진핵 TATA box)입니다.",
       "imgs": []
     },
     {
@@ -2053,13 +2053,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q40",
       "q": "[21_2차] 82. 다음 중 E.Coli의 Lactose 유도성 operon에 대한 설명 중 틀린 것은?\n① 원핵생물에만 존재하는 단백질 합성 조절기구이다.\n② promotor, 작동유전자, 구조유전자로 구성되어 있다.\n③ glucose에 의해서 lac 단백질들의 합성이 유도된다.\n④ E. Coli가 사용하는 에너지원 1순위는 glucose이다.\n⑤ glucose가 없고 lactose가 충분할 때 활성화된다.",
-      "a": "3",
+      "a": "3\n[개념 해설] 원핵생물 전용 lac operon은 포도당(glucose)이 고갈되고 젖당(lactose)이 충분할 때 활성화되므로, glucose에 의해 유도된다는 ③이 틀렸습니다.\n💡 암기법: 원핵 Operon (진핵엔 없음!) — lac operon = Glucose 고갈 + Lactose 존재 시 ON!",
       "imgs": []
     },
     {
       "id": "bc-14-q41",
       "q": "[우18_4차] 87. E.Coli의 lactose operon이 활성화되는 단계는?\n① glucose가 있을 때 \n② lactose가 부족할 때 \n③ galactose가 없을 때\n④ glucose가 없고 lactose가 충분할 때 \n⑤ glucose가 있고 lactose가 부족할 때",
-      "a": "4",
+      "a": "4\n[개념 해설] 대장균 lac operon은 Glucose가 고갈(cAMP↑ → CAP-cAMP 결합)되고 Lactose가 충분할 때 활성화됩니다.\n💡 암기법: 원핵 Operon — lac operon = Glucose 없고 Lactose 충분할 때 활성화!",
       "imgs": []
     },
     {
@@ -2071,13 +2071,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q43",
       "q": "[23 졸시 경23_3차] 88. 원핵생물의 transcription을 종결시키는 데에 관여하는 인자는?\n① 오페론 \n② promoter \n③ pribnow box \n④ 대체 σ(시그마)인자 \n⑤ 로우(ρ) 단백질",
-      "a": "5",
+      "a": "5\n[개념 해설] 원핵생물의 전사(Transcription) 종결에 관여하는 인자는 Rho(ρ) 단백질입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q44",
       "q": "[24졸시]\n7. E.coli가 사용할 트립토판이 고갈될 경우 일어나는 과정은?\n① 억제인자가 trp operon의 작동유전자에 결합하지 않는다.\n② CAP 부위에 CAP-cAMP 복합체가 결합한다.\n③ RNA 중합효소가 promoter에 결합하지 않는다.\n④ 라이보솜이 trp 코돈을 신속히 통과하여 1,2 정지구조가 형성된다.\n⑤ lactose를 trp로 전환시키는 효소가 생성된다.",
-      "a": "1",
+      "a": "1\n[개념 해설] 대장균에서 트립토판이 고갈되면 억제인자(repressor)가 활성화되지 못해 trp operon의 작동유전자(operator)에 결합하지 않으므로 전사가 진행됩니다.",
       "imgs": []
     },
     {
@@ -2089,49 +2089,49 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q46",
       "q": "[21_2차] 84. 다음에서 설명하는 것은?\n• 유전자 전사로 얻어진 RNA에서 intron을 제거하고 exon을 연결하는 반응이다.\n• 진핵생물의 mRNA 가공 작업 중 하나이다.\n• globin 유전자에서 돌연변이가 발생하여 intron 내에 이것이 일어나면thalassemia(지중해성 빈혈증)이 일어날 수 있다.\n① capping \n② polyadenylation \n③ splicing \n④ translation \n⑤ transcription",
-      "a": "3",
+      "a": "3\n[개념 해설] 진핵생물 mRNA 가공 중 Intron을 제거하고 Exon을 연결하는 반응은 Splicing(핵 내 snRNA·스플라이소좀 수행)입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q47",
       "q": "[23 국시] 90. 진핵생물의 mRNA에서 유전정보를 가진 exon들을 서로 연결하는 과정은?\n① splicing \n② capping \n③ translation \n④ transcription \n⑤ polyadenylation",
-      "a": "1",
+      "a": "1\n[개념 해설] 진핵생물 1차 전사체에서 Intron을 제거하고 유전정보를 가진 Exon들을 연결하는 과정은 Splicing입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q48",
       "q": "[20_1차] 89. 다음 중 유전자 전사로 얻어진 RNA에서 intron을 제거하고 exon을 연결하는 반응을 무엇이라 하는가?\n① capping \n② transcription \n③ splicing \n④ translation \n⑤ polyadenylation",
-      "a": "3",
+      "a": "3\n[개념 해설] 전사된 RNA에서 Intron을 제거하고 Exon을 이어 붙이는 가공 과정은 Splicing입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q49",
       "q": "[경24_1차]\n87. intron을 1차 전사체로부터 제거하여 하는 과정은?\n(1) transcription\n(2) translation\n(3) polyadenylation\n(4) synthesis\n(5) splicing",
-      "a": "5",
+      "a": "5\n[개념 해설] 1차 전사체로부터 Intron을 제거하고 Exon을 연결하여 성숙 mRNA를 만드는 과정은 Splicing입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q50",
       "q": "[19_1차] 90. 전사(transcription)단계를 억제하는 Rifampicin과 같은 항생제를 개발하고자 할 때, 표적으로 옳은 것은?\n① Telomere \n② RNA polymerase의 β subunit \n③ mRNA 3&#x27; 말단의 polyadenylation\n④ RNA polymerase Ⅱ와 transcription factor의 결합\n⑤ DNA polymerase δ의 3&#x27; → 5&#x27; exonuclease activity",
-      "a": "2",
+      "a": "2\n[개념 해설] 항생제 Rifampicin은 세균 RNA polymerase의 β-subunit에 결합하여 전사(Transcription)를 억제합니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q51",
       "q": "[24국시]\n84. 진핵생물에서 DNA와 결합하는 염기성 단백질로, 아세틸화나 메틸화에 의해 변형되어 전사 조절에 중요한 작용을 하는 것은?\n① ferritin ② keratin ③ histone ④ albumin ⑤ globulin",
-      "a": "3",
+      "a": "3\n[개념 해설] 진핵생물에서 DNA와 결합하는 염기성 단백질로, 아세틸화나 메틸화 변형을 통해 유전자 전사를 조절하는 것은 Histone입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q52",
       "q": "[24졸시]\n8. 핵막을 가진 생물의 DNA promoter에 존재하는 요소는?\n① CREB ② 샤인-달가르노 서열 ③ RISC ④ TATA box ⑤ aptamer",
-      "a": "4",
+      "a": "4\n[개념 해설] 핵막을 가진 진핵생물의 DNA promoter에 존재하는 대표적인 공통 서열은 TATA box입니다. (원핵생물은 Pribnow box).",
       "imgs": []
     },
     {
       "id": "bc-14-q53",
       "q": "[26국시]\n**90.** 원핵생물에서는 pribnow box, 진액생물에서는 TATA box와 같은 공통서열을 가지고 있으며, 전사의 개시단계에서 RNA 증합효소가 결합하는 DNA 부분은? \n① operator \n② enhancer \n③ promoter \n④ repressor \n⑤ terminator",
-      "a": "3",
+      "a": "3\n[개념 해설] 원핵생물의 Pribnow box, 진핵생물의 TATA box 등 공통서열을 가지며 전사 개시 시 RNA 중합효소가 결합하는 DNA 부위는 Promoter입니다.",
       "imgs": []
     },
     {
@@ -2143,13 +2143,13 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q55",
       "q": "[우18_4차] 84. 세포에서 유전암호를 번역하는 기관은?\n①  핵 \n② 골지체 \n③ 리보좀 \n④ 페록시좀 \n⑤ 미토콘드리아",
-      "a": "3",
+      "a": "3\n[개념 해설] mRNA의 유전암호를 해독하여 단백질을 합성(번역, Translation)하는 세포 소기관은 리보솜(Ribosome)입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q56",
       "q": "[21 국시] 90. primase의 기능을 저해하는 약물이 표적으로 하는 과정은?\n① translation \n② DNA repair \n③ transcription \n④ DNA replication \n⑤ reverse transcription",
-      "a": "4",
+      "a": "4\n[개념 해설] Primase는 DNA 복제 시 RNA 프라이머를 합성하는 복제 전용 효소이므로, 이를 저해하는 약물의 표적 과정은 DNA replication입니다.",
       "imgs": []
     },
     {
@@ -2161,7 +2161,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q58",
       "q": "[경23_1차 우18_4차] 86. Ricin, diphtheria toxin, puromycin이 공통으로 저해하는 단계는?\n① transcription \n② translation \n③ splicing \n④ synthesis \n⑤ repressor-inducing",
-      "a": "2",
+      "a": "2\n[개념 해설] Ricin, Diphtheria toxin, Puromycin은 모두 리보솜에서의 단백질 합성 단계인 번역(Translation)을 공통적으로 저해합니다.",
       "imgs": []
     },
     {
@@ -2185,31 +2185,31 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q62",
       "q": "[23 졸시 경23_3차] 89. plasmid, target DNA, DNA ligase, 제한효소를 사용하여 원하는 DNA를 대량으로 생산할 수 있는 기술은?\n① 클로닝 \n② 전기영동 \n③ DNA 지문법 \n④ 자가방사기록법 \n⑤ 중합효소연쇄반응",
-      "a": "1",
+      "a": "1\n[개념 해설] Plasmid(전달체), target DNA, 제한효소, DNA ligase를 이용해 재조합 DNA를 만들어 대량 생산하는 기술은 클로닝(Cloning)입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q63",
       "q": "[25졸시]\n9. 다음 내용에 해당하는 것은?\n▷ 박테리아의 주 DNA와는 별개로 존재하는 환형 DNA 분자\n▷ 유전자 전달체로 사용됨\n▷ 단백질 외피가 없는 핵산으로 세포 안에 머물러도 질환이 발생하지 않음\n① primer\n② telomerase\n③ operon\n④ erythropoietin\n⑤ plasmid",
-      "a": "5",
+      "a": "5\n[개념 해설] 박테리아의 주 염색체 DNA와 별개로 존재하는 환형 DNA 분자로, 클로닝에서 유전자 전달체로 사용되는 것은 Plasmid입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q64",
       "q": "[19_2차] 89. AIDS를 유발하는 HIV는 유전물질로 RNA를 가지고 있다. 숙주세포에 침입하여 증식을 위해 DNA를 합성하려면 다음 중 어떤 효소가 필요한가?\n① T4 ligase \n② RNA polymerase \n③ Reverse transcriptase \n④ DNA polymerase \n⑤ TI nuclease",
-      "a": "3",
+      "a": "3\n[개념 해설] HIV와 같은 레트로바이러스가 RNA 유전물질로부터 DNA를 합성할 때 사용하는 효소는 역전사효소(Reverse transcriptase)입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q65",
       "q": "[18_1차] 86. MERS virus는 RNA에서 DNA를 합성하는데, 어떤 효소에 의해 가능한가?\n① nuclease \n② ligase \n③ DNA polymerase \n④ RNA polymerase \n⑤ reverse transcriptase",
-      "a": "5",
+      "a": "5\n[개념 해설] RNA를 주형으로 상보적인 DNA를 합성하는 과정은 역전사이며, 이를 촉매하는 효소는 Reverse transcriptase입니다.",
       "imgs": []
     },
     {
       "id": "bc-14-q66",
       "q": "[20 국시] 87. 다음에서 설명하는 것은?\n• cytochrome P450 mixed function oxidase에 의해 합성 된다.\n• plasma membrane을 통과하고 세포내 수용체와 복합체를 이루어 핵으로 들어간다.\n• 수용체와의 복합체는 DNA의 특정 조절서열(regulatory sequence)에 결합하여 유전자 발현을 조절한다.\n① cAMP \n② glucagon \n③ epinephrine \n④ testosterone \n⑤ transcription factor",
-      "a": "4",
+      "a": "4\n[개념 해설] 스테로이드 호르몬(Testosterone 등)은 CYP450으로 합성되어 지용성이므로 세포막을 직접 통과한 뒤 세포내 수용체와 복합체를 이루어 핵 내 유전자 전사를 조절합니다.",
       "imgs": []
     },
     {
@@ -2221,7 +2221,7 @@ window.BC_QUESTIONS = {
     {
       "id": "bc-14-q68",
       "q": "[우19_2차] 90. 백인에게서 2500명중 1명의 빈도로 많이 나타나는 유전질환으로 유전자 돌연변이로 인 하여 염소 이온의 이동에 이상이 발생하이 땀에 다량의 Na+와 Cl- 이온이 존재하게 되고 다량의 점액이 분비되어 소화관, 기도 및 폐를 막게 되어 폐 기능 이상과 감염증으로 사망할 수 있는 질환은?\n① 겸상적혈구 빈혈 (sickle cell anemia) \n② 테이삭스병 (Tay-Sachs disease)\n③ 낭포성 섬유증 (cystic fibrosis) \n④ 페닐케톤요증 (phenylketonuria)\n⑤ 헌팅턴무도병 (Huntington’s disease)",
-      "a": "3",
+      "a": "3\n[개념 해설] 낭포성 섬유증(Cystic fibrosis)은 백인에서 1/2500 빈도로 나타나며, CFTR 염소이온(Cl⁻) 채널 돌연변이로 짠 땀과 끈적한 점액이 분비되어 기도·소화관을 폐쇄합니다.",
       "imgs": []
     },
     {
