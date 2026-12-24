@@ -28,6 +28,13 @@
     window.KM_QUESTIONS || {}
   );
 
+  const DIAGRAMS_BY_CARD = Object.assign(
+    {},
+    window.DIAGRAMS_PA || {},
+    window.DIAGRAMS_BC || {},
+    window.DIAGRAMS_KM || {}
+  );
+
   // Flatten and index all items
   const ALL_ITEMS = [];
   const ITEM_BY_ID = new Map();
@@ -129,6 +136,12 @@
     quizSearchInput: document.getElementById("quizSearchInput"),
     quizRevealAllBtn: document.getElementById("quizRevealAllBtn"),
     quizResetCardBtn: document.getElementById("quizResetCardBtn"),
+    lightboxModal: document.getElementById("lightboxModal"),
+    lightboxTag: document.getElementById("lightboxTag"),
+    lightboxTitle: document.getElementById("lightboxTitle"),
+    lightboxStage: document.getElementById("lightboxStage"),
+    lightboxCaption: document.getElementById("lightboxCaption"),
+    lightboxCloseBtn: document.getElementById("lightboxCloseBtn"),
     toast: document.getElementById("toast")
   };
 
@@ -484,8 +497,27 @@
       `;
     }
 
+    // Visual Intuitive Diagram (직관 도해 + 여기 집중!)
+    const diag = DIAGRAMS_BY_CARD[item.id];
+    let diagramHtml = "";
+    if (diag && diag.svg) {
+      diagramHtml = `
+        <div class="visual-diagram-box">
+          <div class="visual-diagram-header">
+            <span class="visual-diagram-title">🎨 한눈에 보는 직관 도해 — ${escapeHtml(diag.title || item.name)}</span>
+            <button class="visual-zoom-btn" data-zoom-diagram="${escapeHtml(item.id)}" title="크게 보기">🔍 확대</button>
+          </div>
+          <div class="visual-diagram-stage" data-zoom-diagram="${escapeHtml(item.id)}" title="클릭하면 크게 확대됩니다">
+            ${diag.svg}
+          </div>
+          ${diag.focus ? `<div class="visual-focus-strip">${escapeHtml(diag.focus)}</div>` : ""}
+        </div>
+      `;
+    }
+
     const bodyContent = `
       <div class="card-summary">${item.summary || ""}</div>
+      ${diagramHtml}
       ${kpHtml}
       ${formulasHtml}
       ${tablesHtml}
@@ -1020,6 +1052,23 @@
       return;
     }
 
+    // Open Lightbox Zoom for Visual Diagram
+    const zoomTrigger = e.target.closest("[data-zoom-diagram]");
+    if (zoomTrigger) {
+      const cid = zoomTrigger.dataset.zoomDiagram;
+      const item = ITEM_BY_ID.get(cid);
+      const diag = DIAGRAMS_BY_CARD[cid];
+      if (item && diag && dom.lightboxModal) {
+        const meta = SECTION_META[item._section] || SECTION_META.pharm_analysis;
+        dom.lightboxTag.textContent = `${meta.title} · ${item.category}`;
+        dom.lightboxTitle.textContent = diag.title || item.name;
+        dom.lightboxStage.innerHTML = diag.svg;
+        dom.lightboxCaption.textContent = diag.focus || "";
+        dom.lightboxModal.hidden = false;
+      }
+      return;
+    }
+
     // Open Quiz Bank Popup
     const openQuizBtn = e.target.closest("[data-open-quiz]");
     if (openQuizBtn) {
@@ -1228,6 +1277,17 @@
     e.target.value = "";
   });
 
+  if (dom.lightboxCloseBtn) {
+    dom.lightboxCloseBtn.addEventListener("click", () => {
+      dom.lightboxModal.hidden = true;
+    });
+  }
+  if (dom.lightboxModal) {
+    dom.lightboxModal.addEventListener("click", (e) => {
+      if (e.target === dom.lightboxModal) dom.lightboxModal.hidden = true;
+    });
+  }
+
   // Keyboard shortcuts (⌘K / Ctrl+K for search, 1/2/3 for highlighter, ESC for modals)
   document.addEventListener("keydown", (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
@@ -1237,6 +1297,7 @@
       return;
     }
     if (e.key === "Escape") {
+      if (dom.lightboxModal && !dom.lightboxModal.hidden) dom.lightboxModal.hidden = true;
       if (!dom.quizModal.hidden) closeQuizModal();
       if (!dom.labelModal.hidden) dom.labelModal.hidden = true;
       hideHlToolbar();

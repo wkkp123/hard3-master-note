@@ -191,10 +191,28 @@
     <button class="hl-erase-btn" id="hlEraseSelectionBtn" title="선택 영역 형광펜 지우기">지우기</button>
   </div>
 
+  <!-- Lightbox Modal for Full-Screen Visual Diagram Zoom -->
+  <div class="lightbox-backdrop" id="lightboxModal" hidden>
+    <div class="lightbox-card" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <div class="lightbox-header">
+        <div>
+          <span class="lightbox-tag" id="lightboxTag">직관 도해</span>
+          <h3 id="lightboxTitle">도해 확대 보기</h3>
+        </div>
+        <button class="lightbox-close-btn" id="lightboxCloseBtn" title="닫기 (ESC)">✕ 닫기</button>
+      </div>
+      <div class="lightbox-stage" id="lightboxStage"></div>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div class="toast" id="toast" hidden></div>
 
-  <!-- Data & Question Scripts -->
+  <!-- Data & Diagram Scripts -->
+  <script src="data/diagrams_pa.js"></script>
+  <script src="data/diagrams_bc.js"></script>
+  <script src="data/diagrams_km.js"></script>
   <script src="data/q_pharm_analysis.js"></script>
   <script src="data/q_biochem.js"></script>
   <script src="data/q_km_physio_patho.js"></script>
