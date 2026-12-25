@@ -291,6 +291,74 @@
     });
   }
 
+  function applyHanjaReadingsToElement(el) {
+    const dict = window.KM_HANJA_READINGS;
+    if (!el || !dict) return;
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue || !/[一-龥]/.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
+        const p = node.parentElement;
+        if (!p) return NodeFilter.FILTER_REJECT;
+        if (p.closest("textarea, input, script, style, svg, .hanja-read")) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    const textNodes = [];
+    let n;
+    while ((n = walker.nextNode())) textNodes.push(n);
+
+    for (const node of textNodes) {
+      const val = node.nodeValue;
+      const re = /[一-龥]+/g;
+      let match;
+      let lastIdx = 0;
+      let changed = false;
+      const frag = document.createDocumentFragment();
+
+      const parent = node.parentNode;
+      const prevSibText = node.previousSibling ? (node.previousSibling.textContent || "") : "";
+      const nextSibText = node.nextSibling ? (node.nextSibling.textContent || "") : "";
+
+      while ((match = re.exec(val)) !== null) {
+        const word = match[0];
+        const start = match.index;
+        const end = start + word.length;
+
+        const beforeTxt = (start === 0 ? prevSibText : val.slice(0, start));
+        const afterTxt = (end === val.length ? nextSibText : val.slice(end));
+
+        // 이미 앞이나 뒤에 한글 음/풀이가 괄호로 붙어 있으면 중복 표기 생략
+        const alreadyAfter = /^\s*\(\s*[가-힣]/.test(afterTxt);
+        const alreadyBefore = /[가-힣][·\s]*\(\s*$/.test(beforeTxt) && /^\s*\)/.test(afterTxt);
+
+        const reading = (!alreadyAfter && !alreadyBefore) ? dict[word] : null;
+        if (reading) {
+          changed = true;
+          frag.appendChild(document.createTextNode(val.slice(lastIdx, end)));
+          const span = document.createElement("span");
+          span.className = "hanja-read";
+          span.setAttribute("data-read", `(${reading})`);
+          span.setAttribute("aria-hidden", "true");
+          frag.appendChild(span);
+          lastIdx = end;
+        }
+      }
+      if (changed) {
+        if (lastIdx < val.length) {
+          frag.appendChild(document.createTextNode(val.slice(lastIdx)));
+        }
+        if (parent) parent.replaceChild(frag, node);
+      }
+    }
+  }
+
+  function applyHanjaReadingsToKmCards(rootEl) {
+    if (!rootEl || !window.KM_HANJA_READINGS) return;
+    rootEl.querySelectorAll('.concept-card[data-id^="km-"]').forEach((el) => {
+      applyHanjaReadingsToElement(el);
+    });
+  }
+
   function applySavedHighlightsToAllCards(rootEl) {
     if (!rootEl) return;
     rootEl.querySelectorAll("[data-hl-card]").forEach((cardBody) => {
@@ -684,6 +752,7 @@
     }
 
     dom.cardsContainer.innerHTML = items.map(renderCardHtml).join("");
+    applyHanjaReadingsToKmCards(dom.cardsContainer);
     applySavedHighlightsToAllCards(dom.cardsContainer);
     applySearchHighlights(dom.cardsContainer, ui.search);
   }
@@ -889,6 +958,10 @@
         </div>
       `;
     }).join("");
+
+    if (ui.quizItemId && String(ui.quizItemId).startsWith("km-")) {
+      applyHanjaReadingsToElement(dom.quizModalBody);
+    }
   }
 
   // ===== Text Highlighter (Exact DOM Character Offsets + 1/2/3 Shortcuts) =====

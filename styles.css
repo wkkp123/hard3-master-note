@@ -2016,3 +2016,14 @@ mark.search-hit::before {
 }
 .qpm-chk { background: #fef3c7; color: #92400e; }
 .qpm-memo { background: #dbeafe; color: #1e40af; }
+
+/* Hanja Word-End Korean Readings (Zero-textContent CSS ::after -> 100% Highlight-Safe) */
+.hanja-read::after {
+  content: attr(data-read);
+  font-size: 0.85em;
+  font-weight: 500;
+  color: #5b6673;
+  margin-left: 1px;
+  user-select: none;
+  pointer-events: none;
+}
