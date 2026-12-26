@@ -50,6 +50,7 @@
   --radius-sm: 6px;
   --radius-md: 11px;
   --radius-lg: 14px;
+  --content-scale: 1;
 }
 
 * {
@@ -79,13 +80,13 @@ html, body {
   overflow: hidden;
 }
 
-/* Topbar */
+/* Topbar (Slim & Compact) */
 .topbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  padding: 10px 18px;
+  gap: 10px;
+  padding: 6px 14px;
   background: #141c24;
   color: #f8fafc;
   border-bottom: 1px solid #253240;
@@ -96,53 +97,52 @@ html, body {
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
-  min-width: 240px;
+  gap: 8px;
+  min-width: auto;
 }
 
 .brand-logo {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
   background: linear-gradient(135deg, #0d9488, #2563eb);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 18px;
-  box-shadow: 0 2px 8px rgba(13, 148, 136, 0.35);
+  font-size: 15px;
+  box-shadow: 0 2px 6px rgba(13, 148, 136, 0.3);
 }
 
 .brand-text h1 {
-  font-size: 15.5px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.2;
+  white-space: nowrap;
 }
 
 .brand-sub {
-  font-size: 11px;
-  color: #94a3b8;
-  display: block;
+  display: none;
 }
 
 /* Main Tabs */
 .main-tabs {
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
   flex-wrap: wrap;
 }
 
 .tab-btn {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 6.5px 11px;
-  border-radius: 8px;
+  gap: 4px;
+  padding: 4.5px 9px;
+  border-radius: 7px;
   border: 1px solid transparent;
   background: rgba(255, 255, 255, 0.07);
   color: #cbd5e1;
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.15s ease;
@@ -174,8 +174,8 @@ html, body {
 
 /* Search Box */
 .topbar-actions {
-  flex: 0 1 280px;
-  min-width: 190px;
+  flex: 0 1 240px;
+  min-width: 165px;
 }
 
 .search-box {
@@ -186,19 +186,19 @@ html, body {
 
 .search-icon {
   position: absolute;
-  left: 10px;
-  font-size: 13px;
+  left: 9px;
+  font-size: 12px;
   opacity: 0.75;
 }
 
 #globalSearch {
   width: 100%;
-  padding: 7px 28px 7px 31px;
-  border-radius: 8px;
+  padding: 5px 26px 5px 28px;
+  border-radius: 7px;
   border: 1px solid rgba(255, 255, 255, 0.18);
   background: rgba(255, 255, 255, 0.1);
   color: #fff;
-  font-size: 12.5px;
+  font-size: 12px;
   outline: none;
   transition: all 0.15s ease;
 }
@@ -224,13 +224,13 @@ html, body {
   padding: 2px 5px;
 }
 
-/* Subtoolbar */
+/* Subtoolbar (Slim) */
 .subtoolbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  padding: 7px 18px;
+  gap: 8px;
+  padding: 5px 14px;
   background: var(--bg-surface);
   border-bottom: 1px solid var(--border);
   flex-shrink: 0;
@@ -240,22 +240,22 @@ html, body {
 .check-filter-group, .study-toggles {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   flex-wrap: wrap;
 }
 
 .filter-label {
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 700;
   color: var(--text-muted);
-  margin-right: 2px;
+  margin-right: 1px;
 }
 
 .chk-filter-btn, .toggle-pill, .icon-action-btn {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 4px 10px;
+  gap: 4px;
+  padding: 3px 8px;
   border-radius: 99px;
   border: 1px solid var(--border);
   background: var(--bg-surface);
@@ -531,11 +531,11 @@ html, body {
 }
 
 .card-title {
-  font-size: 16.5px;
+  font-size: calc(18.5px * var(--content-scale));
   font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--text-main);
-  line-height: 1.35;
+  line-height: 1.38;
 }
 
 /* Check 1, 2, 3 Buttons */
@@ -651,20 +651,20 @@ html, body {
   background: #fafbf9;
   border: 1px solid #e6e9e4;
   border-radius: var(--radius-md);
-  padding: 12px 14px;
-  font-size: 13.8px;
-  line-height: 1.72;
+  padding: 13px 16px;
+  font-size: calc(15.5px * var(--content-scale));
+  line-height: 1.75;
   color: #242b28;
 }
 
 .summary-label {
   display: inline-block;
-  font-size: 11px;
+  font-size: calc(12px * var(--content-scale));
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.03em;
   color: var(--vis-primary);
-  margin-bottom: 4px;
+  margin-bottom: 5px;
 }
 
 /* Structured Key Points (replaces dense prose walls) */
@@ -672,22 +672,22 @@ html, body {
   background: #fafbf9;
   border: 1px solid #e4e8e1;
   border-radius: var(--radius-md);
-  padding: 11px 14px;
+  padding: 13px 16px;
 }
 
 .keypoints-list {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  margin-top: 4px;
+  gap: 9px;
+  margin-top: 6px;
 }
 
 .keypoints-list li {
   position: relative;
-  padding-left: 15px;
-  font-size: 13.4px;
-  line-height: 1.62;
+  padding-left: 16px;
+  font-size: calc(15.2px * var(--content-scale));
+  line-height: 1.72;
   color: #1f2937;
 }
 
@@ -725,8 +725,8 @@ html, body {
 .card-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 12.6px;
-  line-height: 1.55;
+  font-size: calc(14.2px * var(--content-scale));
+  line-height: 1.62;
 }
 
 .card-table th {
@@ -810,11 +810,12 @@ html, body {
   background: #fff1f2;
   border: 1px solid #fecdd3;
   border-radius: var(--radius-md);
-  padding: 9px 13px;
+  padding: 11px 15px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  font-size: 12.8px;
+  gap: 6px;
+  font-size: calc(14.5px * var(--content-scale));
+  line-height: 1.65;
   color: #9f1239;
   font-weight: 600;
 }
@@ -1454,7 +1455,7 @@ mark.hl-pink { background: #fbcfe8; }
   margin-top: 12px;
 }
 .user-mnemonic-title {
-  font-size: 13px;
+  font-size: calc(14.5px * var(--content-scale));
   font-weight: 800;
   color: #065f46;
   margin-bottom: 8px;
@@ -1465,15 +1466,15 @@ mark.hl-pink { background: #fbcfe8; }
 .user-mnemonic-list {
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 8px;
 }
 .user-mnemonic-item {
   background: rgba(255, 255, 255, 0.85);
   border-left: 3px solid #10b981;
   border-radius: 6px;
-  padding: 7px 10px;
-  font-size: 13.2px;
-  line-height: 1.55;
+  padding: 9px 12px;
+  font-size: calc(14.8px * var(--content-scale));
+  line-height: 1.65;
   color: #064e3b;
 }
 .user-mnemonic-item strong {
@@ -1710,12 +1711,12 @@ mark.hl-pink { background: #fbcfe8; }
 .q-status-tag.no { background: #fee2e2; color: #991b1b; }
 
 .q-stem {
-  font-size: 14px;
+  font-size: calc(16px * var(--content-scale));
   font-weight: 600;
   color: #0f172a;
-  line-height: 1.65;
+  line-height: 1.7;
   white-space: pre-line;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 .q-imgs {
   display: flex;
@@ -1739,13 +1740,13 @@ mark.hl-pink { background: #fbcfe8; }
 }
 .q-choice-btn {
   text-align: left;
-  padding: 8px 12px;
+  padding: 10px 14px;
   border-radius: 8px;
   border: 1px solid #dbe2ea;
   background: #f8fafc;
   color: #1e293b;
-  font-size: 13.3px;
-  line-height: 1.5;
+  font-size: calc(15px * var(--content-scale));
+  line-height: 1.58;
   cursor: pointer;
   transition: all 0.12s ease;
   display: flex;
@@ -1788,12 +1789,12 @@ mark.hl-pink { background: #fbcfe8; }
 
 .q-answer-panel {
   margin-top: 10px;
-  padding: 11px 14px;
+  padding: 13px 16px;
   border-radius: 8px;
   background: #f0fdf4;
   border: 1px solid #86efac;
-  font-size: 13px;
-  line-height: 1.6;
+  font-size: calc(14.8px * var(--content-scale));
+  line-height: 1.68;
   color: #14532d;
   white-space: pre-line;
 }
@@ -1993,15 +1994,15 @@ mark.search-hit::before {
 }
 .q-memo-textarea {
   width: 100%;
-  min-height: 125px;
-  padding: 11px 13px;
+  min-height: 130px;
+  padding: 11px 14px;
   border-radius: 9px;
   border: 1.5px solid #bfdbfe;
   background: #f8fbff;
   color: #0f172a;
   font-family: inherit;
-  font-size: 13.5px;
-  line-height: 1.6;
+  font-size: calc(14.8px * var(--content-scale));
+  line-height: 1.65;
   resize: vertical;
   transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 }
@@ -2026,4 +2027,158 @@ mark.search-hit::before {
   margin-left: 1px;
   user-select: none;
   pointer-events: none;
+}
+
+/* Content-Only Font Size Control (keeps top menus slim!) */
+.font-size-control {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: 99px;
+  background: #f8fafc;
+  overflow: hidden;
+}
+.fs-btn, .fs-val {
+  border: none;
+  background: transparent;
+  color: #1e293b;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 7px;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.fs-btn:hover, .fs-val:hover {
+  background: #e2e8f0;
+}
+.fs-val {
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  min-width: 42px;
+  text-align: center;
+  color: #0f766e;
+}
+
+/* Also scale card memo & diagram focus strip cleanly */
+.memo-input {
+  font-size: calc(14px * var(--content-scale)) !important;
+  line-height: 1.6 !important;
+}
+.visual-focus-strip,
+.svg-caption {
+  font-size: calc(13.5px * var(--content-scale)) !important;
+}
+
+/* Keep top menus compact even when user zooms browser */
+@media (max-width: 1180px) {
+  .brand-text h1 { font-size: 13px; }
+  .topbar { padding: 5px 10px; gap: 6px; }
+  .subtoolbar { padding: 4px 10px; gap: 5px; }
+  .filter-label { display: none; }
+}
+@media (max-height: 640px) {
+  .app-shell { height: auto; min-height: 100vh; overflow: visible; }
+  .workspace { overflow: visible; }
+  .content-area { overflow: visible; }
+}
+
+/* Slimmer Topbar + Independent Card-Only Font Scaling (No Chrome Zoom Needed) */
+:root {
+  --card-scale: 1.15;
+}
+
+.topbar {
+  padding: 7px 16px;
+}
+.brand-sub {
+  display: none;
+}
+.subtoolbar {
+  padding: 5px 16px;
+}
+
+.font-size-ctrl {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border-strong, #cbd5e1);
+  border-radius: 7px;
+  background: var(--bg-surface, #ffffff);
+  overflow: hidden;
+}
+.fs-btn,
+.fs-val {
+  border: none;
+  background: transparent;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary, #334155);
+  cursor: pointer;
+}
+.fs-btn:hover,
+.fs-val:hover {
+  background: var(--bg-subtle, #f1f5f9);
+  color: var(--text-main, #0f172a);
+}
+.fs-val {
+  border-left: 1px solid var(--border, #e2e8f0);
+  border-right: 1px solid var(--border, #e2e8f0);
+  min-width: 44px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Scale ONLY Card & Quiz Reading Typography */
+.card-name {
+  font-size: calc(17px * var(--card-scale)) !important;
+  line-height: 1.4 !important;
+}
+.card-summary {
+  font-size: calc(14.5px * var(--card-scale)) !important;
+  line-height: 1.68 !important;
+}
+.block-title {
+  font-size: calc(13px * var(--card-scale)) !important;
+}
+.bullet-list li {
+  font-size: calc(14.2px * var(--card-scale)) !important;
+  line-height: 1.72 !important;
+}
+.study-table {
+  font-size: calc(13.5px * var(--card-scale)) !important;
+  line-height: 1.58 !important;
+}
+.mnemonic-title {
+  font-size: calc(13.5px * var(--card-scale)) !important;
+}
+.mnemonic-text,
+.trap-list li {
+  font-size: calc(14px * var(--card-scale)) !important;
+  line-height: 1.68 !important;
+}
+.formula-name {
+  font-size: calc(13px * var(--card-scale)) !important;
+}
+.formula-eq {
+  font-size: calc(14.5px * var(--card-scale)) !important;
+}
+.formula-note {
+  font-size: calc(13px * var(--card-scale)) !important;
+}
+.memo-textarea,
+.q-memo-textarea {
+  font-size: calc(13.8px * var(--card-scale)) !important;
+  line-height: 1.62 !important;
+}
+.q-stem {
+  font-size: calc(14.8px * var(--card-scale)) !important;
+  line-height: 1.7 !important;
+}
+.q-choice-btn {
+  font-size: calc(14px * var(--card-scale)) !important;
+  line-height: 1.6 !important;
+}
+.q-answer-panel {
+  font-size: calc(14px * var(--card-scale)) !important;
+  line-height: 1.68 !important;
 }

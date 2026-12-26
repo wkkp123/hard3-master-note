@@ -87,6 +87,12 @@
         <div class="divider-v"></div>
         <button class="toggle-pill" id="toggleHlFilter" title="형광펜 친 카드만 모아보기">🖍️ 형광펜만</button>
         <div class="divider-v"></div>
+        <div class="font-size-control" title="상단 메뉴는 그대로 두고 카드·문제 글자만 조절">
+          <button class="fs-btn" id="fontDecBtn" title="본문 글자 작게">가-</button>
+          <button class="fs-val" id="fontResetBtn" title="기본 크기로 복원">100%</button>
+          <button class="fs-btn" id="fontIncBtn" title="본문 글자 크게">가+</button>
+        </div>
+        <div class="divider-v"></div>
         <button class="icon-action-btn" id="exportDataBtn" title="체크·메모·형광펜·풀이내역 JSON 백업">💾 백업</button>
         <button class="icon-action-btn" id="importDataBtn" title="JSON 백업 불러오기">📂 복원</button>
         <input type="file" id="importFileInput" accept=".json" hidden />
@@ -109,6 +115,11 @@
         <div class="content-toolbar">
           <div class="breadcrumb" id="breadcrumb">🧪 약품분석학 · 전체 보기</div>
           <div class="view-controls">
+            <div class="font-size-ctrl" title="카드 글자 크기만 조절 (상단 메뉴 크기 고정)">
+              <button type="button" class="fs-btn" id="fontDecBtn" title="카드 글자 작게">가-</button>
+              <button type="button" class="fs-val" id="fontResetBtn" title="기본 크기(115%)로 복원">115%</button>
+              <button type="button" class="fs-btn" id="fontIncBtn" title="카드 글자 크게">가+</button>
+            </div>
             <select id="sortSelect" class="sort-select">
               <option value="default">기본 정렬 (단원순)</option>
               <option value="name">가나다순</option>
