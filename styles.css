@@ -2082,103 +2082,11 @@ mark.search-hit::before {
   .content-area { overflow: visible; }
 }
 
-/* Slimmer Topbar + Independent Card-Only Font Scaling (No Chrome Zoom Needed) */
-:root {
-  --card-scale: 1.15;
-}
-
-.topbar {
-  padding: 7px 16px;
-}
-.brand-sub {
-  display: none;
-}
-.subtoolbar {
-  padding: 5px 16px;
-}
-
 .font-size-ctrl {
   display: inline-flex;
   align-items: center;
   border: 1px solid var(--border-strong, #cbd5e1);
-  border-radius: 7px;
+  border-radius: 99px;
   background: var(--bg-surface, #ffffff);
   overflow: hidden;
-}
-.fs-btn,
-.fs-val {
-  border: none;
-  background: transparent;
-  padding: 4px 8px;
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--text-secondary, #334155);
-  cursor: pointer;
-}
-.fs-btn:hover,
-.fs-val:hover {
-  background: var(--bg-subtle, #f1f5f9);
-  color: var(--text-main, #0f172a);
-}
-.fs-val {
-  border-left: 1px solid var(--border, #e2e8f0);
-  border-right: 1px solid var(--border, #e2e8f0);
-  min-width: 44px;
-  text-align: center;
-  font-variant-numeric: tabular-nums;
-}
-
-/* Scale ONLY Card & Quiz Reading Typography */
-.card-name {
-  font-size: calc(17px * var(--card-scale)) !important;
-  line-height: 1.4 !important;
-}
-.card-summary {
-  font-size: calc(14.5px * var(--card-scale)) !important;
-  line-height: 1.68 !important;
-}
-.block-title {
-  font-size: calc(13px * var(--card-scale)) !important;
-}
-.bullet-list li {
-  font-size: calc(14.2px * var(--card-scale)) !important;
-  line-height: 1.72 !important;
-}
-.study-table {
-  font-size: calc(13.5px * var(--card-scale)) !important;
-  line-height: 1.58 !important;
-}
-.mnemonic-title {
-  font-size: calc(13.5px * var(--card-scale)) !important;
-}
-.mnemonic-text,
-.trap-list li {
-  font-size: calc(14px * var(--card-scale)) !important;
-  line-height: 1.68 !important;
-}
-.formula-name {
-  font-size: calc(13px * var(--card-scale)) !important;
-}
-.formula-eq {
-  font-size: calc(14.5px * var(--card-scale)) !important;
-}
-.formula-note {
-  font-size: calc(13px * var(--card-scale)) !important;
-}
-.memo-textarea,
-.q-memo-textarea {
-  font-size: calc(13.8px * var(--card-scale)) !important;
-  line-height: 1.62 !important;
-}
-.q-stem {
-  font-size: calc(14.8px * var(--card-scale)) !important;
-  line-height: 1.7 !important;
-}
-.q-choice-btn {
-  font-size: calc(14px * var(--card-scale)) !important;
-  line-height: 1.6 !important;
-}
-.q-answer-panel {
-  font-size: calc(14px * var(--card-scale)) !important;
-  line-height: 1.68 !important;
 }
