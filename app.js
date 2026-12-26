@@ -1576,32 +1576,6 @@
     }
   }
 
-  // Card-Only Font Scale Control (leaves topbar/subtoolbar slim)
-  const FONT_SCALE_KEY = "hard3_card_scale_v1";
-  let cardScale = 1.15;
-  try {
-    const savedScale = parseFloat(localStorage.getItem(FONT_SCALE_KEY));
-    if (!isNaN(savedScale) && savedScale >= 0.85 && savedScale <= 1.65) {
-      cardScale = savedScale;
-    }
-  } catch (e) {}
-
-  function applyCardScale(next) {
-    cardScale = Math.round(Math.max(0.85, Math.min(1.6, next)) * 100) / 100;
-    document.documentElement.style.setProperty("--card-scale", String(cardScale));
-    const valBtn = document.getElementById("fontResetBtn");
-    if (valBtn) valBtn.textContent = `${Math.round(cardScale * 100)}%`;
-    try { localStorage.setItem(FONT_SCALE_KEY, String(cardScale)); } catch (e) {}
-  }
-
-  applyCardScale(cardScale);
-  const fontDecBtn = document.getElementById("fontDecBtn");
-  const fontIncBtn = document.getElementById("fontIncBtn");
-  const fontResetBtn = document.getElementById("fontResetBtn");
-  if (fontDecBtn) fontDecBtn.addEventListener("click", () => applyCardScale(cardScale - 0.1));
-  if (fontIncBtn) fontIncBtn.addEventListener("click", () => applyCardScale(cardScale + 0.1));
-  if (fontResetBtn) fontResetBtn.addEventListener("click", () => applyCardScale(1.15));
-
   // Initial Boot
   const restoredView = restoreViewState();
   updateCountsAndLabels();
