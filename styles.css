@@ -1006,21 +1006,26 @@ html, body {
 }
 
 .memo-input {
+  width: 100%;
   flex: 1;
-  padding: 7px 11px;
-  border-radius: 8px;
-  border: 1px dashed var(--border-strong);
+  min-height: 150px;
+  padding: 11px 14px;
+  border-radius: 9px;
+  border: 1.5px solid #fcd34d;
   background: #fffef7;
-  font-size: 12.5px;
+  font-size: calc(14.5px * var(--content-scale));
+  line-height: 1.65;
   color: var(--text-main);
   font-family: inherit;
+  resize: vertical;
   outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 }
 
 .memo-input:focus {
-  border-style: solid;
   border-color: #d97706;
   background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.14);
 }
 
 /* Study Blind Modes */
@@ -1994,8 +1999,8 @@ mark.search-hit::before {
 }
 .q-memo-textarea {
   width: 100%;
-  min-height: 130px;
-  padding: 11px 14px;
+  min-height: 165px;
+  padding: 12px 14px;
   border-radius: 9px;
   border: 1.5px solid #bfdbfe;
   background: #f8fbff;
@@ -2061,8 +2066,8 @@ mark.search-hit::before {
 
 /* Also scale card memo & diagram focus strip cleanly */
 .memo-input {
-  font-size: calc(14px * var(--content-scale)) !important;
-  line-height: 1.6 !important;
+  font-size: calc(14.5px * var(--content-scale)) !important;
+  line-height: 1.65 !important;
 }
 .visual-focus-strip,
 .svg-caption {

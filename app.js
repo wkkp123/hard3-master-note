@@ -660,7 +660,7 @@
         </div>
 
         <div class="memo-section">
-          <textarea class="memo-input" data-memo-id="${escapeHtml(item.id)}" rows="1" placeholder="✏️ 나만의 추가 암기법·오답 메모를 남겨보세요 (자동 저장)...">${escapeHtml(memoText)}</textarea>
+          <textarea class="memo-input" data-memo-id="${escapeHtml(item.id)}" rows="6" placeholder="✏️ 나만의 추가 암기법·오답 메모를 넉넉하게 남겨보세요 (자동 저장)...">${escapeHtml(memoText)}</textarea>
         </div>
       </article>
     `;
@@ -932,7 +932,7 @@
               <span>📝 이 문제 나만의 풀이·메모</span>
               <span class="q-memo-saved-hint">입력 시 자동 저장 · 아래 모서리로 크기 조절 가능</span>
             </div>
-            <textarea class="q-memo-textarea" rows="5" data-qmemo="${escapeHtml(q.id)}" placeholder="여기에 풀이 과정, 헷갈린 개념·공식, 다시 볼 포인트를 넉넉하게 적어두세요...">${escapeHtml(qMemoText)}</textarea>
+            <textarea class="q-memo-textarea" rows="6" data-qmemo="${escapeHtml(q.id)}" placeholder="여기에 풀이 과정, 헷갈린 개념·공식, 다시 볼 포인트를 넉넉하게 적어두세요...">${escapeHtml(qMemoText)}</textarea>
           </div>`;
 
       return `
